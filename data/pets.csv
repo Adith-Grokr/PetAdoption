@@ -1,0 +1,3001 @@
+pet_id,species,breed,age_months,size,gender,color,neutered,vaccinated,health_score,temperament_score,days_in_shelter,adoption_fee
+1,Dog,Poodle,5,XLarge,Male,Gray,1,1,6.3,8.8,19,134
+2,Rabbit,Holland Lop,11,Small,Male,Black,1,1,7.8,6.7,20,56
+3,Cat,Ragdoll,14,Small,Female,Mixed,1,1,3.8,8.6,52,38
+4,Cat,Bengal,7,Large,Male,Brown,1,0,5.6,9.2,17,117
+5,Dog,Golden Retriever,7,Medium,Female,Orange,0,1,8.0,6.8,36,158
+6,Dog,Chihuahua,120,Small,Female,Orange,1,0,9.0,7.0,14,182
+7,Dog,Mixed Breed,20,XLarge,Female,Black,1,1,8.2,8.9,8,130
+8,Cat,Persian,86,Medium,Female,Mixed,1,1,7.7,6.0,27,84
+9,Cat,Siamese,1,Large,Female,White,1,1,10.0,9.1,11,97
+10,Cat,Bengal,56,Small,Male,Orange,0,1,8.2,3.4,102,122
+11,Dog,Poodle,5,Medium,Female,Brown,0,1,5.9,6.4,16,208
+12,Rabbit,Lionhead,1,Small,Female,Mixed,1,1,9.0,7.3,40,57
+13,Cat,Siamese,49,Medium,Female,Gray,0,1,6.5,4.8,13,85
+14,Dog,Bulldog,36,Large,Male,White,1,1,6.4,7.7,13,156
+15,Dog,Chihuahua,18,Medium,Male,Mixed,0,1,5.4,7.3,19,223
+16,Dog,Chihuahua,1,Small,Male,Gray,1,1,6.9,5.7,111,59
+17,Dog,Bulldog,26,Large,Male,Mixed,1,1,5.7,5.6,22,214
+18,Dog,Labrador,91,Large,Female,Mixed,1,1,8.3,5.4,77,198
+19,Dog,Labrador,60,Small,Female,White,1,1,7.3,4.2,9,70
+20,Dog,Bulldog,62,XLarge,Male,Brown,1,0,5.5,9.9,2,173
+21,Cat,Mixed Breed,73,Small,Female,Gray,0,1,7.4,6.6,68,31
+22,Dog,Beagle,14,Large,Male,Brown,1,0,9.0,4.6,35,146
+23,Dog,Poodle,52,XLarge,Male,Gray,1,1,9.9,6.8,31,187
+24,Dog,Beagle,5,Large,Male,White,1,1,4.8,7.4,14,131
+25,Dog,Poodle,38,Medium,Female,Brown,0,1,6.3,5.5,3,146
+26,Cat,Maine Coon,49,Small,Male,White,0,1,5.6,6.3,29,137
+27,Dog,Labrador,1,XLarge,Male,Mixed,1,1,8.0,9.3,90,144
+28,Dog,Golden Retriever,55,Medium,Female,Mixed,1,1,5.4,4.9,5,73
+29,Cat,Domestic Shorthair,65,Medium,Female,White,1,1,9.1,6.0,119,116
+30,Dog,Beagle,11,XLarge,Female,Gray,1,1,9.3,3.4,14,189
+31,Cat,Domestic Shorthair,19,XLarge,Female,Mixed,0,1,8.7,10.0,34,116
+32,Dog,Bulldog,3,Large,Female,Gray,1,1,6.4,8.2,3,247
+33,Dog,Golden Retriever,32,XLarge,Female,Brown,0,1,6.5,6.9,24,185
+34,Rabbit,Holland Lop,4,Large,Male,Orange,1,1,6.8,5.7,6,64
+35,Rabbit,Mini Rex,43,Small,Female,Mixed,1,0,9.2,5.6,2,110
+36,Cat,Persian,97,Small,Female,Mixed,1,0,5.0,6.5,152,140
+37,Dog,Labrador,73,Small,Female,Black,1,1,8.1,7.9,58,85
+38,Dog,Golden Retriever,55,Small,Male,Gray,0,1,6.1,5.1,57,161
+39,Cat,Siamese,2,Medium,Female,White,0,1,6.9,6.2,4,147
+40,Dog,Chihuahua,87,Large,Male,Black,1,1,8.6,8.5,119,180
+41,Dog,Labrador,3,XLarge,Male,Brown,1,0,5.2,9.9,28,213
+42,Dog,Poodle,69,Large,Male,Black,1,1,7.1,8.0,86,71
+43,Dog,Golden Retriever,14,Large,Male,Black,1,1,7.3,5.8,1,57
+44,Cat,Ragdoll,4,Medium,Female,Orange,1,1,7.4,6.7,15,53
+45,Dog,Poodle,39,Small,Female,Orange,1,1,7.3,7.7,248,175
+46,Cat,Siamese,3,Medium,Female,Black,0,1,8.3,6.5,25,100
+47,Dog,Golden Retriever,10,Medium,Female,Orange,1,1,6.8,8.3,98,56
+48,Dog,Mixed Breed,13,Large,Female,Orange,0,1,8.0,5.7,17,117
+49,Dog,Mixed Breed,2,Small,Female,Black,1,1,8.0,9.9,33,111
+50,Dog,Bulldog,7,XLarge,Male,Gray,1,1,7.9,6.8,86,196
+51,Rabbit,Holland Lop,20,Medium,Male,Orange,1,1,8.3,5.9,41,74
+52,Cat,Ragdoll,64,Medium,Female,Black,1,1,7.9,8.1,58,39
+53,Rabbit,Mixed Breed,21,Small,Female,Gray,1,1,7.4,5.2,11,92
+54,Cat,Mixed Breed,3,Medium,Female,Mixed,1,1,5.6,7.3,7,72
+55,Cat,Bengal,4,Small,Female,Orange,1,1,9.5,9.5,11,80
+56,Cat,Bengal,24,Small,Female,Black,1,1,10.0,4.8,30,108
+57,Dog,Mixed Breed,73,Large,Female,Orange,1,1,7.0,9.1,72,138
+58,Dog,Golden Retriever,12,Small,Male,Gray,1,0,8.2,4.7,19,156
+59,Dog,Mixed Breed,55,Large,Male,Black,1,1,6.7,8.5,37,90
+60,Dog,Poodle,58,Large,Female,Gray,1,0,6.4,5.3,73,235
+61,Dog,Chihuahua,155,Medium,Female,Mixed,0,1,7.6,9.1,12,237
+62,Dog,Golden Retriever,32,Medium,Female,White,1,1,10.0,6.0,96,159
+63,Cat,Ragdoll,30,Small,Male,Brown,1,1,9.9,6.4,137,120
+64,Dog,Chihuahua,37,Medium,Male,White,0,1,9.7,5.3,1,58
+65,Dog,Bulldog,35,Large,Male,Orange,1,1,8.3,2.7,2,229
+66,Dog,Beagle,36,Large,Male,Gray,1,1,6.1,4.9,4,235
+67,Dog,Chihuahua,13,XLarge,Male,Black,0,1,9.1,4.0,67,237
+68,Cat,Siamese,1,Small,Female,Gray,1,1,3.2,3.3,9,126
+69,Dog,Mixed Breed,115,XLarge,Female,Orange,1,1,8.1,7.5,58,226
+70,Rabbit,Mini Rex,40,Small,Male,Black,1,1,9.1,9.7,26,105
+71,Cat,Domestic Shorthair,50,Medium,Female,White,1,1,7.7,10.0,81,71
+72,Dog,Labrador,7,Large,Male,Gray,0,1,10.0,4.9,74,239
+73,Dog,Chihuahua,61,Large,Male,Brown,1,1,5.4,6.8,144,165
+74,Cat,Siamese,3,Medium,Male,Mixed,1,1,9.9,9.1,13,86
+75,Cat,Mixed Breed,38,Small,Female,Mixed,1,1,7.3,4.6,11,145
+76,Cat,Ragdoll,5,Small,Female,Orange,1,1,9.7,9.2,1,49
+77,Cat,Siamese,56,Medium,Female,Orange,1,1,9.0,9.2,23,123
+78,Dog,Labrador,13,Medium,Female,Gray,1,1,9.8,3.5,27,244
+79,Dog,German Shepherd,23,Medium,Female,White,1,1,9.0,2.8,150,193
+80,Dog,Golden Retriever,56,Small,Male,White,1,0,8.5,6.3,79,192
+81,Cat,Siamese,11,Small,Male,Brown,1,1,9.5,8.7,8,144
+82,Cat,Ragdoll,33,Medium,Male,Brown,1,1,7.6,4.3,72,135
+83,Dog,Bulldog,97,Large,Female,Gray,1,1,8.4,3.3,8,53
+84,Dog,Golden Retriever,18,Medium,Female,Black,1,1,7.5,7.1,3,81
+85,Dog,Labrador,22,Small,Female,White,1,1,6.5,8.1,81,222
+86,Dog,Beagle,44,Large,Male,Black,0,1,8.3,5.8,167,233
+87,Cat,Siamese,43,Medium,Male,Black,1,1,7.8,5.9,4,78
+88,Cat,Siamese,5,XLarge,Male,Gray,1,1,9.4,8.1,75,120
+89,Cat,Maine Coon,11,Large,Female,Brown,1,1,7.2,5.4,88,59
+90,Dog,Labrador,5,XLarge,Female,Black,0,1,6.4,5.6,5,152
+91,Dog,Labrador,34,Large,Male,Gray,1,0,9.4,7.5,14,161
+92,Cat,Persian,21,Medium,Male,Brown,1,1,7.6,7.7,59,140
+93,Cat,Domestic Shorthair,81,Small,Male,Black,0,1,6.3,6.6,74,60
+94,Cat,Maine Coon,22,Medium,Male,Black,1,1,9.6,9.7,19,66
+95,Cat,Bengal,10,Small,Female,Brown,1,1,8.9,8.3,7,56
+96,Dog,Poodle,71,XLarge,Male,Mixed,1,1,10.0,6.4,47,179
+97,Dog,Poodle,9,Large,Female,Brown,1,1,7.0,4.7,54,236
+98,Dog,German Shepherd,42,Large,Female,Orange,1,1,6.8,8.8,31,214
+99,Dog,German Shepherd,35,Small,Female,Orange,1,1,5.9,8.8,7,78
+100,Dog,Labrador,71,Large,Female,Gray,1,1,6.6,6.8,83,207
+101,Dog,Poodle,5,Medium,Female,Gray,1,1,6.9,7.5,46,167
+102,Cat,Siamese,20,Small,Male,White,1,1,8.5,8.3,91,93
+103,Dog,Bulldog,31,Medium,Female,Orange,0,1,6.1,9.9,121,151
+104,Dog,Chihuahua,180,Small,Male,Brown,1,1,6.5,8.6,73,68
+105,Cat,Siamese,29,Small,Male,Orange,1,1,10.0,7.8,143,102
+106,Dog,Golden Retriever,9,Large,Female,Mixed,1,1,3.1,8.7,138,135
+107,Dog,Golden Retriever,2,XLarge,Male,Gray,0,1,8.2,9.1,43,67
+108,Cat,Siamese,40,Small,Male,Mixed,1,1,5.6,7.5,58,76
+109,Dog,Poodle,26,Medium,Male,Gray,1,1,6.3,8.7,54,242
+110,Dog,Mixed Breed,6,XLarge,Male,Mixed,1,1,9.6,5.8,43,162
+111,Dog,Mixed Breed,6,Large,Female,Gray,1,1,7.6,8.9,1,182
+112,Dog,Poodle,22,Large,Male,Brown,1,1,10.0,5.8,19,188
+113,Cat,Ragdoll,18,Small,Male,Mixed,0,1,8.4,5.2,4,42
+114,Cat,Bengal,55,Medium,Female,Black,1,1,6.3,6.8,16,126
+115,Cat,Mixed Breed,68,Small,Female,Gray,1,0,8.3,4.6,3,148
+116,Cat,Maine Coon,9,Small,Female,Orange,0,1,9.2,5.9,113,38
+117,Cat,Persian,37,Medium,Female,Black,1,1,8.3,7.7,27,78
+118,Dog,Labrador,23,Small,Female,Orange,1,0,7.2,7.5,9,199
+119,Cat,Mixed Breed,1,Medium,Male,Gray,1,1,5.0,8.2,39,78
+120,Dog,Bulldog,73,Medium,Female,Brown,1,1,7.0,8.2,9,243
+121,Cat,Maine Coon,35,Medium,Male,Black,0,0,10.0,7.7,73,74
+122,Cat,Persian,47,Medium,Female,Black,1,1,6.3,5.5,16,143
+123,Dog,Bulldog,19,Medium,Male,Gray,1,1,6.9,8.7,17,93
+124,Dog,Poodle,61,XLarge,Male,Mixed,1,0,9.0,6.8,91,121
+125,Dog,Mixed Breed,81,XLarge,Female,Gray,1,1,8.4,7.4,36,245
+126,Dog,German Shepherd,69,Large,Male,Gray,1,1,5.5,7.2,98,63
+127,Cat,Mixed Breed,2,Large,Female,White,1,1,7.3,9.8,23,53
+128,Cat,Ragdoll,11,Small,Male,Brown,0,1,9.6,4.8,18,106
+129,Dog,German Shepherd,11,XLarge,Female,Mixed,0,1,7.5,6.4,31,157
+130,Dog,Golden Retriever,1,Medium,Male,Brown,1,1,9.6,8.0,2,193
+131,Dog,Poodle,96,Medium,Male,Gray,1,0,9.7,7.0,7,190
+132,Dog,Golden Retriever,38,Medium,Female,White,1,1,6.1,6.1,11,85
+133,Dog,Mixed Breed,49,Medium,Female,Gray,1,1,7.1,3.5,76,93
+134,Dog,Poodle,13,Medium,Female,Gray,0,1,8.5,6.5,59,149
+135,Rabbit,Mini Rex,15,Medium,Female,Brown,1,1,5.2,7.7,9,77
+136,Dog,Labrador,10,XLarge,Female,White,1,0,7.2,8.0,14,63
+137,Dog,Labrador,1,Small,Female,Brown,1,0,8.3,6.7,129,142
+138,Cat,Mixed Breed,15,Small,Female,Gray,1,1,6.6,7.3,4,128
+139,Dog,Labrador,30,XLarge,Female,Orange,0,1,8.4,4.9,35,242
+140,Rabbit,Lionhead,103,Small,Female,Black,1,1,6.6,7.7,33,72
+141,Rabbit,Mixed Breed,5,Small,Female,Mixed,1,1,6.6,7.0,58,37
+142,Dog,Poodle,4,Large,Male,Gray,1,1,8.6,7.3,13,103
+143,Dog,Bulldog,29,Medium,Male,Mixed,1,1,9.6,6.6,122,175
+144,Dog,German Shepherd,25,Medium,Female,White,1,1,6.4,7.4,23,179
+145,Dog,Beagle,11,Large,Female,Orange,1,1,5.7,8.1,15,194
+146,Dog,Bulldog,62,Large,Male,Mixed,0,0,7.4,7.5,18,72
+147,Cat,Domestic Shorthair,49,Small,Female,Mixed,0,1,8.2,3.7,19,35
+148,Dog,Poodle,47,XLarge,Male,White,1,1,6.4,7.5,9,61
+149,Dog,German Shepherd,75,Large,Male,Gray,0,1,10.0,6.3,118,190
+150,Dog,Labrador,46,Medium,Male,Gray,1,0,7.3,5.7,8,61
+151,Cat,Siamese,12,Small,Male,Black,1,1,6.4,9.4,96,134
+152,Dog,Beagle,44,Small,Male,White,1,1,10.0,5.3,23,135
+153,Dog,Mixed Breed,13,Medium,Female,Orange,1,1,9.4,5.5,14,67
+154,Dog,Poodle,9,Small,Male,Black,1,1,6.4,3.0,9,152
+155,Rabbit,Mini Rex,2,Small,Female,White,1,1,9.1,9.6,31,138
+156,Dog,Poodle,49,Small,Male,Gray,1,0,6.5,8.6,49,143
+157,Cat,Ragdoll,5,Medium,Male,Black,1,1,8.7,6.4,102,126
+158,Cat,Persian,33,Medium,Male,Gray,1,1,10.0,8.1,47,54
+159,Dog,Chihuahua,49,Large,Female,Brown,1,0,5.7,3.0,29,127
+160,Cat,Mixed Breed,49,Medium,Male,Brown,0,1,6.7,7.9,1,112
+161,Dog,Bulldog,4,XLarge,Male,Black,0,1,6.7,5.5,111,246
+162,Cat,Siamese,14,Medium,Female,Black,1,1,7.9,10.0,104,142
+163,Cat,Mixed Breed,17,Small,Female,White,1,1,8.2,7.7,21,140
+164,Dog,Labrador,11,Medium,Male,Orange,1,1,7.4,7.2,1,182
+165,Dog,Beagle,35,XLarge,Male,Orange,0,0,5.0,5.5,59,137
+166,Cat,Maine Coon,76,Small,Male,Brown,1,1,5.7,5.5,70,129
+167,Dog,Labrador,21,Medium,Female,Brown,1,1,6.2,8.1,35,196
+168,Dog,Labrador,48,Large,Male,Brown,1,1,8.3,5.5,23,229
+169,Dog,Beagle,41,Large,Female,Gray,1,1,5.4,5.4,85,61
+170,Cat,Maine Coon,66,Medium,Male,Orange,0,1,6.1,9.5,9,34
+171,Cat,Bengal,21,Small,Female,Black,1,1,5.8,7.5,26,110
+172,Dog,Labrador,53,Small,Female,Brown,1,0,8.0,5.0,1,104
+173,Dog,Labrador,40,XLarge,Male,Mixed,1,1,9.2,8.0,8,171
+174,Dog,Bulldog,1,Small,Male,White,0,1,7.7,6.5,127,142
+175,Cat,Persian,27,Small,Female,Black,1,0,10.0,3.8,38,108
+176,Dog,Labrador,1,Large,Male,Black,0,1,7.7,6.1,73,131
+177,Cat,Siamese,1,Medium,Female,Black,1,1,7.4,5.1,29,139
+178,Dog,Bulldog,13,Large,Female,Orange,1,0,6.3,7.5,81,96
+179,Rabbit,Holland Lop,67,Medium,Male,Brown,1,1,7.8,5.8,34,99
+180,Dog,Beagle,11,Small,Female,White,1,1,6.3,7.2,1,84
+181,Dog,Golden Retriever,54,Medium,Male,Gray,1,1,6.0,8.2,103,209
+182,Dog,German Shepherd,78,Medium,Female,White,1,1,6.0,10.0,7,228
+183,Cat,Mixed Breed,22,Medium,Male,White,1,1,7.2,10.0,26,134
+184,Cat,Mixed Breed,46,Small,Male,Mixed,0,0,6.7,7.4,29,106
+185,Dog,Labrador,11,Small,Male,White,0,0,10.0,6.9,2,186
+186,Cat,Siamese,31,Medium,Female,Gray,1,1,7.8,5.9,2,30
+187,Cat,Siamese,12,Small,Male,White,1,1,7.8,4.0,64,126
+188,Cat,Persian,19,Medium,Female,Mixed,1,1,6.7,2.9,16,112
+189,Dog,Golden Retriever,110,XLarge,Female,White,1,1,10.0,5.5,23,145
+190,Dog,German Shepherd,4,Medium,Male,Brown,0,1,6.1,9.9,37,203
+191,Dog,Poodle,1,Medium,Female,Mixed,1,0,6.8,9.9,21,131
+192,Cat,Maine Coon,7,Small,Male,Brown,0,1,9.0,7.1,67,141
+193,Cat,Persian,41,Small,Female,Brown,1,1,7.8,7.8,97,41
+194,Cat,Ragdoll,29,Small,Female,Black,1,0,5.6,5.9,2,34
+195,Dog,Mixed Breed,108,Large,Male,Mixed,1,1,7.5,6.9,45,215
+196,Dog,Labrador,5,Medium,Male,White,0,1,8.5,5.6,17,245
+197,Cat,Maine Coon,80,Large,Female,Orange,1,1,8.3,5.6,39,148
+198,Cat,Bengal,30,Small,Male,Orange,1,1,8.5,8.1,29,40
+199,Cat,Bengal,10,Small,Male,Orange,1,1,10.0,5.9,18,144
+200,Cat,Maine Coon,30,Small,Female,Gray,1,1,7.9,7.9,4,82
+201,Cat,Ragdoll,10,Medium,Male,Brown,0,1,8.7,6.7,36,131
+202,Dog,Poodle,16,Medium,Female,Brown,1,1,3.9,9.6,5,144
+203,Dog,Labrador,20,XLarge,Male,Brown,1,1,10.0,8.0,7,53
+204,Cat,Persian,57,Medium,Male,Mixed,1,1,7.6,7.4,181,108
+205,Cat,Siamese,20,Large,Female,Gray,0,1,6.2,4.4,17,79
+206,Dog,Poodle,48,Large,Female,White,1,1,7.2,6.1,39,151
+207,Dog,Chihuahua,27,Small,Male,Black,1,1,8.5,6.9,14,180
+208,Cat,Maine Coon,9,Medium,Male,Mixed,0,1,9.1,7.1,90,84
+209,Dog,Labrador,14,XLarge,Female,Brown,1,1,7.4,8.2,14,61
+210,Dog,Poodle,44,XLarge,Male,White,0,1,8.4,7.4,20,212
+211,Dog,Labrador,180,Small,Male,Orange,1,0,7.1,5.1,42,115
+212,Cat,Domestic Shorthair,6,Medium,Male,Black,1,1,8.2,8.1,91,45
+213,Cat,Siamese,4,Small,Male,Orange,1,1,7.8,6.2,76,74
+214,Dog,German Shepherd,66,Medium,Female,White,0,1,8.0,5.8,13,210
+215,Cat,Maine Coon,34,Medium,Male,White,1,1,7.0,5.0,79,65
+216,Dog,Beagle,45,XLarge,Female,Orange,1,1,8.1,6.4,54,67
+217,Dog,Chihuahua,12,Large,Female,Mixed,1,0,6.3,6.0,206,153
+218,Cat,Bengal,48,Medium,Male,Black,1,0,7.8,9.1,123,88
+219,Cat,Domestic Shorthair,18,Small,Female,Orange,1,1,6.5,6.5,34,118
+220,Cat,Ragdoll,33,Small,Male,Orange,1,1,6.0,8.0,62,120
+221,Cat,Bengal,11,Medium,Male,Mixed,1,0,6.4,3.8,37,41
+222,Cat,Bengal,14,Small,Female,Orange,1,1,7.2,8.3,40,92
+223,Dog,Chihuahua,4,XLarge,Female,Black,0,1,6.7,8.2,4,192
+224,Dog,Bulldog,6,Medium,Female,Gray,1,0,8.1,4.4,1,94
+225,Dog,Mixed Breed,23,Medium,Male,Black,1,1,7.6,5.4,2,245
+226,Dog,Chihuahua,48,Large,Male,Mixed,1,0,9.0,5.8,153,149
+227,Rabbit,Lionhead,26,Small,Male,Orange,0,0,7.4,6.6,6,110
+228,Dog,Labrador,20,XLarge,Female,Brown,1,1,7.8,5.7,2,244
+229,Cat,Domestic Shorthair,28,Small,Female,Brown,1,1,10.0,6.6,16,55
+230,Cat,Mixed Breed,19,Small,Female,White,0,1,6.8,8.2,39,111
+231,Cat,Ragdoll,18,Medium,Female,Gray,1,1,7.1,6.0,133,51
+232,Dog,Poodle,65,Medium,Female,Mixed,1,1,9.3,7.5,54,69
+233,Cat,Siamese,26,Medium,Male,White,0,1,6.1,7.3,14,48
+234,Dog,Chihuahua,1,Small,Male,White,0,1,9.5,1.7,125,88
+235,Dog,Poodle,58,Medium,Female,Brown,1,1,7.1,5.5,1,178
+236,Cat,Ragdoll,2,Large,Female,Black,1,0,6.3,8.8,173,40
+237,Dog,German Shepherd,33,XLarge,Female,White,1,1,8.9,5.4,2,116
+238,Dog,Poodle,25,Medium,Female,White,1,1,7.1,5.1,63,96
+239,Cat,Mixed Breed,23,Medium,Male,Gray,1,1,10.0,8.9,2,74
+240,Dog,German Shepherd,109,XLarge,Female,Brown,0,1,7.6,7.3,120,103
+241,Rabbit,Holland Lop,30,Small,Female,Black,1,1,7.6,9.6,5,52
+242,Rabbit,Lionhead,19,Small,Female,Gray,1,1,6.6,6.2,2,69
+243,Cat,Siamese,79,Medium,Male,Black,1,1,7.3,9.2,99,72
+244,Dog,Golden Retriever,43,Small,Male,Black,0,1,7.1,5.4,4,77
+245,Dog,Chihuahua,7,Medium,Female,White,1,1,9.5,2.4,71,113
+246,Cat,Bengal,14,Medium,Male,Gray,1,1,7.9,8.2,61,123
+247,Dog,German Shepherd,63,Small,Female,White,1,1,8.6,8.0,41,89
+248,Rabbit,Mini Rex,4,Medium,Female,Orange,1,1,7.6,8.2,21,130
+249,Rabbit,Mini Rex,1,Small,Female,Black,1,1,6.9,6.6,111,52
+250,Cat,Bengal,1,Medium,Male,Gray,0,1,8.1,9.6,92,41
+251,Dog,Poodle,4,Large,Female,Brown,1,1,9.9,8.6,25,180
+252,Dog,Bulldog,18,Medium,Female,White,1,1,5.9,8.5,11,63
+253,Cat,Persian,6,Small,Male,Orange,0,0,8.1,7.2,14,81
+254,Dog,Mixed Breed,8,Small,Male,Mixed,1,1,9.7,4.6,11,117
+255,Dog,Beagle,7,Large,Female,Orange,1,0,6.3,7.1,35,96
+256,Cat,Mixed Breed,19,Small,Female,Orange,1,1,8.9,7.6,91,107
+257,Rabbit,Lionhead,1,Small,Male,White,1,1,8.9,10.0,66,88
+258,Cat,Siamese,8,Large,Male,Brown,1,1,5.6,7.5,71,87
+259,Cat,Mixed Breed,39,Large,Male,Gray,1,1,9.2,5.1,26,149
+260,Dog,Labrador,47,Medium,Female,Black,0,1,6.6,7.8,17,100
+261,Cat,Bengal,34,Small,Female,Brown,1,1,8.0,9.3,63,101
+262,Rabbit,Mixed Breed,1,Medium,Male,White,1,1,9.0,10.0,70,52
+263,Dog,Poodle,4,XLarge,Male,Mixed,1,1,9.3,6.8,53,126
+264,Dog,Golden Retriever,44,Small,Female,Gray,1,1,5.2,6.6,1,232
+265,Cat,Persian,1,Small,Male,Black,1,1,10.0,4.5,40,104
+266,Cat,Mixed Breed,73,Medium,Female,Mixed,0,1,9.6,5.9,19,120
+267,Cat,Siamese,3,Large,Female,Gray,1,1,9.1,7.8,9,33
+268,Cat,Domestic Shorthair,31,Medium,Female,Black,1,1,8.0,4.3,53,58
+269,Dog,Labrador,23,Medium,Male,Black,0,1,6.8,10.0,14,59
+270,Dog,Beagle,23,Medium,Female,Orange,1,1,5.9,6.4,109,184
+271,Cat,Mixed Breed,21,Medium,Male,Mixed,0,1,5.1,7.2,15,112
+272,Cat,Persian,4,Small,Male,Mixed,1,1,8.5,7.6,36,138
+273,Cat,Domestic Shorthair,25,Small,Male,White,1,1,9.1,9.0,79,80
+274,Cat,Bengal,15,Small,Male,Brown,1,1,7.4,7.5,23,78
+275,Dog,Labrador,27,Large,Female,Orange,1,1,6.8,5.1,79,93
+276,Dog,Bulldog,49,Large,Female,Orange,1,1,7.6,7.8,57,60
+277,Cat,Maine Coon,15,Medium,Female,Gray,1,1,6.5,9.0,114,73
+278,Cat,Domestic Shorthair,10,Medium,Male,Mixed,1,0,7.5,5.4,17,145
+279,Cat,Mixed Breed,1,Large,Female,Black,0,0,6.5,8.4,4,139
+280,Cat,Ragdoll,25,Medium,Female,Black,1,1,8.4,7.5,25,147
+281,Cat,Domestic Shorthair,15,Small,Female,Gray,1,1,9.4,7.2,69,70
+282,Dog,German Shepherd,40,Medium,Female,Mixed,1,1,8.3,5.8,26,160
+283,Dog,Chihuahua,93,Large,Male,White,0,1,7.4,6.6,13,103
+284,Dog,Poodle,34,Small,Male,Black,1,1,9.0,7.8,1,131
+285,Cat,Ragdoll,124,Large,Female,Orange,0,1,7.5,6.2,16,61
+286,Dog,German Shepherd,42,Small,Male,Orange,1,1,8.9,5.2,56,158
+287,Dog,Beagle,28,Medium,Male,Mixed,1,1,6.5,5.2,7,161
+288,Dog,German Shepherd,9,Large,Male,Black,0,1,6.7,7.5,18,62
+289,Dog,Poodle,19,Large,Female,Black,1,1,6.0,7.9,1,117
+290,Cat,Persian,11,Medium,Female,White,1,1,6.8,6.9,57,137
+291,Dog,Bulldog,38,Large,Male,Mixed,1,1,9.0,10.0,95,76
+292,Dog,Golden Retriever,29,Medium,Male,Black,1,1,6.2,3.9,37,164
+293,Cat,Siamese,1,Small,Male,White,1,1,4.0,7.7,1,128
+294,Dog,Chihuahua,31,XLarge,Male,Orange,1,1,6.9,3.7,11,123
+295,Dog,Bulldog,26,Medium,Female,White,1,1,5.7,6.8,25,141
+296,Dog,German Shepherd,51,Medium,Male,Black,1,1,6.7,7.5,39,134
+297,Cat,Maine Coon,16,Small,Female,Brown,1,1,10.0,6.7,30,42
+298,Dog,Poodle,7,Small,Male,Mixed,1,1,6.2,3.5,111,124
+299,Cat,Ragdoll,2,Medium,Female,Black,1,1,8.5,6.8,125,111
+300,Dog,Mixed Breed,23,Large,Male,Brown,0,0,7.4,7.0,5,132
+301,Dog,Bulldog,17,Large,Female,Orange,0,1,8.1,8.6,6,187
+302,Dog,German Shepherd,26,Large,Female,Mixed,1,1,6.7,4.4,19,64
+303,Dog,German Shepherd,19,Small,Male,Gray,0,1,9.2,9.6,24,94
+304,Cat,Bengal,14,Small,Male,Mixed,0,1,8.1,2.5,39,111
+305,Cat,Mixed Breed,86,Small,Female,Orange,0,1,8.2,4.7,66,121
+306,Rabbit,Mixed Breed,23,Small,Female,Orange,1,1,7.6,7.3,6,130
+307,Dog,Poodle,30,Medium,Male,Orange,1,1,9.4,7.6,73,207
+308,Dog,German Shepherd,69,Medium,Male,White,1,1,8.3,9.7,42,127
+309,Cat,Domestic Shorthair,9,Medium,Male,Orange,1,0,8.1,7.3,178,105
+310,Dog,Beagle,16,Large,Male,Gray,1,1,8.5,6.8,47,167
+311,Dog,Bulldog,3,XLarge,Female,Black,1,1,4.9,7.8,56,204
+312,Dog,Golden Retriever,8,Large,Female,Brown,1,1,7.8,2.8,9,98
+313,Dog,Chihuahua,28,Small,Female,Mixed,1,1,7.4,5.2,65,234
+314,Rabbit,Lionhead,12,Small,Male,Mixed,1,1,9.3,4.9,3,36
+315,Cat,Ragdoll,15,Small,Male,Orange,1,1,6.4,8.7,48,31
+316,Cat,Persian,16,Small,Male,Brown,1,0,7.8,9.3,2,126
+317,Dog,Golden Retriever,68,Medium,Female,Orange,1,1,10.0,10.0,5,225
+318,Dog,Chihuahua,18,Small,Male,White,1,1,7.5,8.0,5,218
+319,Dog,Bulldog,10,Large,Female,Brown,1,0,5.5,8.6,2,130
+320,Dog,Bulldog,60,Large,Male,Orange,1,1,10.0,7.2,17,79
+321,Dog,Mixed Breed,15,Large,Female,Orange,1,1,6.4,6.1,232,52
+322,Cat,Domestic Shorthair,1,Small,Female,Gray,1,1,5.9,5.1,19,116
+323,Cat,Bengal,11,Medium,Female,Gray,1,1,6.0,4.9,64,98
+324,Dog,Poodle,31,Large,Male,Gray,1,1,8.6,4.5,6,103
+325,Rabbit,Mini Rex,47,Medium,Male,White,1,1,9.4,8.3,27,37
+326,Cat,Mixed Breed,2,Small,Male,Brown,1,1,10.0,6.3,9,113
+327,Cat,Siamese,49,Medium,Male,White,1,0,7.5,5.7,9,92
+328,Cat,Domestic Shorthair,33,Medium,Female,Black,0,0,6.0,3.4,4,111
+329,Dog,Labrador,3,Medium,Female,Orange,1,1,6.6,5.4,25,184
+330,Dog,Golden Retriever,75,Small,Male,Orange,1,0,7.6,6.5,3,57
+331,Dog,Golden Retriever,46,Small,Male,Orange,0,1,7.5,4.2,108,135
+332,Cat,Ragdoll,28,Medium,Male,Gray,1,1,9.5,10.0,26,117
+333,Dog,Chihuahua,32,Large,Male,Orange,1,1,5.5,4.6,82,240
+334,Dog,Beagle,8,Medium,Female,Gray,1,1,5.8,9.1,174,241
+335,Dog,Beagle,79,Medium,Male,Black,1,1,7.0,6.8,50,207
+336,Dog,Labrador,4,XLarge,Female,White,0,1,8.1,6.0,104,142
+337,Cat,Siamese,3,Small,Female,White,1,1,6.8,6.6,6,96
+338,Cat,Maine Coon,17,Small,Female,White,0,1,6.7,7.0,79,146
+339,Dog,Beagle,31,Medium,Male,Gray,1,0,9.3,7.4,14,98
+340,Dog,German Shepherd,31,Large,Male,Mixed,0,1,8.2,5.2,28,170
+341,Dog,Mixed Breed,2,Large,Male,Mixed,0,1,6.0,8.0,46,88
+342,Dog,Poodle,13,Medium,Male,Brown,1,0,6.7,6.5,105,83
+343,Dog,Beagle,24,XLarge,Female,Mixed,1,1,8.3,4.6,108,151
+344,Dog,Mixed Breed,8,Large,Male,Brown,1,1,5.6,6.2,4,59
+345,Dog,Bulldog,74,Small,Female,Black,1,0,8.3,9.6,20,58
+346,Cat,Persian,2,Medium,Male,Brown,1,1,7.0,7.4,70,100
+347,Cat,Persian,2,Small,Female,Black,0,1,8.0,7.0,54,119
+348,Dog,Bulldog,42,Large,Female,Orange,1,0,7.7,6.3,1,182
+349,Dog,Beagle,10,Medium,Female,White,1,1,5.8,6.4,26,212
+350,Cat,Domestic Shorthair,113,Medium,Male,Mixed,1,0,6.5,7.4,79,137
+351,Dog,Bulldog,63,Medium,Female,Gray,1,0,9.7,6.5,60,91
+352,Cat,Maine Coon,17,Medium,Female,Black,1,1,10.0,7.8,23,145
+353,Cat,Maine Coon,3,Small,Male,Mixed,1,0,4.9,7.6,59,42
+354,Dog,Poodle,29,Large,Female,Gray,1,1,9.1,4.9,36,197
+355,Dog,Chihuahua,12,Medium,Male,Gray,1,1,7.9,8.0,109,228
+356,Cat,Siamese,65,Large,Male,White,1,1,10.0,5.3,39,102
+357,Dog,Mixed Breed,13,Large,Female,Orange,0,1,6.7,5.2,23,60
+358,Cat,Domestic Shorthair,24,Small,Female,Orange,1,0,8.8,7.0,89,115
+359,Rabbit,Holland Lop,7,Medium,Male,Brown,1,1,7.0,7.5,2,81
+360,Cat,Ragdoll,7,Small,Female,Mixed,0,1,9.4,8.1,103,138
+361,Dog,Mixed Breed,153,Large,Male,Orange,1,0,10.0,3.1,53,153
+362,Cat,Siamese,70,Medium,Male,White,0,1,7.8,8.4,127,90
+363,Dog,Bulldog,33,Small,Female,Mixed,1,1,5.8,7.7,12,131
+364,Dog,Chihuahua,14,XLarge,Male,Gray,1,0,9.6,5.7,53,77
+365,Rabbit,Holland Lop,42,Small,Female,Black,0,1,8.3,6.6,74,131
+366,Dog,Beagle,1,Medium,Female,Black,1,1,8.1,7.4,54,124
+367,Rabbit,Lionhead,7,Medium,Male,Orange,1,0,9.9,1.0,10,119
+368,Cat,Mixed Breed,5,Medium,Female,Brown,0,0,5.8,4.7,14,125
+369,Dog,Chihuahua,1,Small,Female,Black,1,0,6.4,9.1,37,136
+370,Dog,Mixed Breed,2,Small,Female,Brown,1,1,8.4,5.9,26,119
+371,Dog,Chihuahua,17,Large,Female,Black,1,1,6.4,6.8,59,156
+372,Dog,Beagle,31,Small,Female,Brown,1,1,7.0,6.8,21,239
+373,Dog,Bulldog,22,XLarge,Female,Brown,1,0,9.4,8.3,88,155
+374,Cat,Mixed Breed,63,Medium,Male,Gray,1,1,8.1,6.3,25,110
+375,Dog,German Shepherd,23,Medium,Female,White,1,1,5.7,6.4,1,59
+376,Dog,Labrador,39,Medium,Male,Black,1,1,8.1,7.3,1,54
+377,Cat,Siamese,43,Medium,Male,Mixed,0,1,9.4,8.5,46,149
+378,Dog,German Shepherd,4,Medium,Female,Orange,1,1,7.8,9.1,34,108
+379,Cat,Bengal,9,Medium,Female,White,1,1,8.8,6.4,35,118
+380,Dog,Chihuahua,23,XLarge,Male,Gray,1,1,6.7,6.1,70,216
+381,Dog,Labrador,1,Large,Male,Gray,0,1,7.9,6.7,21,141
+382,Cat,Domestic Shorthair,4,Small,Female,Gray,0,1,5.1,9.4,242,124
+383,Cat,Ragdoll,1,Small,Male,Orange,1,1,8.4,8.4,130,91
+384,Cat,Ragdoll,34,Medium,Male,Black,1,1,8.0,6.1,1,105
+385,Cat,Domestic Shorthair,27,Medium,Female,Black,1,1,5.6,4.1,101,83
+386,Cat,Mixed Breed,82,Medium,Male,Brown,1,1,9.8,9.0,51,141
+387,Dog,Poodle,58,Small,Male,Brown,1,1,8.4,9.2,31,241
+388,Dog,Beagle,12,XLarge,Female,Mixed,1,1,6.5,5.0,39,170
+389,Cat,Persian,9,Small,Female,Brown,0,0,8.5,6.2,82,39
+390,Cat,Bengal,1,Medium,Female,Orange,1,1,6.0,8.6,135,65
+391,Rabbit,Mini Rex,46,Medium,Female,White,1,0,6.2,7.7,36,31
+392,Dog,Labrador,41,Large,Male,Black,1,1,6.0,3.4,9,115
+393,Dog,Golden Retriever,39,Medium,Male,Brown,1,1,6.0,5.0,45,115
+394,Cat,Ragdoll,15,Medium,Male,Orange,1,1,8.2,8.0,3,76
+395,Dog,German Shepherd,20,Small,Male,Orange,1,0,7.6,7.4,45,95
+396,Rabbit,Lionhead,21,Medium,Male,Mixed,0,1,8.6,8.2,74,140
+397,Cat,Domestic Shorthair,49,Small,Female,Brown,1,1,3.3,8.4,19,61
+398,Dog,Bulldog,15,Medium,Male,Mixed,0,1,6.9,7.4,3,187
+399,Cat,Bengal,42,Small,Male,Gray,1,1,6.9,7.8,53,80
+400,Cat,Persian,17,Medium,Female,Gray,1,1,7.6,6.0,18,96
+401,Dog,Golden Retriever,5,Large,Male,Gray,1,1,7.5,7.2,12,218
+402,Cat,Domestic Shorthair,19,Medium,Male,Brown,1,1,7.8,7.6,52,106
+403,Dog,Mixed Breed,70,Large,Female,Orange,1,1,7.6,10.0,157,162
+404,Cat,Mixed Breed,54,Medium,Female,Orange,1,1,6.8,5.5,61,96
+405,Dog,Labrador,24,Small,Male,Black,0,1,6.9,8.3,30,115
+406,Cat,Ragdoll,32,Medium,Female,Gray,1,1,7.4,6.8,41,97
+407,Dog,Mixed Breed,69,Large,Male,Brown,1,1,8.3,8.3,6,167
+408,Dog,Beagle,19,Small,Male,Black,1,1,7.6,6.8,75,200
+409,Cat,Bengal,73,Small,Female,Orange,1,1,6.3,9.1,41,128
+410,Dog,Beagle,99,Medium,Male,Black,1,1,6.2,5.7,151,144
+411,Dog,Chihuahua,26,Small,Female,Gray,1,1,8.3,7.3,174,53
+412,Rabbit,Mini Rex,32,Small,Female,White,1,1,8.6,7.8,19,105
+413,Rabbit,Mixed Breed,25,Small,Male,Gray,1,0,9.1,5.8,201,104
+414,Cat,Bengal,9,Medium,Male,Gray,1,1,6.8,7.5,141,95
+415,Cat,Bengal,10,Small,Female,Brown,0,1,4.7,8.8,45,62
+416,Dog,Beagle,34,Medium,Female,White,1,0,8.1,6.9,18,123
+417,Dog,Labrador,14,XLarge,Female,Mixed,0,1,6.4,8.4,62,155
+418,Dog,Mixed Breed,7,Large,Female,White,1,1,7.3,5.8,14,145
+419,Cat,Ragdoll,12,Small,Male,White,1,1,7.7,5.0,44,143
+420,Cat,Siamese,141,Medium,Female,Orange,1,1,8.3,8.3,1,111
+421,Cat,Ragdoll,3,Small,Male,Black,1,1,8.8,6.0,44,42
+422,Cat,Mixed Breed,15,Small,Female,Orange,1,1,9.3,4.0,136,97
+423,Dog,Bulldog,3,Small,Female,Mixed,1,1,9.5,5.6,12,98
+424,Dog,German Shepherd,15,XLarge,Male,White,0,1,7.7,9.4,67,151
+425,Dog,Golden Retriever,41,Large,Male,Brown,1,1,5.0,8.9,15,50
+426,Dog,Golden Retriever,11,Large,Female,Mixed,1,1,6.6,5.0,55,223
+427,Dog,Golden Retriever,63,XLarge,Male,Gray,0,1,9.6,4.4,54,111
+428,Cat,Domestic Shorthair,33,Large,Male,Gray,1,0,7.7,6.3,9,62
+429,Dog,Golden Retriever,56,Large,Male,Orange,1,1,10.0,8.9,40,115
+430,Dog,Labrador,4,Large,Male,Mixed,0,1,6.9,6.6,88,199
+431,Dog,Golden Retriever,5,Medium,Female,Orange,1,0,10.0,6.7,21,216
+432,Cat,Persian,15,Small,Male,Brown,1,1,7.5,5.9,55,53
+433,Cat,Siamese,10,Medium,Female,Gray,1,1,6.9,6.5,50,34
+434,Dog,Poodle,49,Large,Female,Orange,1,0,6.4,8.5,13,108
+435,Dog,Golden Retriever,65,XLarge,Female,Black,0,1,8.5,7.2,112,205
+436,Cat,Siamese,38,Small,Female,Orange,1,1,5.4,6.6,37,120
+437,Dog,German Shepherd,95,Large,Male,Orange,1,1,6.7,8.2,19,63
+438,Cat,Bengal,8,Medium,Female,White,1,1,7.4,7.1,8,79
+439,Cat,Maine Coon,12,Small,Female,Black,0,1,4.1,8.7,28,70
+440,Dog,Poodle,11,Large,Male,Black,1,1,7.4,5.8,58,149
+441,Dog,Bulldog,42,Large,Male,Brown,1,1,10.0,7.5,43,77
+442,Rabbit,Mini Rex,1,Small,Male,White,1,1,8.1,8.6,58,110
+443,Dog,Labrador,3,Large,Female,Black,1,1,6.5,9.8,70,101
+444,Dog,German Shepherd,27,Medium,Male,White,1,1,6.8,5.0,26,165
+445,Cat,Maine Coon,44,Small,Female,White,1,1,8.0,6.7,33,121
+446,Rabbit,Lionhead,22,Medium,Female,Gray,1,1,6.7,4.6,193,79
+447,Rabbit,Mini Rex,12,Small,Female,Black,1,1,8.2,5.3,154,64
+448,Cat,Bengal,28,Small,Male,Gray,1,1,6.7,7.0,24,79
+449,Dog,Mixed Breed,23,Small,Female,Orange,1,1,6.0,3.4,52,156
+450,Dog,Mixed Breed,2,Medium,Female,Orange,1,1,9.3,7.8,14,94
+451,Cat,Mixed Breed,62,Small,Male,Gray,1,0,8.6,8.0,7,96
+452,Cat,Bengal,57,Small,Female,Orange,1,1,4.7,6.9,65,100
+453,Dog,Poodle,44,Large,Male,Gray,1,1,7.0,5.5,25,231
+454,Cat,Mixed Breed,9,Medium,Male,Brown,0,0,9.1,6.6,8,134
+455,Dog,Mixed Breed,31,Medium,Male,White,1,1,7.3,10.0,64,219
+456,Dog,Golden Retriever,4,Small,Male,Brown,1,1,6.6,6.1,111,118
+457,Dog,Bulldog,4,Medium,Male,Black,1,1,7.1,5.6,121,188
+458,Dog,Chihuahua,45,Medium,Male,Brown,1,1,7.7,2.8,40,78
+459,Dog,Chihuahua,7,Large,Female,Brown,1,1,7.2,8.9,29,160
+460,Dog,Poodle,14,XLarge,Male,Orange,1,0,7.4,4.8,6,141
+461,Dog,Beagle,24,XLarge,Female,Mixed,1,1,7.3,7.2,70,54
+462,Cat,Domestic Shorthair,40,Small,Female,Mixed,1,1,6.0,10.0,130,149
+463,Cat,Bengal,49,Large,Female,Gray,0,1,6.0,7.7,99,123
+464,Cat,Domestic Shorthair,9,Small,Female,Black,1,0,5.9,7.6,62,89
+465,Rabbit,Mini Rex,26,Medium,Male,Mixed,1,1,7.6,6.4,1,103
+466,Dog,Labrador,5,Large,Female,Orange,1,1,8.4,7.6,23,206
+467,Dog,Poodle,46,Large,Male,Black,1,1,6.1,7.1,23,243
+468,Cat,Persian,3,Small,Female,White,1,1,5.2,8.0,101,115
+469,Dog,German Shepherd,10,Medium,Male,Gray,1,0,6.2,2.7,3,50
+470,Rabbit,Mixed Breed,36,Small,Male,Orange,1,1,9.6,7.7,34,67
+471,Dog,Mixed Breed,17,Medium,Female,Brown,1,1,7.0,7.8,6,178
+472,Rabbit,Mini Rex,16,Small,Male,White,1,1,7.2,10.0,48,116
+473,Dog,Labrador,69,Large,Male,Brown,0,0,6.3,7.0,70,192
+474,Cat,Ragdoll,6,Small,Male,Mixed,1,1,8.4,7.4,46,149
+475,Dog,German Shepherd,58,Large,Male,Black,1,1,7.3,7.7,71,207
+476,Rabbit,Mini Rex,8,Small,Female,White,1,1,6.4,7.8,42,69
+477,Dog,Poodle,2,XLarge,Female,Orange,1,1,6.0,4.8,9,151
+478,Cat,Ragdoll,3,Small,Female,Brown,1,1,8.1,8.5,21,148
+479,Rabbit,Mini Rex,5,Medium,Female,Mixed,1,1,7.9,5.3,141,106
+480,Dog,Labrador,12,Medium,Male,Brown,0,0,5.6,7.7,15,111
+481,Cat,Siamese,83,Medium,Female,Black,1,1,9.3,5.5,2,96
+482,Cat,Ragdoll,4,Medium,Female,Black,1,1,6.5,6.6,21,115
+483,Dog,Chihuahua,71,Medium,Male,Mixed,1,1,4.2,6.2,20,103
+484,Cat,Bengal,8,Small,Male,Gray,0,1,9.8,6.6,28,49
+485,Cat,Ragdoll,51,Small,Female,Mixed,1,1,7.3,6.9,36,57
+486,Cat,Domestic Shorthair,7,Small,Female,Gray,1,1,8.2,7.7,219,86
+487,Dog,Beagle,1,Large,Female,Mixed,1,1,10.0,6.8,63,52
+488,Dog,Chihuahua,35,Medium,Male,Mixed,1,1,6.0,8.6,1,125
+489,Rabbit,Holland Lop,60,Medium,Female,Black,0,1,8.2,6.0,56,137
+490,Cat,Ragdoll,2,Medium,Male,Gray,1,1,9.3,7.8,78,66
+491,Dog,Mixed Breed,40,Small,Male,Mixed,1,1,6.1,5.5,101,128
+492,Cat,Siamese,9,Medium,Female,Brown,1,1,9.7,10.0,24,47
+493,Dog,Labrador,7,Medium,Male,Black,1,1,5.4,7.8,16,198
+494,Dog,Mixed Breed,11,Medium,Male,White,0,1,7.4,5.7,82,81
+495,Dog,Beagle,22,Medium,Female,Black,1,1,5.9,10.0,67,61
+496,Dog,Beagle,23,Large,Male,Mixed,0,1,8.5,7.9,34,153
+497,Cat,Siamese,90,Small,Male,Orange,1,1,6.1,5.8,5,102
+498,Dog,Labrador,49,Large,Male,Orange,1,1,6.6,6.8,47,56
+499,Rabbit,Lionhead,10,Small,Female,Black,1,0,6.2,5.0,3,110
+500,Rabbit,Lionhead,12,Large,Male,White,1,0,5.7,5.0,4,105
+501,Cat,Siamese,67,Medium,Male,Black,1,1,6.3,9.2,18,86
+502,Dog,Labrador,10,Medium,Male,White,1,1,7.4,5.4,20,114
+503,Dog,Mixed Breed,63,Large,Female,Mixed,1,1,7.3,4.6,27,237
+504,Cat,Ragdoll,16,Medium,Female,Brown,1,1,7.2,8.1,18,126
+505,Cat,Domestic Shorthair,56,Small,Female,Brown,1,1,6.5,10.0,1,65
+506,Dog,Labrador,22,Medium,Female,White,1,1,7.0,9.1,7,188
+507,Cat,Mixed Breed,8,Small,Female,Gray,1,1,5.1,10.0,5,51
+508,Cat,Domestic Shorthair,13,Medium,Female,Brown,1,1,6.5,10.0,25,111
+509,Rabbit,Lionhead,23,Small,Female,Orange,1,1,7.2,5.4,10,46
+510,Cat,Domestic Shorthair,24,Small,Male,Black,0,1,7.9,6.4,15,73
+511,Cat,Persian,4,Small,Male,Mixed,1,1,7.8,4.2,28,81
+512,Dog,Beagle,28,Large,Female,Gray,0,0,5.7,4.9,12,127
+513,Rabbit,Lionhead,57,Small,Female,Orange,1,1,8.1,8.9,12,51
+514,Cat,Bengal,15,Medium,Female,Black,1,1,7.7,7.5,80,137
+515,Dog,Beagle,3,XLarge,Male,Orange,1,1,9.7,9.6,35,172
+516,Dog,Beagle,17,Medium,Male,Gray,1,1,5.3,5.4,87,242
+517,Dog,Poodle,34,Medium,Male,White,1,1,7.3,6.0,32,229
+518,Cat,Siamese,49,Small,Male,Black,1,0,9.0,8.1,107,59
+519,Rabbit,Mixed Breed,1,Medium,Female,Orange,1,0,7.1,8.9,13,68
+520,Dog,Chihuahua,38,Medium,Male,Mixed,0,1,6.1,4.1,43,130
+521,Cat,Domestic Shorthair,92,Small,Male,Mixed,1,1,6.3,6.6,31,139
+522,Dog,Golden Retriever,34,Large,Male,Orange,1,0,8.7,7.7,112,60
+523,Rabbit,Mixed Breed,9,Small,Female,Gray,1,1,5.2,8.4,24,98
+524,Cat,Domestic Shorthair,16,Small,Female,Gray,1,0,7.0,8.8,86,99
+525,Cat,Domestic Shorthair,6,Medium,Female,Mixed,1,1,6.2,6.9,37,118
+526,Dog,Beagle,180,Medium,Male,Mixed,1,1,6.3,4.8,55,54
+527,Dog,Labrador,73,Medium,Male,Gray,0,1,8.2,3.5,98,80
+528,Dog,Golden Retriever,29,Large,Male,White,1,1,6.9,6.7,260,65
+529,Dog,Chihuahua,26,Medium,Female,Brown,1,1,7.8,6.5,59,243
+530,Cat,Domestic Shorthair,1,Small,Female,Orange,0,1,5.6,5.6,16,63
+531,Cat,Persian,19,Large,Male,White,0,1,8.7,8.6,15,137
+532,Rabbit,Mixed Breed,3,Small,Male,Orange,1,1,7.8,4.9,16,84
+533,Rabbit,Lionhead,30,Medium,Female,Mixed,1,0,9.4,5.8,4,107
+534,Cat,Mixed Breed,11,Small,Male,White,1,1,6.9,9.1,2,102
+535,Cat,Domestic Shorthair,52,Small,Male,Mixed,0,1,8.2,5.6,39,49
+536,Rabbit,Lionhead,53,Small,Male,Mixed,1,0,8.7,7.6,74,109
+537,Cat,Mixed Breed,47,Small,Female,Mixed,1,1,8.1,7.0,1,87
+538,Dog,Beagle,3,Small,Female,Black,1,1,10.0,7.4,37,185
+539,Dog,Poodle,19,Large,Female,Brown,1,1,5.0,8.6,20,101
+540,Dog,Poodle,4,Large,Female,Mixed,1,1,7.8,7.6,100,124
+541,Rabbit,Mini Rex,1,Small,Female,Orange,1,1,6.9,4.5,7,135
+542,Cat,Domestic Shorthair,12,Large,Female,Gray,1,1,6.8,4.8,37,104
+543,Dog,Beagle,6,Medium,Female,Brown,1,1,9.7,7.5,159,174
+544,Cat,Bengal,9,Small,Female,Orange,1,1,6.6,5.3,19,91
+545,Cat,Persian,54,Small,Female,Black,1,1,8.8,8.7,60,63
+546,Dog,Poodle,8,Large,Male,Mixed,1,1,5.9,7.6,96,225
+547,Dog,Beagle,26,Large,Male,Orange,1,1,9.0,3.9,9,146
+548,Cat,Mixed Breed,25,Medium,Male,Orange,1,1,7.5,10.0,220,48
+549,Dog,Golden Retriever,50,Medium,Male,Orange,1,1,7.1,6.3,74,62
+550,Cat,Domestic Shorthair,19,Small,Female,Brown,1,1,5.2,6.6,6,143
+551,Dog,Chihuahua,48,Large,Male,Mixed,1,1,7.1,7.8,16,140
+552,Cat,Siamese,4,Small,Male,Orange,1,1,6.5,6.8,44,149
+553,Cat,Persian,11,Small,Male,Gray,1,1,10.0,8.7,97,116
+554,Cat,Siamese,28,Small,Female,Mixed,1,1,7.6,5.2,9,95
+555,Cat,Mixed Breed,35,Small,Male,White,1,1,6.6,9.1,59,101
+556,Dog,Golden Retriever,18,Medium,Male,Gray,1,1,6.5,8.2,14,123
+557,Dog,Bulldog,68,XLarge,Male,Black,0,1,5.5,5.6,73,216
+558,Dog,Mixed Breed,15,Large,Female,Brown,1,0,9.8,7.5,51,240
+559,Cat,Domestic Shorthair,15,Medium,Male,White,0,1,9.4,9.2,33,100
+560,Cat,Maine Coon,1,Small,Female,Brown,1,1,7.4,7.9,47,78
+561,Cat,Bengal,24,Medium,Female,Brown,1,1,10.0,7.3,94,58
+562,Dog,Bulldog,6,Large,Male,Orange,1,0,7.5,8.1,21,239
+563,Dog,Bulldog,27,Large,Female,Gray,0,1,9.1,8.3,65,187
+564,Dog,Labrador,7,Small,Female,White,1,1,8.3,6.1,7,158
+565,Dog,Labrador,45,XLarge,Male,Orange,1,0,6.6,7.3,54,111
+566,Cat,Ragdoll,13,Small,Female,White,1,1,7.8,8.5,62,140
+567,Dog,German Shepherd,13,XLarge,Male,Mixed,1,0,8.1,7.2,26,248
+568,Dog,German Shepherd,67,Small,Male,Mixed,0,1,5.5,5.7,71,219
+569,Cat,Ragdoll,6,Small,Male,Gray,1,1,7.9,7.5,36,136
+570,Dog,Beagle,39,Small,Female,Orange,1,1,9.2,6.3,123,223
+571,Dog,Golden Retriever,18,Large,Male,White,0,1,6.5,8.0,5,135
+572,Cat,Bengal,36,Small,Male,Mixed,1,1,7.2,9.6,6,46
+573,Dog,Bulldog,35,XLarge,Male,Orange,1,1,5.8,8.2,83,171
+574,Cat,Ragdoll,61,Medium,Female,Brown,0,1,6.8,5.5,83,30
+575,Cat,Persian,4,Medium,Male,Mixed,0,1,6.9,7.5,28,47
+576,Rabbit,Mini Rex,57,Medium,Female,Black,1,1,9.9,2.4,149,92
+577,Dog,Beagle,42,Large,Female,White,1,1,7.0,6.8,51,169
+578,Cat,Persian,19,Medium,Male,Mixed,1,1,6.7,8.7,182,48
+579,Dog,Poodle,180,Medium,Female,Gray,1,1,7.4,7.7,34,183
+580,Dog,Poodle,21,Large,Male,White,1,0,4.9,7.2,10,155
+581,Dog,Golden Retriever,10,XLarge,Female,Black,1,1,4.0,10.0,26,227
+582,Rabbit,Mini Rex,7,Small,Male,White,1,1,5.4,3.9,177,83
+583,Dog,Chihuahua,67,XLarge,Male,White,1,1,8.0,4.3,20,77
+584,Dog,Chihuahua,8,Small,Female,Mixed,1,0,7.5,7.9,141,156
+585,Cat,Persian,3,Small,Male,White,1,1,8.8,8.6,71,115
+586,Dog,Mixed Breed,15,Small,Male,Gray,1,1,5.2,8.7,26,246
+587,Dog,Golden Retriever,153,Small,Female,Black,1,1,7.2,6.0,35,77
+588,Dog,Bulldog,65,XLarge,Female,Mixed,0,1,5.1,5.5,42,235
+589,Dog,Poodle,59,XLarge,Female,Black,0,1,7.9,5.2,49,244
+590,Dog,Bulldog,13,Large,Female,Gray,1,0,5.4,7.6,3,195
+591,Dog,Bulldog,1,XLarge,Female,White,1,1,7.1,5.2,122,53
+592,Cat,Persian,72,Small,Male,White,1,0,7.8,9.0,40,110
+593,Dog,German Shepherd,12,Small,Male,Mixed,1,1,6.9,7.0,120,226
+594,Dog,Mixed Breed,1,Large,Male,Black,0,1,4.1,5.7,44,177
+595,Cat,Persian,4,Medium,Female,White,1,1,10.0,5.7,25,35
+596,Dog,Chihuahua,18,Small,Female,Brown,1,1,6.8,4.2,37,155
+597,Cat,Persian,60,XLarge,Male,White,1,0,5.1,5.6,79,84
+598,Dog,Golden Retriever,34,Large,Female,White,1,1,8.6,6.0,17,145
+599,Dog,Poodle,4,XLarge,Male,Orange,1,1,8.7,7.7,141,176
+600,Dog,German Shepherd,135,Medium,Male,Black,1,1,7.0,6.8,28,142
+601,Dog,Golden Retriever,7,Large,Female,Black,1,1,9.8,5.5,140,115
+602,Dog,Chihuahua,21,Large,Female,Brown,0,1,6.4,4.8,95,107
+603,Dog,Labrador,24,Large,Female,Brown,0,1,7.8,6.6,65,60
+604,Dog,Labrador,60,Medium,Female,Brown,1,0,8.3,3.3,28,160
+605,Dog,Bulldog,3,XLarge,Female,Black,1,0,9.8,6.4,39,153
+606,Dog,Mixed Breed,20,XLarge,Female,Orange,1,1,4.6,9.0,81,114
+607,Dog,Bulldog,35,Small,Male,Orange,0,1,10.0,6.6,35,177
+608,Dog,German Shepherd,8,Small,Female,Gray,1,1,9.3,7.3,60,66
+609,Dog,Beagle,35,Large,Male,Black,1,0,8.2,7.1,70,163
+610,Cat,Bengal,3,Small,Male,Gray,0,1,6.3,4.5,32,101
+611,Dog,Chihuahua,180,Large,Male,White,1,0,6.2,10.0,34,115
+612,Cat,Domestic Shorthair,12,Small,Female,Brown,1,1,7.9,6.3,9,133
+613,Cat,Maine Coon,42,Medium,Male,Gray,1,1,8.2,7.0,12,119
+614,Dog,Chihuahua,13,Large,Female,Mixed,0,0,8.0,5.8,105,181
+615,Cat,Domestic Shorthair,35,Small,Female,Gray,1,1,7.7,9.0,82,126
+616,Cat,Siamese,25,Medium,Female,Black,1,1,8.1,4.4,1,84
+617,Dog,German Shepherd,8,Medium,Female,Brown,1,1,4.2,9.3,91,206
+618,Dog,Beagle,111,Small,Female,Brown,1,1,7.1,6.5,1,110
+619,Cat,Ragdoll,80,Medium,Male,Orange,1,1,5.4,6.0,27,75
+620,Cat,Mixed Breed,3,Large,Female,Gray,1,1,7.4,5.9,3,65
+621,Dog,Mixed Breed,14,Medium,Male,Orange,0,1,9.5,10.0,156,102
+622,Dog,Chihuahua,18,Medium,Female,Gray,1,1,6.1,4.1,161,54
+623,Dog,German Shepherd,9,Medium,Female,Black,1,1,6.4,6.0,42,163
+624,Dog,Bulldog,35,Medium,Female,Black,1,1,6.2,4.7,22,110
+625,Cat,Domestic Shorthair,18,Small,Male,White,1,1,6.4,3.7,32,63
+626,Dog,Poodle,68,Large,Male,Gray,0,1,8.3,9.3,64,235
+627,Dog,Beagle,48,Small,Male,Gray,1,0,8.7,7.0,11,63
+628,Cat,Persian,118,Large,Male,Brown,1,1,9.7,4.9,26,119
+629,Dog,Chihuahua,38,Small,Female,Brown,1,1,6.0,8.5,60,128
+630,Dog,Bulldog,11,XLarge,Female,Orange,1,0,8.5,6.3,22,231
+631,Cat,Ragdoll,39,Medium,Male,White,1,1,8.8,5.8,1,78
+632,Cat,Persian,13,Medium,Male,Black,1,1,10.0,8.0,31,148
+633,Dog,Mixed Breed,5,Small,Male,Gray,1,0,6.1,6.2,60,65
+634,Dog,Bulldog,10,Large,Male,Orange,1,1,4.5,5.3,169,100
+635,Dog,Labrador,12,Large,Female,White,1,1,7.1,8.3,1,50
+636,Dog,Mixed Breed,92,XLarge,Female,Brown,1,1,10.0,6.7,34,89
+637,Dog,Bulldog,9,Large,Female,White,1,0,5.9,8.3,26,67
+638,Dog,Golden Retriever,12,Medium,Male,Orange,1,1,8.2,6.3,12,83
+639,Dog,Beagle,16,XLarge,Male,Black,1,1,4.2,8.8,45,238
+640,Dog,German Shepherd,39,XLarge,Female,Brown,0,1,10.0,7.0,8,149
+641,Dog,Labrador,4,Large,Male,Mixed,1,1,4.7,8.9,15,198
+642,Dog,Chihuahua,110,XLarge,Male,Brown,1,1,3.9,8.8,68,178
+643,Dog,Mixed Breed,72,Large,Male,Black,1,1,7.6,9.2,27,204
+644,Dog,Mixed Breed,30,Large,Female,Brown,1,1,7.7,7.1,227,228
+645,Dog,Poodle,40,Large,Male,Orange,0,1,9.6,7.7,21,188
+646,Cat,Ragdoll,16,Medium,Female,Brown,0,0,8.8,6.6,28,74
+647,Cat,Siamese,1,Small,Male,Gray,1,1,4.5,5.4,16,97
+648,Cat,Maine Coon,11,Medium,Male,White,1,1,7.3,10.0,12,149
+649,Cat,Siamese,22,Medium,Female,Orange,1,1,6.5,5.6,114,143
+650,Dog,Beagle,11,Medium,Female,Black,1,1,5.5,8.6,62,141
+651,Dog,Beagle,31,Medium,Female,Orange,1,0,8.2,8.3,18,232
+652,Dog,Golden Retriever,10,Large,Female,Gray,1,0,9.1,7.3,54,204
+653,Cat,Mixed Breed,8,Medium,Male,Brown,1,1,6.3,6.7,151,48
+654,Cat,Siamese,71,Small,Male,Brown,0,1,7.0,6.7,3,96
+655,Dog,Bulldog,57,XLarge,Female,Mixed,0,0,7.1,5.8,13,169
+656,Dog,German Shepherd,25,XLarge,Female,Orange,1,1,6.5,7.2,10,201
+657,Dog,Beagle,49,Large,Male,Brown,0,1,6.9,4.9,91,68
+658,Dog,Beagle,13,Medium,Male,Brown,1,1,6.5,8.3,8,73
+659,Cat,Persian,32,Large,Male,Gray,0,1,7.7,6.6,16,116
+660,Cat,Mixed Breed,39,Medium,Female,Black,0,1,6.6,5.3,35,139
+661,Dog,Chihuahua,22,Medium,Female,Mixed,0,1,8.1,4.7,43,94
+662,Rabbit,Mixed Breed,4,Small,Male,Mixed,1,1,6.6,6.8,74,123
+663,Cat,Persian,13,Small,Female,Mixed,1,1,8.5,6.8,23,118
+664,Dog,Labrador,45,Large,Male,White,1,1,6.6,6.1,34,188
+665,Dog,Chihuahua,21,Medium,Female,Orange,1,1,8.4,7.9,151,73
+666,Dog,Beagle,100,Large,Female,Black,1,0,6.2,7.6,15,73
+667,Dog,Poodle,12,Medium,Male,White,0,0,8.8,7.1,12,61
+668,Dog,German Shepherd,23,XLarge,Male,Black,1,1,4.8,5.3,55,184
+669,Dog,Golden Retriever,50,Medium,Female,Orange,1,1,7.5,5.7,66,217
+670,Dog,Golden Retriever,42,Large,Male,Mixed,0,0,6.6,4.5,24,130
+671,Dog,Bulldog,71,XLarge,Female,Gray,1,1,7.4,6.7,10,148
+672,Cat,Siamese,166,Small,Male,Gray,1,1,5.7,8.0,67,40
+673,Dog,Bulldog,20,Medium,Male,Gray,1,1,7.2,4.8,49,128
+674,Dog,Poodle,4,Large,Female,Black,1,1,5.8,6.0,94,72
+675,Dog,Mixed Breed,1,Medium,Male,Orange,1,1,7.1,6.9,83,248
+676,Rabbit,Mixed Breed,9,Medium,Female,Brown,0,1,7.0,8.0,10,98
+677,Dog,Labrador,74,Small,Female,Brown,1,1,8.0,4.3,80,87
+678,Dog,German Shepherd,8,Small,Female,Gray,1,0,7.6,10.0,8,208
+679,Rabbit,Mini Rex,14,Medium,Female,Black,0,1,10.0,8.4,89,122
+680,Cat,Siamese,69,Medium,Male,Brown,1,1,6.7,5.9,66,110
+681,Cat,Maine Coon,1,Medium,Female,Black,0,0,7.3,5.1,37,123
+682,Dog,Poodle,13,Medium,Female,Orange,1,0,10.0,7.5,46,125
+683,Dog,German Shepherd,18,Medium,Female,Gray,1,1,7.2,7.8,4,117
+684,Cat,Bengal,27,Medium,Male,White,0,1,8.9,5.2,1,71
+685,Cat,Siamese,19,Small,Female,Gray,0,1,8.4,5.0,18,115
+686,Cat,Mixed Breed,50,Small,Female,White,1,1,10.0,5.4,77,73
+687,Cat,Domestic Shorthair,1,Small,Male,Brown,1,1,5.4,7.1,28,34
+688,Dog,Chihuahua,6,Medium,Female,Mixed,1,1,5.2,7.1,11,86
+689,Cat,Mixed Breed,20,Medium,Female,White,1,1,5.8,10.0,80,57
+690,Dog,Golden Retriever,45,XLarge,Male,Mixed,1,1,7.8,3.1,11,237
+691,Dog,Labrador,130,Large,Female,Black,0,1,6.0,5.8,76,72
+692,Dog,Mixed Breed,8,Large,Female,Mixed,1,1,4.3,6.0,27,187
+693,Dog,Poodle,1,Large,Male,White,1,1,6.1,7.9,28,119
+694,Dog,Golden Retriever,2,Large,Male,Brown,1,1,8.1,7.9,14,198
+695,Dog,Poodle,16,Large,Male,Brown,1,1,6.1,6.6,103,150
+696,Cat,Mixed Breed,28,Small,Female,Gray,1,1,9.2,9.7,4,78
+697,Dog,Beagle,1,Medium,Female,Brown,1,1,5.8,5.0,7,108
+698,Cat,Domestic Shorthair,7,Large,Male,Black,1,1,7.5,5.7,45,86
+699,Dog,Golden Retriever,14,Small,Female,White,0,0,6.9,4.6,85,70
+700,Dog,Beagle,1,Small,Male,Orange,1,1,7.8,6.7,4,135
+701,Dog,Chihuahua,21,Large,Female,Brown,1,1,7.9,6.4,59,148
+702,Dog,Bulldog,10,Large,Male,Mixed,1,1,9.9,8.4,61,112
+703,Dog,Beagle,15,Large,Male,White,1,1,8.5,10.0,39,95
+704,Dog,German Shepherd,44,Medium,Male,Gray,1,1,6.9,9.7,30,182
+705,Dog,Golden Retriever,26,XLarge,Female,Orange,1,1,8.4,4.8,17,64
+706,Rabbit,Holland Lop,17,Medium,Male,Gray,0,1,8.6,7.1,19,32
+707,Dog,Poodle,117,XLarge,Male,Black,1,0,10.0,8.4,50,160
+708,Cat,Maine Coon,17,Small,Female,Gray,1,1,7.3,8.2,3,103
+709,Dog,Mixed Breed,52,Medium,Male,White,1,1,7.4,10.0,39,129
+710,Cat,Mixed Breed,2,Small,Female,Orange,1,1,9.5,6.6,14,102
+711,Cat,Siamese,22,Small,Male,Gray,1,1,4.5,7.1,28,69
+712,Cat,Bengal,54,Small,Male,Gray,1,0,7.2,10.0,36,141
+713,Dog,Beagle,7,Medium,Male,Mixed,0,1,8.5,7.8,97,136
+714,Dog,Mixed Breed,19,Large,Male,Mixed,1,1,9.1,5.9,38,53
+715,Dog,Mixed Breed,98,Large,Male,Black,0,1,4.2,5.2,11,201
+716,Cat,Maine Coon,6,Medium,Male,White,0,0,5.5,7.4,3,87
+717,Cat,Bengal,1,Small,Male,Gray,1,0,3.8,8.9,44,63
+718,Rabbit,Lionhead,2,Small,Female,White,0,1,8.8,8.9,35,54
+719,Dog,Golden Retriever,4,Small,Male,Brown,1,1,7.8,5.4,50,155
+720,Cat,Maine Coon,8,Small,Female,Black,1,1,9.6,7.2,27,85
+721,Rabbit,Mini Rex,18,Small,Female,Mixed,1,1,7.5,6.2,78,61
+722,Dog,Beagle,56,Large,Female,Black,0,1,10.0,6.7,113,57
+723,Dog,Bulldog,155,XLarge,Female,Black,1,1,6.1,8.6,1,122
+724,Cat,Maine Coon,149,Medium,Female,White,1,1,6.9,6.9,61,51
+725,Cat,Domestic Shorthair,42,Medium,Female,Mixed,1,1,8.1,8.2,1,118
+726,Cat,Maine Coon,47,Medium,Male,Mixed,0,1,6.4,8.2,26,94
+727,Dog,Chihuahua,55,Large,Male,Gray,1,0,8.1,5.9,27,115
+728,Cat,Domestic Shorthair,127,Medium,Male,Gray,1,1,7.3,9.2,53,129
+729,Dog,Beagle,104,Large,Male,White,1,1,7.2,5.0,19,148
+730,Dog,Mixed Breed,2,Large,Male,White,0,1,7.3,4.7,77,232
+731,Dog,Golden Retriever,96,Large,Female,Brown,1,1,8.6,6.1,18,127
+732,Cat,Mixed Breed,79,Small,Female,Orange,1,1,7.0,5.2,18,125
+733,Cat,Ragdoll,14,Medium,Female,Orange,1,1,5.8,8.1,11,50
+734,Dog,Beagle,79,XLarge,Male,Black,1,1,7.6,10.0,51,88
+735,Dog,Chihuahua,10,Large,Male,Gray,1,0,6.5,9.0,3,99
+736,Cat,Persian,1,Small,Male,Mixed,1,1,6.0,5.5,20,48
+737,Dog,Mixed Breed,14,Medium,Male,Black,1,1,4.9,5.2,13,119
+738,Cat,Ragdoll,6,Medium,Female,Mixed,0,1,8.9,8.8,11,43
+739,Dog,Bulldog,62,XLarge,Female,Gray,1,1,8.5,4.9,2,166
+740,Dog,Chihuahua,44,Medium,Male,Gray,1,1,9.6,5.2,9,161
+741,Dog,Golden Retriever,31,XLarge,Female,Brown,0,1,7.5,7.7,26,220
+742,Dog,German Shepherd,61,XLarge,Male,White,1,0,9.1,6.0,31,243
+743,Cat,Mixed Breed,33,Small,Male,White,1,0,6.1,7.2,14,133
+744,Dog,Labrador,21,XLarge,Male,White,1,0,4.6,6.4,47,168
+745,Dog,Chihuahua,47,Medium,Female,Orange,1,0,6.4,6.9,18,147
+746,Cat,Mixed Breed,70,Medium,Female,White,1,1,7.2,8.6,20,94
+747,Dog,Poodle,2,Large,Female,Orange,1,1,8.0,8.1,68,200
+748,Dog,Chihuahua,2,Large,Male,Mixed,1,1,9.4,8.7,36,157
+749,Cat,Bengal,16,Medium,Male,Black,1,0,8.0,8.2,137,130
+750,Cat,Ragdoll,4,Small,Male,Orange,1,1,10.0,8.3,20,87
+751,Dog,Mixed Breed,23,XLarge,Female,Gray,0,1,7.7,7.0,79,54
+752,Rabbit,Mixed Breed,12,Medium,Male,Brown,1,1,7.7,4.4,60,133
+753,Cat,Ragdoll,10,Medium,Male,Brown,1,1,8.0,6.8,99,124
+754,Dog,Golden Retriever,10,Large,Female,Gray,1,1,8.1,7.6,141,206
+755,Dog,German Shepherd,15,Small,Male,Mixed,1,1,8.0,7.1,1,212
+756,Cat,Siamese,28,Small,Female,Black,1,1,5.7,7.8,4,99
+757,Cat,Persian,25,Medium,Female,Brown,1,1,8.8,10.0,50,44
+758,Dog,Labrador,99,Medium,Male,Gray,0,0,10.0,6.1,22,245
+759,Cat,Mixed Breed,4,Large,Male,Brown,1,1,6.2,6.3,76,120
+760,Cat,Ragdoll,1,Medium,Male,Orange,1,1,7.4,9.2,1,39
+761,Dog,Chihuahua,33,Large,Male,Mixed,1,1,5.4,7.2,74,186
+762,Dog,Golden Retriever,102,Large,Female,Brown,1,1,8.6,7.8,6,228
+763,Dog,Chihuahua,55,Large,Female,Mixed,1,1,8.6,5.9,15,63
+764,Cat,Persian,39,Medium,Female,Mixed,1,1,5.2,5.7,156,51
+765,Dog,Bulldog,27,Medium,Female,Orange,1,0,5.5,4.8,2,163
+766,Cat,Maine Coon,3,Medium,Female,Mixed,1,0,4.4,7.3,19,67
+767,Cat,Persian,17,Medium,Female,Orange,1,1,9.9,5.2,3,44
+768,Cat,Ragdoll,98,Medium,Female,Brown,1,1,6.2,5.0,86,99
+769,Dog,Mixed Breed,72,Large,Male,Brown,1,1,7.3,8.2,54,60
+770,Cat,Persian,20,Small,Male,Mixed,1,1,7.0,5.9,72,104
+771,Dog,Chihuahua,9,Small,Male,Orange,1,1,9.0,4.8,33,164
+772,Cat,Ragdoll,53,Medium,Male,Brown,1,1,8.5,4.7,19,59
+773,Dog,German Shepherd,3,Medium,Male,Mixed,1,0,8.4,8.6,1,216
+774,Dog,Poodle,2,Large,Male,Black,1,0,6.3,6.8,14,147
+775,Cat,Ragdoll,19,Small,Female,White,1,1,8.5,6.3,32,115
+776,Dog,Poodle,2,Small,Male,White,1,1,8.9,7.3,49,201
+777,Dog,Poodle,67,Small,Male,Gray,1,1,8.5,7.1,11,129
+778,Cat,Bengal,55,Medium,Female,Mixed,1,0,5.6,6.0,6,33
+779,Cat,Bengal,13,Medium,Female,White,1,1,5.8,6.4,10,143
+780,Cat,Ragdoll,1,Medium,Male,Black,0,1,10.0,8.3,19,35
+781,Cat,Ragdoll,29,Large,Female,Mixed,1,1,10.0,8.5,7,67
+782,Dog,Labrador,3,Medium,Male,White,1,1,7.4,5.5,7,78
+783,Dog,Poodle,39,Medium,Female,White,1,1,7.4,9.3,2,91
+784,Dog,Bulldog,5,Large,Male,Black,0,1,7.7,10.0,87,168
+785,Dog,Poodle,68,Large,Male,Orange,0,1,8.4,6.5,11,111
+786,Cat,Persian,17,Small,Male,White,1,1,5.3,6.4,77,149
+787,Cat,Ragdoll,1,Large,Female,Gray,1,1,7.8,5.4,25,98
+788,Dog,Poodle,81,XLarge,Female,White,1,1,6.0,5.8,45,243
+789,Dog,Golden Retriever,1,Small,Male,White,1,1,7.5,7.6,3,234
+790,Rabbit,Lionhead,10,Small,Female,Black,0,1,6.2,10.0,39,58
+791,Dog,Golden Retriever,1,XLarge,Female,Black,0,1,6.5,8.3,15,78
+792,Cat,Bengal,18,Small,Male,Mixed,0,1,7.8,6.4,4,109
+793,Dog,Bulldog,25,Small,Male,Gray,1,1,6.6,6.2,107,106
+794,Cat,Ragdoll,9,Medium,Female,Brown,1,1,5.9,5.8,41,41
+795,Dog,Poodle,14,Large,Female,Black,1,1,9.7,8.9,12,165
+796,Cat,Mixed Breed,5,Small,Male,Brown,1,0,5.9,6.6,24,102
+797,Rabbit,Mini Rex,8,Small,Female,Gray,1,0,4.0,7.8,19,40
+798,Cat,Bengal,11,Medium,Female,White,1,1,8.4,6.6,54,37
+799,Cat,Mixed Breed,26,Medium,Female,Mixed,1,1,7.1,10.0,42,89
+800,Cat,Siamese,2,Small,Male,White,1,1,7.5,6.0,1,55
+801,Cat,Domestic Shorthair,53,Small,Female,Mixed,1,1,7.7,5.7,9,61
+802,Dog,Chihuahua,7,Large,Female,Brown,0,1,9.4,6.1,29,118
+803,Cat,Maine Coon,33,Large,Male,Gray,1,0,10.0,7.8,26,33
+804,Cat,Bengal,36,Large,Female,Gray,1,1,7.9,9.6,32,127
+805,Dog,Mixed Breed,2,Medium,Male,Black,1,1,5.7,7.8,56,134
+806,Cat,Persian,19,Medium,Male,Brown,1,1,7.7,8.3,51,118
+807,Rabbit,Mini Rex,7,Medium,Male,Mixed,0,1,8.4,8.0,20,144
+808,Cat,Persian,43,Medium,Male,Black,1,1,9.0,4.0,94,147
+809,Dog,Poodle,10,Large,Male,Brown,1,0,7.7,7.0,2,209
+810,Dog,Chihuahua,21,Small,Male,Black,1,1,6.7,6.4,39,236
+811,Rabbit,Holland Lop,10,Medium,Female,Black,1,1,6.1,6.7,134,128
+812,Cat,Ragdoll,2,Small,Male,Gray,0,1,7.3,5.5,35,112
+813,Dog,Beagle,17,Small,Female,Gray,1,1,5.2,8.6,27,136
+814,Cat,Siamese,13,Medium,Male,White,1,1,8.1,7.1,6,80
+815,Cat,Persian,9,Large,Male,White,1,1,7.8,7.1,74,80
+816,Dog,Labrador,31,Medium,Female,Gray,1,1,7.8,6.7,21,204
+817,Cat,Maine Coon,13,Medium,Male,Gray,1,0,8.6,5.9,54,58
+818,Dog,Beagle,4,Medium,Male,Black,0,1,9.7,3.8,9,73
+819,Dog,Beagle,32,XLarge,Male,White,1,1,7.4,7.5,1,136
+820,Dog,Mixed Breed,28,Large,Male,Gray,1,0,7.6,7.2,16,116
+821,Cat,Persian,13,Small,Female,Brown,0,1,6.9,8.0,14,131
+822,Dog,Poodle,42,Medium,Male,Brown,1,0,8.3,7.1,93,191
+823,Dog,German Shepherd,65,Medium,Male,White,1,1,7.5,5.1,90,117
+824,Dog,German Shepherd,14,Small,Male,Brown,1,1,9.2,5.6,34,221
+825,Dog,Beagle,79,Small,Female,Mixed,1,1,9.2,9.4,1,225
+826,Cat,Persian,1,Medium,Male,Black,1,1,8.0,7.6,11,44
+827,Dog,Labrador,6,Medium,Male,White,1,1,7.4,8.4,45,168
+828,Dog,Bulldog,11,Large,Female,Mixed,1,1,7.1,8.7,4,81
+829,Cat,Persian,175,Small,Male,Gray,1,1,8.2,5.2,54,123
+830,Dog,Mixed Breed,9,Large,Female,Mixed,0,1,8.2,6.4,1,194
+831,Dog,Chihuahua,4,Medium,Female,Brown,1,1,7.1,8.2,51,234
+832,Dog,Poodle,62,Small,Female,Black,0,1,7.9,5.5,83,216
+833,Dog,Golden Retriever,5,Large,Female,Gray,1,1,6.3,6.3,28,209
+834,Dog,German Shepherd,49,Small,Female,Orange,1,1,8.2,6.1,79,245
+835,Dog,Mixed Breed,1,XLarge,Male,Black,1,1,6.5,5.7,68,179
+836,Dog,Bulldog,106,Large,Male,Brown,1,1,8.7,6.8,50,127
+837,Cat,Ragdoll,14,Medium,Female,Black,1,1,7.0,6.1,26,108
+838,Dog,Mixed Breed,1,Small,Male,Orange,1,1,10.0,6.3,14,87
+839,Cat,Persian,29,Small,Male,Orange,1,1,7.6,7.5,88,38
+840,Cat,Ragdoll,71,Small,Female,Black,0,0,7.9,8.8,47,133
+841,Dog,Poodle,54,Large,Female,Gray,1,1,5.4,8.4,71,83
+842,Cat,Ragdoll,45,Small,Male,Mixed,1,1,9.6,7.3,36,64
+843,Dog,Bulldog,36,Small,Male,Gray,1,1,7.4,10.0,8,220
+844,Rabbit,Mini Rex,16,Small,Female,Orange,0,1,10.0,8.2,174,138
+845,Dog,Bulldog,18,Large,Male,White,0,1,7.6,8.4,9,213
+846,Dog,Golden Retriever,1,Medium,Female,White,1,0,7.2,6.7,108,119
+847,Dog,Labrador,68,Large,Female,Gray,1,0,6.7,6.3,10,85
+848,Rabbit,Mini Rex,7,Small,Female,White,1,1,8.5,7.7,21,126
+849,Dog,Bulldog,24,Large,Male,Gray,0,1,8.3,8.6,26,118
+850,Cat,Mixed Breed,9,Small,Female,Brown,1,1,5.5,7.3,114,148
+851,Dog,Labrador,24,Large,Female,Gray,1,1,6.6,5.9,98,154
+852,Cat,Mixed Breed,16,Small,Female,Brown,1,1,8.6,4.7,77,106
+853,Dog,Poodle,11,Medium,Female,Mixed,1,1,6.5,4.2,21,199
+854,Cat,Persian,12,Small,Female,Orange,0,1,6.3,7.1,1,82
+855,Dog,Beagle,41,Medium,Male,White,1,1,7.8,8.5,51,156
+856,Dog,German Shepherd,60,Medium,Male,Mixed,1,1,7.6,2.9,23,208
+857,Dog,Poodle,19,XLarge,Male,Mixed,1,1,6.8,5.9,63,102
+858,Dog,Mixed Breed,13,XLarge,Female,Orange,1,0,10.0,5.6,71,166
+859,Cat,Mixed Breed,1,Small,Male,Black,1,1,7.3,7.7,26,38
+860,Dog,German Shepherd,40,XLarge,Female,Black,1,0,5.6,5.8,62,142
+861,Cat,Bengal,9,Small,Male,Mixed,1,0,5.1,4.8,82,116
+862,Dog,Poodle,2,Medium,Male,Mixed,1,1,9.0,5.9,118,146
+863,Dog,Beagle,23,XLarge,Female,Orange,1,1,5.9,5.6,39,135
+864,Dog,Bulldog,8,XLarge,Male,Gray,1,1,7.5,7.0,67,226
+865,Dog,Beagle,10,XLarge,Male,Gray,1,1,6.2,6.6,30,76
+866,Cat,Bengal,8,Small,Male,White,1,1,7.3,7.8,1,34
+867,Dog,Labrador,3,Small,Female,Orange,1,0,8.0,7.0,7,171
+868,Dog,Poodle,45,Large,Male,Black,1,1,5.5,8.8,6,234
+869,Cat,Bengal,30,Medium,Female,Orange,1,1,6.8,6.2,8,118
+870,Rabbit,Holland Lop,13,Small,Female,Orange,1,0,6.5,8.1,1,130
+871,Dog,Labrador,46,XLarge,Female,White,1,1,6.1,7.6,88,74
+872,Dog,Golden Retriever,1,Large,Male,Gray,0,1,6.9,6.5,36,147
+873,Cat,Siamese,40,Small,Male,Mixed,1,1,6.6,8.2,21,50
+874,Dog,Golden Retriever,5,Large,Female,Black,1,1,8.8,5.6,23,113
+875,Dog,Poodle,72,Large,Female,White,1,1,6.4,9.2,28,208
+876,Dog,Labrador,73,Small,Male,Black,1,0,8.2,5.6,3,196
+877,Cat,Bengal,40,XLarge,Male,Black,1,1,8.1,4.6,14,66
+878,Cat,Maine Coon,34,Small,Male,Gray,1,1,5.2,4.4,85,78
+879,Dog,Labrador,13,Small,Male,Mixed,1,1,6.7,7.2,61,147
+880,Dog,Mixed Breed,45,XLarge,Female,Mixed,1,1,7.3,6.0,37,194
+881,Dog,Chihuahua,15,XLarge,Male,Gray,1,1,7.9,7.3,29,83
+882,Cat,Maine Coon,91,Medium,Female,White,0,1,7.1,5.0,13,74
+883,Dog,Golden Retriever,20,XLarge,Female,Brown,0,1,9.1,7.9,28,190
+884,Dog,Golden Retriever,3,Large,Male,White,1,1,7.7,7.3,40,108
+885,Cat,Siamese,28,Large,Male,White,1,1,8.2,6.2,56,145
+886,Dog,Mixed Breed,1,Small,Male,Brown,1,1,6.6,8.1,8,125
+887,Cat,Domestic Shorthair,3,Medium,Male,Black,1,1,8.2,8.0,75,35
+888,Dog,Beagle,7,Large,Male,Orange,1,1,10.0,7.2,19,150
+889,Dog,Golden Retriever,9,Small,Male,Brown,1,1,8.3,8.6,31,159
+890,Dog,Golden Retriever,36,Large,Male,Orange,1,1,9.2,9.0,42,242
+891,Cat,Siamese,71,Medium,Female,Black,1,1,7.1,5.6,30,141
+892,Cat,Maine Coon,38,Medium,Female,Brown,1,1,8.9,9.0,38,38
+893,Cat,Siamese,33,Small,Male,Gray,1,1,9.0,5.4,5,90
+894,Dog,Chihuahua,6,XLarge,Female,White,1,1,7.9,8.4,25,129
+895,Cat,Domestic Shorthair,45,Small,Female,Brown,1,1,7.4,8.7,14,34
+896,Dog,Mixed Breed,21,Medium,Male,Brown,1,1,5.3,6.7,4,188
+897,Dog,Poodle,5,XLarge,Female,Black,1,1,7.5,6.9,9,214
+898,Cat,Persian,20,Medium,Male,Gray,1,1,8.3,6.5,41,109
+899,Dog,Mixed Breed,60,Medium,Male,Brown,1,1,6.4,5.5,9,234
+900,Dog,Bulldog,148,Small,Female,Gray,1,1,5.6,5.9,8,203
+901,Dog,Chihuahua,86,Large,Male,Orange,1,1,7.7,7.9,36,155
+902,Dog,Golden Retriever,68,XLarge,Male,Brown,1,1,7.8,8.5,105,198
+903,Dog,Bulldog,1,XLarge,Male,Gray,1,1,5.5,7.0,69,234
+904,Cat,Mixed Breed,43,Medium,Female,White,0,1,7.6,5.2,105,109
+905,Dog,Golden Retriever,30,Small,Female,Black,0,1,7.9,4.9,39,64
+906,Cat,Persian,81,Small,Male,Mixed,0,0,9.5,6.8,23,41
+907,Cat,Maine Coon,2,Small,Male,Gray,1,1,6.8,6.1,58,38
+908,Dog,Chihuahua,18,Medium,Female,Black,0,1,10.0,9.1,13,212
+909,Dog,German Shepherd,20,Medium,Female,Mixed,0,1,7.6,5.7,3,188
+910,Dog,Golden Retriever,30,Medium,Male,Brown,1,1,5.7,8.1,19,155
+911,Cat,Ragdoll,60,Medium,Female,Brown,1,1,7.0,5.9,16,122
+912,Dog,Beagle,10,Medium,Male,Orange,1,1,5.8,6.5,50,138
+913,Cat,Siamese,12,Medium,Female,Black,0,1,7.2,7.3,36,52
+914,Dog,Beagle,46,XLarge,Female,White,1,1,8.2,7.9,6,78
+915,Cat,Domestic Shorthair,4,Medium,Female,White,1,1,7.9,7.8,107,136
+916,Dog,Golden Retriever,28,Large,Female,Gray,1,1,5.8,6.0,40,218
+917,Dog,German Shepherd,45,Large,Male,White,1,1,5.6,7.2,27,145
+918,Rabbit,Mixed Breed,108,Small,Male,Mixed,1,0,8.1,6.3,124,51
+919,Cat,Mixed Breed,28,Small,Female,Black,1,1,8.5,4.4,4,84
+920,Dog,German Shepherd,21,Small,Male,Brown,1,1,6.8,7.4,70,133
+921,Cat,Persian,32,Small,Male,Black,1,0,3.7,9.3,20,103
+922,Dog,Chihuahua,95,Large,Female,Black,0,1,5.8,9.8,53,243
+923,Cat,Maine Coon,46,Large,Female,Brown,0,1,9.0,7.6,120,135
+924,Cat,Persian,3,Large,Male,Mixed,1,1,6.4,7.5,32,56
+925,Dog,Golden Retriever,1,Small,Female,Black,1,1,7.0,2.3,1,118
+926,Dog,Bulldog,21,XLarge,Male,White,1,1,8.3,10.0,1,70
+927,Dog,Chihuahua,29,Medium,Female,Gray,1,1,7.0,9.6,18,169
+928,Dog,Beagle,12,XLarge,Male,Gray,1,1,9.6,8.4,68,135
+929,Cat,Siamese,18,Small,Female,Black,0,1,6.9,7.1,15,50
+930,Dog,Golden Retriever,6,Small,Female,Mixed,1,1,6.2,3.0,18,143
+931,Dog,Labrador,13,Medium,Male,Brown,1,1,9.3,7.3,69,141
+932,Cat,Maine Coon,4,Medium,Female,Orange,0,1,7.6,7.1,5,147
+933,Rabbit,Mixed Breed,8,Small,Male,Mixed,1,0,5.9,4.5,84,74
+934,Dog,Mixed Breed,82,Medium,Male,Black,0,1,8.2,7.8,13,134
+935,Dog,Chihuahua,35,XLarge,Female,Black,1,1,7.1,9.2,2,214
+936,Dog,Golden Retriever,20,XLarge,Female,Orange,0,1,5.8,7.6,5,176
+937,Dog,Golden Retriever,1,Small,Female,Gray,1,1,7.6,7.6,137,137
+938,Cat,Persian,20,Medium,Female,Mixed,0,1,7.3,7.7,27,133
+939,Dog,Mixed Breed,52,Medium,Male,Gray,0,1,5.0,6.4,13,177
+940,Cat,Ragdoll,32,Small,Male,Orange,1,0,5.9,8.4,33,134
+941,Dog,Poodle,59,Large,Female,Brown,1,1,10.0,9.7,51,239
+942,Cat,Bengal,20,Small,Male,Black,1,1,7.6,7.1,17,78
+943,Cat,Persian,35,Medium,Female,White,1,1,9.5,5.6,58,135
+944,Cat,Ragdoll,22,Medium,Male,Gray,1,1,8.0,4.5,13,107
+945,Dog,Mixed Breed,72,Large,Female,Gray,1,1,9.4,7.9,5,118
+946,Dog,Chihuahua,24,Large,Female,Mixed,1,1,8.3,8.1,35,89
+947,Dog,Chihuahua,12,Large,Male,Gray,1,1,6.1,7.7,7,187
+948,Cat,Bengal,2,Small,Female,Brown,1,1,8.4,6.6,126,105
+949,Cat,Domestic Shorthair,14,Small,Male,Orange,1,1,6.1,7.5,1,120
+950,Cat,Persian,15,Medium,Female,Brown,1,1,8.9,6.0,63,145
+951,Cat,Persian,25,Medium,Male,Gray,1,1,7.8,5.7,14,53
+952,Cat,Maine Coon,4,Medium,Male,Mixed,1,1,7.5,5.2,84,115
+953,Dog,Beagle,31,Large,Male,Black,1,1,6.8,5.2,2,110
+954,Cat,Siamese,10,Small,Male,Gray,1,1,8.7,8.0,137,90
+955,Dog,Labrador,26,Large,Female,Black,1,1,7.3,6.5,4,84
+956,Dog,Mixed Breed,39,Medium,Female,Mixed,0,1,4.6,5.8,69,109
+957,Dog,Mixed Breed,11,XLarge,Female,Black,1,0,4.9,4.5,32,81
+958,Dog,Mixed Breed,86,Large,Male,Gray,1,1,5.6,8.2,25,139
+959,Dog,Labrador,20,Medium,Female,Gray,1,1,8.7,8.9,14,181
+960,Cat,Bengal,58,Small,Female,Black,0,1,8.8,5.2,82,101
+961,Dog,Mixed Breed,48,XLarge,Female,Brown,1,1,8.0,6.8,10,149
+962,Cat,Ragdoll,12,Small,Female,Brown,1,1,8.0,5.3,57,143
+963,Dog,Golden Retriever,13,Large,Male,Mixed,1,1,9.7,6.7,26,96
+964,Dog,Golden Retriever,34,Large,Female,Brown,0,1,8.0,8.1,292,183
+965,Dog,Bulldog,8,Large,Female,White,0,1,8.5,9.9,42,75
+966,Dog,Bulldog,21,Medium,Male,Black,1,1,7.5,6.2,4,73
+967,Cat,Bengal,104,Medium,Female,White,0,1,6.8,8.3,24,121
+968,Dog,Beagle,5,XLarge,Male,White,1,1,7.1,8.3,3,168
+969,Cat,Bengal,13,Large,Female,Black,1,1,10.0,6.7,15,40
+970,Dog,Bulldog,61,Large,Male,White,1,1,5.9,9.1,18,191
+971,Cat,Domestic Shorthair,5,Large,Male,Mixed,1,1,8.0,6.4,86,130
+972,Rabbit,Holland Lop,13,Small,Female,Mixed,0,1,5.2,7.8,81,54
+973,Cat,Siamese,24,Small,Female,Black,1,1,6.6,6.0,1,63
+974,Dog,Golden Retriever,30,Large,Female,Orange,0,1,8.7,8.0,34,92
+975,Dog,Beagle,96,Small,Female,Orange,0,1,4.8,7.8,11,115
+976,Dog,Poodle,70,Medium,Female,Black,0,1,8.9,9.1,17,159
+977,Cat,Mixed Breed,32,Small,Female,Black,1,1,10.0,10.0,1,45
+978,Dog,Poodle,20,XLarge,Male,Black,1,1,8.0,8.6,62,205
+979,Dog,German Shepherd,22,Large,Male,Brown,0,1,9.4,8.2,135,50
+980,Cat,Siamese,34,Medium,Male,Black,1,1,7.9,6.3,11,125
+981,Dog,Mixed Breed,33,Medium,Male,Mixed,0,1,8.6,2.9,18,159
+982,Cat,Maine Coon,10,Small,Female,Mixed,0,1,8.2,9.3,10,98
+983,Dog,German Shepherd,180,Medium,Male,Gray,1,1,6.7,10.0,119,230
+984,Dog,German Shepherd,2,Large,Male,Orange,0,1,6.6,7.6,1,109
+985,Cat,Persian,11,Small,Male,Orange,1,1,9.3,5.2,39,91
+986,Dog,Bulldog,18,Medium,Female,Black,1,1,7.4,9.5,92,212
+987,Cat,Siamese,91,Small,Female,Orange,0,1,7.3,9.0,9,58
+988,Dog,Golden Retriever,1,Large,Female,Black,1,0,7.3,3.3,40,75
+989,Dog,Chihuahua,3,XLarge,Male,Black,1,1,8.0,7.3,2,208
+990,Cat,Siamese,6,Medium,Female,Orange,1,1,5.7,7.4,75,89
+991,Cat,Maine Coon,9,Small,Male,Orange,1,1,7.2,4.1,14,102
+992,Cat,Bengal,180,Small,Male,Gray,1,1,8.0,5.1,201,47
+993,Dog,Beagle,27,Small,Male,White,1,1,5.6,9.0,114,184
+994,Cat,Maine Coon,11,Small,Female,Gray,1,1,7.8,7.1,59,130
+995,Dog,Poodle,52,Medium,Female,Gray,1,0,6.2,5.3,30,101
+996,Dog,Beagle,50,Small,Female,Orange,0,1,8.0,5.8,65,130
+997,Cat,Mixed Breed,7,Small,Male,Mixed,0,1,10.0,4.8,6,47
+998,Dog,Labrador,8,Medium,Female,Gray,1,1,7.3,7.1,16,76
+999,Rabbit,Mixed Breed,1,Small,Female,Mixed,1,1,5.9,8.4,1,114
+1000,Dog,Chihuahua,2,Large,Female,Orange,1,1,7.9,9.1,46,165
+1001,Dog,Chihuahua,32,XLarge,Male,Brown,1,1,8.2,5.8,73,128
+1002,Dog,Bulldog,62,XLarge,Male,Black,1,1,6.1,6.4,131,72
+1003,Cat,Bengal,4,Small,Male,White,0,0,4.9,7.9,52,88
+1004,Cat,Persian,44,Small,Male,Mixed,1,0,6.1,8.7,59,139
+1005,Cat,Mixed Breed,47,Medium,Female,Brown,1,1,7.4,7.7,101,107
+1006,Cat,Ragdoll,23,Small,Female,Mixed,0,1,6.8,9.3,123,62
+1007,Cat,Mixed Breed,11,Medium,Male,Black,1,1,9.1,10.0,30,65
+1008,Cat,Maine Coon,4,Medium,Female,Black,1,1,8.3,4.1,5,148
+1009,Dog,German Shepherd,96,XLarge,Male,White,1,1,7.7,9.7,28,134
+1010,Dog,Mixed Breed,14,XLarge,Female,Gray,0,1,4.9,9.3,36,231
+1011,Dog,Bulldog,88,Large,Female,Black,0,1,8.4,4.9,44,168
+1012,Rabbit,Holland Lop,25,Medium,Female,White,1,1,10.0,7.8,204,74
+1013,Rabbit,Mixed Breed,5,Small,Male,Mixed,1,1,8.8,8.1,112,54
+1014,Dog,Beagle,61,Small,Female,Mixed,1,1,6.5,5.0,22,161
+1015,Cat,Ragdoll,13,Small,Female,Mixed,1,1,7.3,6.9,5,49
+1016,Cat,Maine Coon,15,Small,Female,Mixed,1,1,8.2,7.3,10,63
+1017,Dog,Beagle,13,Small,Female,Mixed,1,1,9.6,5.1,8,207
+1018,Cat,Siamese,20,Small,Male,Orange,0,1,6.4,6.4,19,89
+1019,Cat,Mixed Breed,41,Medium,Male,Black,0,1,6.8,9.5,94,107
+1020,Dog,Bulldog,39,Small,Male,Black,1,1,7.4,10.0,25,135
+1021,Cat,Bengal,63,Small,Female,Gray,1,1,7.3,5.0,37,137
+1022,Dog,German Shepherd,1,Medium,Female,Gray,1,1,8.7,2.2,8,154
+1023,Cat,Mixed Breed,29,Medium,Female,Orange,1,1,7.9,9.2,30,107
+1024,Rabbit,Lionhead,49,Small,Male,Black,0,1,5.4,10.0,93,122
+1025,Rabbit,Mixed Breed,2,Large,Male,Gray,0,1,6.5,8.6,66,119
+1026,Dog,Mixed Breed,146,Large,Female,White,0,1,6.6,6.5,3,182
+1027,Cat,Bengal,13,Medium,Male,Mixed,0,1,4.2,5.0,89,118
+1028,Cat,Mixed Breed,11,Small,Male,Mixed,1,1,8.9,8.1,14,120
+1029,Dog,German Shepherd,48,Large,Female,Black,1,1,7.7,8.9,49,190
+1030,Cat,Bengal,25,Medium,Male,Mixed,1,1,6.7,5.8,7,69
+1031,Dog,Mixed Breed,30,Medium,Female,Mixed,1,1,8.9,7.5,50,240
+1032,Cat,Persian,15,Small,Male,White,0,1,8.0,6.2,1,67
+1033,Dog,Bulldog,99,Small,Male,Brown,1,1,5.6,8.4,41,183
+1034,Dog,Golden Retriever,15,XLarge,Male,Orange,1,1,8.4,3.3,46,147
+1035,Dog,Chihuahua,21,Small,Male,Gray,0,1,9.6,7.7,12,96
+1036,Cat,Mixed Breed,30,Medium,Female,Brown,0,0,7.3,6.3,124,144
+1037,Dog,Beagle,14,Medium,Female,Gray,1,1,7.4,10.0,2,98
+1038,Cat,Mixed Breed,55,Medium,Male,Brown,1,1,7.7,7.6,100,58
+1039,Dog,German Shepherd,35,Large,Female,Mixed,1,1,5.7,8.3,21,52
+1040,Dog,Chihuahua,1,Small,Male,Gray,1,1,7.7,5.3,56,71
+1041,Dog,Chihuahua,45,Medium,Female,Orange,1,1,6.2,6.6,47,84
+1042,Cat,Mixed Breed,53,Small,Male,Black,1,1,7.5,7.7,8,49
+1043,Dog,Chihuahua,33,Small,Female,White,1,1,7.7,6.4,17,219
+1044,Cat,Persian,12,Medium,Male,Brown,1,1,8.3,6.6,33,85
+1045,Cat,Maine Coon,9,Small,Male,White,1,1,8.4,7.5,84,52
+1046,Cat,Maine Coon,16,Medium,Female,White,1,1,6.1,3.9,139,129
+1047,Dog,Golden Retriever,41,Medium,Male,Gray,0,1,7.8,6.1,1,166
+1048,Dog,Mixed Breed,50,Medium,Male,Black,1,1,8.9,8.4,19,72
+1049,Cat,Domestic Shorthair,67,Medium,Male,Gray,1,1,5.8,6.3,49,120
+1050,Dog,Labrador,73,Large,Male,White,0,1,10.0,10.0,33,77
+1051,Cat,Bengal,115,Small,Female,Mixed,0,1,6.0,7.2,128,133
+1052,Dog,Mixed Breed,18,Large,Female,Orange,1,1,9.9,3.7,1,166
+1053,Rabbit,Lionhead,34,Small,Male,Black,1,0,6.1,7.8,25,118
+1054,Cat,Siamese,88,Medium,Male,Black,1,1,7.4,5.1,49,141
+1055,Rabbit,Holland Lop,26,Small,Female,Mixed,1,1,7.2,7.6,11,62
+1056,Dog,Mixed Breed,26,Medium,Female,White,1,1,5.4,6.0,58,103
+1057,Cat,Siamese,13,Medium,Male,Gray,1,1,8.5,6.1,3,103
+1058,Dog,Beagle,8,Small,Male,Mixed,1,1,8.6,8.9,26,105
+1059,Dog,Chihuahua,180,Medium,Female,Orange,1,0,8.4,4.1,50,59
+1060,Cat,Siamese,23,Small,Male,Brown,1,1,7.1,6.1,13,30
+1061,Cat,Domestic Shorthair,24,Medium,Female,Gray,1,1,6.4,5.9,3,83
+1062,Rabbit,Mini Rex,1,Large,Female,Black,1,1,9.1,9.4,141,45
+1063,Cat,Ragdoll,10,Medium,Female,Mixed,1,1,7.8,6.4,110,114
+1064,Dog,Labrador,20,Large,Male,Gray,1,1,6.4,5.3,117,77
+1065,Dog,Chihuahua,10,Large,Female,Brown,1,1,7.8,7.4,172,70
+1066,Cat,Siamese,15,Small,Female,Orange,1,1,5.0,5.4,9,32
+1067,Dog,Poodle,45,Medium,Male,Mixed,1,1,7.7,5.7,7,69
+1068,Dog,Bulldog,41,XLarge,Female,Orange,0,1,8.5,8.2,1,239
+1069,Dog,Chihuahua,80,Small,Female,Brown,1,1,7.2,1.8,100,164
+1070,Dog,Labrador,42,Medium,Female,Brown,1,1,8.6,5.3,62,145
+1071,Dog,Mixed Breed,12,XLarge,Female,White,0,1,8.7,5.8,45,100
+1072,Dog,German Shepherd,42,Large,Female,Black,1,1,7.9,9.8,118,151
+1073,Dog,Mixed Breed,13,Small,Female,White,1,1,10.0,7.8,38,89
+1074,Dog,Mixed Breed,51,Small,Male,Gray,1,1,9.5,6.9,6,134
+1075,Rabbit,Lionhead,10,Small,Male,Brown,1,1,8.4,6.8,8,89
+1076,Dog,Mixed Breed,2,Large,Male,White,1,1,8.0,7.2,6,242
+1077,Dog,Mixed Breed,25,Medium,Female,Black,1,1,7.1,7.4,16,164
+1078,Cat,Ragdoll,109,Small,Female,Black,1,0,6.5,7.2,21,145
+1079,Dog,Labrador,14,XLarge,Female,Brown,1,1,8.7,10.0,71,205
+1080,Rabbit,Mixed Breed,44,Small,Male,Mixed,1,1,7.2,6.2,9,144
+1081,Cat,Domestic Shorthair,80,Small,Male,White,1,1,6.0,7.3,58,148
+1082,Dog,Chihuahua,54,Medium,Female,Orange,1,0,6.3,7.1,30,63
+1083,Dog,Bulldog,2,Medium,Male,Brown,1,1,6.5,8.7,359,63
+1084,Cat,Siamese,5,Small,Male,Gray,1,1,10.0,5.8,67,33
+1085,Rabbit,Lionhead,54,Medium,Female,White,0,1,8.8,6.3,156,123
+1086,Dog,Beagle,40,XLarge,Male,White,1,0,7.6,4.3,18,83
+1087,Cat,Siamese,1,Small,Male,Brown,1,1,8.1,8.8,5,89
+1088,Dog,Beagle,108,XLarge,Male,Mixed,0,1,8.3,4.3,31,67
+1089,Rabbit,Mixed Breed,24,Small,Male,White,1,1,6.2,8.0,5,71
+1090,Dog,Labrador,1,Large,Female,White,1,1,5.7,10.0,30,83
+1091,Rabbit,Lionhead,9,Small,Female,Gray,1,1,9.1,10.0,14,125
+1092,Cat,Maine Coon,5,Medium,Male,Mixed,1,1,5.5,6.4,30,149
+1093,Cat,Maine Coon,20,Small,Male,Gray,1,1,7.5,6.4,134,147
+1094,Dog,Golden Retriever,8,Large,Male,Orange,1,0,6.4,6.9,15,173
+1095,Dog,Poodle,55,Large,Male,Gray,1,1,7.8,8.6,226,232
+1096,Dog,Bulldog,53,Small,Female,Orange,1,1,7.1,6.8,11,111
+1097,Dog,Mixed Breed,8,Medium,Female,Gray,1,1,8.3,6.5,10,177
+1098,Dog,Labrador,34,Small,Male,Orange,0,0,4.0,8.9,35,119
+1099,Cat,Persian,130,Medium,Male,Mixed,1,1,9.2,7.1,83,102
+1100,Dog,Chihuahua,23,Medium,Male,Gray,0,0,8.6,6.7,62,97
+1101,Dog,German Shepherd,1,Large,Male,Gray,1,1,9.0,5.4,57,129
+1102,Rabbit,Mixed Breed,30,Medium,Female,Brown,1,1,8.8,8.8,14,134
+1103,Cat,Bengal,16,Small,Male,Gray,1,1,8.0,7.4,1,147
+1104,Cat,Bengal,31,Small,Male,Orange,0,1,6.5,7.0,7,45
+1105,Rabbit,Mixed Breed,1,Medium,Female,Brown,1,1,8.2,3.6,19,78
+1106,Dog,Poodle,50,Large,Male,Orange,1,1,7.9,8.7,160,58
+1107,Dog,Labrador,10,XLarge,Female,Gray,1,1,8.8,5.0,113,78
+1108,Cat,Mixed Breed,1,Small,Female,Gray,1,0,8.4,7.8,10,67
+1109,Cat,Ragdoll,46,Small,Male,Orange,1,1,7.6,5.6,58,34
+1110,Dog,Beagle,15,XLarge,Female,Mixed,1,1,8.1,5.1,38,203
+1111,Cat,Domestic Shorthair,10,Medium,Male,Mixed,0,1,8.3,8.7,2,106
+1112,Dog,Labrador,24,Large,Male,Mixed,0,1,9.1,7.2,20,215
+1113,Dog,Beagle,87,Medium,Female,White,1,0,10.0,7.1,29,111
+1114,Dog,Golden Retriever,94,Medium,Female,Brown,1,1,8.4,10.0,49,203
+1115,Cat,Persian,73,Small,Female,Brown,1,1,8.3,10.0,15,103
+1116,Cat,Ragdoll,16,Large,Male,Mixed,1,1,7.2,6.6,122,145
+1117,Dog,Labrador,148,Medium,Male,Gray,1,1,7.0,4.6,27,92
+1118,Cat,Maine Coon,12,Medium,Male,Brown,1,1,6.4,9.5,12,61
+1119,Dog,German Shepherd,2,Large,Male,Orange,1,1,2.7,4.6,17,57
+1120,Dog,Golden Retriever,64,Medium,Male,Gray,1,1,6.2,7.9,62,217
+1121,Cat,Bengal,31,Small,Female,Brown,1,1,7.2,6.5,46,120
+1122,Rabbit,Mini Rex,7,Medium,Female,Black,1,1,7.0,7.1,60,49
+1123,Cat,Maine Coon,70,Small,Female,Brown,0,1,8.2,9.2,15,84
+1124,Cat,Maine Coon,59,Small,Male,Mixed,1,1,6.3,5.6,17,92
+1125,Cat,Bengal,33,Small,Male,Orange,1,0,6.4,5.9,22,107
+1126,Cat,Domestic Shorthair,7,Medium,Male,Brown,1,1,4.3,8.4,9,108
+1127,Dog,Beagle,34,XLarge,Male,White,1,1,8.2,10.0,52,176
+1128,Dog,Chihuahua,9,Large,Male,Mixed,1,1,6.2,10.0,17,60
+1129,Dog,Poodle,28,Large,Female,White,1,1,6.4,4.4,17,77
+1130,Dog,Golden Retriever,41,Large,Male,Gray,0,1,8.3,6.2,14,56
+1131,Cat,Bengal,40,Medium,Female,White,1,1,6.2,5.1,27,68
+1132,Dog,Golden Retriever,26,XLarge,Male,Orange,1,0,8.1,8.5,66,177
+1133,Dog,Chihuahua,22,Medium,Female,Black,1,1,5.7,7.1,81,87
+1134,Dog,Bulldog,2,Small,Male,Black,1,1,7.5,8.6,73,201
+1135,Cat,Ragdoll,8,Large,Male,Gray,1,1,6.6,6.3,43,80
+1136,Dog,Golden Retriever,14,Large,Female,Gray,1,1,7.1,8.3,14,86
+1137,Cat,Persian,52,Small,Male,White,1,1,9.8,6.7,59,115
+1138,Dog,Bulldog,26,XLarge,Male,Orange,1,1,5.0,7.3,1,84
+1139,Dog,Poodle,25,Medium,Male,White,1,1,9.6,6.0,72,183
+1140,Cat,Ragdoll,38,Small,Female,Orange,1,1,6.1,9.4,68,122
+1141,Cat,Mixed Breed,85,Medium,Female,Orange,1,1,8.8,4.7,49,133
+1142,Dog,German Shepherd,21,Medium,Male,Black,1,1,9.1,6.8,4,165
+1143,Cat,Mixed Breed,29,Medium,Female,Orange,1,1,8.1,10.0,266,91
+1144,Cat,Ragdoll,32,Small,Female,Brown,1,0,5.7,9.3,63,124
+1145,Dog,Golden Retriever,28,Small,Female,Orange,1,1,7.9,5.5,59,148
+1146,Cat,Bengal,32,Medium,Female,Black,1,1,10.0,5.6,2,99
+1147,Cat,Mixed Breed,16,Medium,Female,Mixed,0,1,7.5,7.9,22,50
+1148,Cat,Domestic Shorthair,4,Small,Male,White,1,0,7.3,8.2,4,90
+1149,Cat,Mixed Breed,49,Large,Male,Orange,1,1,7.2,9.1,20,148
+1150,Cat,Mixed Breed,21,Medium,Male,Brown,0,1,8.3,4.5,38,43
+1151,Cat,Persian,113,Small,Female,Gray,1,1,7.4,9.4,94,118
+1152,Cat,Siamese,9,Small,Female,White,1,1,7.9,5.4,14,100
+1153,Cat,Persian,19,Medium,Female,Gray,1,0,7.1,9.4,43,136
+1154,Cat,Persian,17,Medium,Male,Brown,1,1,5.9,4.1,8,51
+1155,Cat,Maine Coon,3,Small,Male,Black,1,1,10.0,5.0,19,61
+1156,Cat,Domestic Shorthair,16,Small,Male,Mixed,1,1,7.4,10.0,132,70
+1157,Dog,Poodle,20,Medium,Male,Black,1,0,10.0,10.0,61,201
+1158,Cat,Bengal,5,Small,Male,Mixed,1,0,8.1,7.2,35,71
+1159,Cat,Ragdoll,9,Medium,Male,White,1,1,8.4,6.4,13,81
+1160,Dog,Mixed Breed,19,XLarge,Male,Orange,1,1,7.0,7.0,21,176
+1161,Cat,Ragdoll,39,Small,Male,Orange,1,1,6.6,7.7,7,110
+1162,Dog,Golden Retriever,7,XLarge,Female,Gray,0,1,7.1,7.9,19,128
+1163,Dog,Bulldog,1,XLarge,Female,Black,1,1,6.3,6.5,7,243
+1164,Cat,Domestic Shorthair,42,Large,Female,Orange,1,1,6.1,3.5,71,131
+1165,Dog,Mixed Breed,41,XLarge,Male,Mixed,1,1,10.0,6.0,3,123
+1166,Cat,Domestic Shorthair,80,Medium,Male,Orange,1,0,8.7,4.2,9,114
+1167,Cat,Bengal,36,Medium,Male,Black,1,1,9.7,8.4,52,119
+1168,Dog,Golden Retriever,78,Medium,Female,Black,0,1,9.2,7.7,104,231
+1169,Dog,Beagle,11,Large,Male,Brown,0,0,6.6,6.8,150,187
+1170,Dog,German Shepherd,9,XLarge,Female,Gray,1,1,5.2,6.5,81,55
+1171,Cat,Maine Coon,53,Small,Female,Black,1,0,6.8,10.0,10,110
+1172,Rabbit,Lionhead,49,Small,Male,Brown,1,0,7.6,9.1,15,68
+1173,Cat,Bengal,7,Small,Female,Black,1,1,9.2,7.4,92,99
+1174,Dog,Golden Retriever,24,XLarge,Male,White,1,1,7.4,6.0,99,50
+1175,Cat,Maine Coon,40,Medium,Female,Mixed,1,1,10.0,9.3,46,74
+1176,Dog,Beagle,2,Large,Male,Mixed,1,1,6.9,7.2,16,238
+1177,Cat,Ragdoll,40,Small,Male,White,1,1,8.4,5.8,11,144
+1178,Dog,Mixed Breed,3,Large,Male,White,1,1,6.6,5.9,86,223
+1179,Cat,Siamese,49,Small,Female,Black,1,1,8.1,8.2,10,42
+1180,Dog,German Shepherd,101,Large,Male,Orange,0,0,7.3,8.7,48,109
+1181,Rabbit,Holland Lop,18,Small,Male,Orange,1,1,7.1,8.1,154,38
+1182,Dog,Bulldog,9,XLarge,Male,White,1,1,6.6,8.2,54,221
+1183,Cat,Maine Coon,2,Medium,Male,Gray,0,1,7.7,6.5,13,98
+1184,Rabbit,Holland Lop,22,Small,Male,Mixed,1,1,8.8,6.0,14,72
+1185,Dog,Labrador,75,Large,Female,Brown,1,1,6.0,7.3,4,51
+1186,Rabbit,Mini Rex,56,Small,Female,White,0,1,7.4,6.9,52,131
+1187,Cat,Maine Coon,71,Small,Female,Mixed,1,1,8.2,5.2,32,73
+1188,Dog,Labrador,6,Large,Male,Brown,1,1,8.5,6.9,10,200
+1189,Dog,Labrador,15,XLarge,Male,Brown,1,1,10.0,8.2,11,160
+1190,Cat,Bengal,1,Small,Male,White,0,1,8.4,6.3,1,124
+1191,Dog,Beagle,56,Large,Female,Orange,1,0,6.9,9.9,172,185
+1192,Cat,Domestic Shorthair,36,Large,Female,Gray,1,1,6.6,4.7,79,106
+1193,Dog,Chihuahua,12,XLarge,Male,Mixed,0,1,6.6,5.5,22,129
+1194,Cat,Siamese,3,Medium,Female,White,1,1,6.5,6.0,131,108
+1195,Dog,Chihuahua,3,Large,Female,Brown,1,1,7.8,8.5,50,72
+1196,Cat,Siamese,44,Large,Male,Mixed,1,1,8.1,7.4,62,106
+1197,Rabbit,Lionhead,4,Large,Female,Black,1,1,8.7,5.4,51,72
+1198,Rabbit,Holland Lop,6,Large,Male,Black,1,1,8.5,3.6,63,136
+1199,Cat,Bengal,11,Medium,Female,Mixed,1,1,9.4,4.9,8,91
+1200,Dog,Golden Retriever,6,Medium,Female,Mixed,0,1,6.5,3.8,37,239
+1201,Cat,Persian,17,Small,Female,Brown,1,0,10.0,8.6,85,119
+1202,Dog,German Shepherd,31,Medium,Male,White,0,1,6.6,5.1,1,165
+1203,Dog,Mixed Breed,87,XLarge,Female,Orange,1,1,8.0,8.2,5,207
+1204,Dog,Poodle,7,XLarge,Male,White,1,1,7.2,8.0,12,123
+1205,Dog,Beagle,1,Large,Female,Gray,0,1,7.5,9.1,15,245
+1206,Cat,Bengal,3,Medium,Male,Mixed,1,1,8.5,5.7,9,106
+1207,Cat,Ragdoll,12,Small,Male,Black,1,0,5.3,7.7,44,54
+1208,Dog,Labrador,19,Large,Male,Brown,0,1,6.3,7.2,15,152
+1209,Dog,Bulldog,40,Large,Female,Orange,1,1,8.6,7.2,7,56
+1210,Rabbit,Holland Lop,23,Small,Male,White,0,1,7.5,7.0,106,52
+1211,Dog,Beagle,3,Medium,Female,Gray,0,1,7.1,8.5,53,165
+1212,Dog,Chihuahua,52,Large,Male,White,1,1,5.8,8.3,12,154
+1213,Dog,Mixed Breed,35,Medium,Male,Gray,0,0,7.1,7.0,20,101
+1214,Cat,Siamese,20,Large,Male,White,1,1,8.5,6.2,60,134
+1215,Cat,Mixed Breed,19,Small,Male,Orange,0,0,6.7,6.0,70,142
+1216,Dog,German Shepherd,2,XLarge,Female,Orange,0,0,9.5,7.1,8,213
+1217,Dog,Mixed Breed,47,Medium,Female,Brown,1,1,9.1,7.4,124,130
+1218,Cat,Domestic Shorthair,20,Small,Male,Orange,1,1,7.0,6.8,69,59
+1219,Cat,Mixed Breed,12,Medium,Female,Gray,1,1,6.6,4.7,87,63
+1220,Dog,Mixed Breed,54,Large,Female,Brown,1,1,3.4,6.5,6,95
+1221,Rabbit,Holland Lop,40,Small,Male,Orange,0,1,5.9,6.1,6,39
+1222,Dog,Chihuahua,10,Medium,Female,Black,0,1,5.8,7.0,16,244
+1223,Dog,German Shepherd,3,Small,Female,Gray,1,1,5.4,10.0,3,242
+1224,Rabbit,Holland Lop,3,Medium,Male,Brown,1,0,7.4,7.8,4,30
+1225,Dog,Golden Retriever,19,Small,Female,Gray,0,0,8.0,9.3,6,179
+1226,Cat,Mixed Breed,5,Small,Male,Brown,1,1,10.0,5.8,56,75
+1227,Dog,German Shepherd,44,Large,Female,Gray,1,1,7.6,7.0,1,161
+1228,Dog,Beagle,85,Small,Male,Black,1,1,4.4,9.2,3,181
+1229,Rabbit,Lionhead,25,Small,Female,Orange,1,0,6.4,4.2,129,104
+1230,Dog,Beagle,2,Small,Female,White,1,1,8.4,6.6,3,132
+1231,Cat,Mixed Breed,29,XLarge,Female,White,1,1,7.4,8.1,34,46
+1232,Dog,Beagle,5,Medium,Female,White,0,1,8.8,6.9,46,98
+1233,Dog,Chihuahua,38,XLarge,Female,Brown,1,1,6.7,6.0,143,226
+1234,Dog,Mixed Breed,46,Medium,Male,Orange,1,0,9.2,6.1,103,166
+1235,Cat,Domestic Shorthair,11,Medium,Female,Mixed,0,1,7.9,7.6,26,35
+1236,Dog,Chihuahua,10,Medium,Male,Brown,1,1,7.9,4.2,128,58
+1237,Cat,Persian,8,Small,Male,Brown,1,1,7.7,7.2,25,113
+1238,Dog,Bulldog,23,XLarge,Female,Brown,1,1,6.4,8.3,49,76
+1239,Rabbit,Lionhead,15,Medium,Male,Mixed,0,0,7.4,6.3,13,39
+1240,Dog,Labrador,34,Large,Female,Brown,1,1,7.9,4.2,45,84
+1241,Cat,Maine Coon,36,Medium,Female,Orange,1,1,5.4,6.1,34,55
+1242,Cat,Siamese,4,Small,Female,White,1,0,7.6,6.8,42,87
+1243,Cat,Maine Coon,16,Small,Female,Gray,0,0,9.3,5.1,51,46
+1244,Cat,Bengal,14,Small,Male,Brown,1,1,8.2,7.1,8,82
+1245,Cat,Ragdoll,22,Medium,Female,Orange,1,1,9.6,7.3,16,107
+1246,Cat,Bengal,55,Small,Female,Black,1,1,8.1,9.2,59,34
+1247,Dog,Chihuahua,12,XLarge,Female,Gray,1,1,6.2,6.7,8,170
+1248,Dog,Bulldog,1,Large,Male,Brown,0,1,8.7,7.2,18,127
+1249,Cat,Mixed Breed,31,Medium,Male,Brown,1,1,5.8,6.0,49,144
+1250,Cat,Domestic Shorthair,1,Small,Male,Gray,1,1,7.2,6.1,124,49
+1251,Cat,Domestic Shorthair,45,Small,Male,Gray,1,1,7.1,8.3,3,80
+1252,Dog,Bulldog,17,Large,Female,Brown,1,1,6.5,6.6,32,223
+1253,Dog,Labrador,79,Large,Male,Orange,1,1,10.0,8.5,3,209
+1254,Dog,Golden Retriever,60,XLarge,Male,Black,0,0,7.4,6.9,21,184
+1255,Cat,Bengal,48,Medium,Male,Orange,0,1,10.0,4.9,8,32
+1256,Dog,Labrador,10,Large,Male,Mixed,1,1,8.0,5.8,47,189
+1257,Dog,Bulldog,86,XLarge,Female,White,1,1,6.3,10.0,63,104
+1258,Dog,Poodle,6,Large,Female,White,0,1,6.9,6.8,12,72
+1259,Dog,Poodle,35,Large,Male,White,1,1,7.4,4.1,56,229
+1260,Cat,Siamese,1,Small,Male,Brown,1,1,7.0,5.0,26,78
+1261,Dog,Chihuahua,37,Medium,Female,Black,1,1,7.1,5.7,15,248
+1262,Cat,Domestic Shorthair,4,Medium,Female,Black,1,1,8.4,5.4,33,73
+1263,Dog,Chihuahua,21,XLarge,Female,Mixed,1,1,8.0,5.0,21,112
+1264,Dog,Mixed Breed,15,Medium,Female,Brown,0,1,8.5,9.6,11,123
+1265,Dog,Bulldog,6,Medium,Male,Brown,1,0,9.8,8.2,63,248
+1266,Dog,Labrador,35,Large,Male,Brown,1,1,6.8,6.6,71,100
+1267,Dog,Beagle,76,Small,Female,Black,1,1,9.2,5.9,72,235
+1268,Dog,Golden Retriever,115,Large,Male,Brown,1,1,9.6,6.7,21,204
+1269,Cat,Domestic Shorthair,20,Medium,Male,Gray,1,1,9.4,10.0,8,67
+1270,Dog,Labrador,45,Medium,Male,Gray,1,1,4.9,5.4,82,168
+1271,Cat,Persian,75,Medium,Female,Gray,1,1,10.0,4.2,17,55
+1272,Cat,Mixed Breed,17,Medium,Female,Brown,1,1,6.5,8.2,62,52
+1273,Cat,Maine Coon,156,Medium,Female,Gray,0,1,4.7,8.8,76,149
+1274,Dog,Labrador,42,Medium,Female,Mixed,1,1,10.0,9.6,65,202
+1275,Dog,Poodle,104,Medium,Male,Brown,1,1,8.3,6.4,22,93
+1276,Dog,Chihuahua,35,XLarge,Female,Mixed,1,1,8.3,6.4,125,85
+1277,Dog,German Shepherd,20,Medium,Female,Gray,1,1,7.0,10.0,48,234
+1278,Rabbit,Mini Rex,31,Small,Male,Brown,1,1,7.8,8.1,38,103
+1279,Dog,Poodle,8,Medium,Female,Orange,1,1,7.3,6.8,53,214
+1280,Dog,Poodle,49,Medium,Male,White,0,1,6.6,7.9,2,152
+1281,Cat,Bengal,52,Small,Female,Orange,1,1,7.5,6.2,22,75
+1282,Cat,Persian,38,Small,Male,White,1,1,7.7,7.5,95,33
+1283,Cat,Bengal,53,Large,Male,White,1,1,5.5,7.5,7,60
+1284,Dog,Labrador,11,Large,Male,Gray,1,1,7.6,8.5,24,56
+1285,Dog,Labrador,145,Medium,Male,White,1,0,4.8,5.2,23,143
+1286,Dog,Chihuahua,17,Large,Female,White,1,1,10.0,7.6,19,237
+1287,Dog,German Shepherd,7,Small,Male,Orange,0,1,7.3,4.9,37,170
+1288,Dog,Beagle,15,Large,Male,White,1,1,5.9,10.0,250,158
+1289,Dog,Beagle,20,Medium,Female,Brown,1,1,8.3,6.2,13,86
+1290,Dog,Beagle,2,Small,Male,Mixed,1,0,6.4,4.0,54,70
+1291,Dog,Chihuahua,31,XLarge,Male,Mixed,0,1,7.5,10.0,63,147
+1292,Dog,Mixed Breed,32,Medium,Female,Brown,1,0,8.2,6.1,39,95
+1293,Cat,Mixed Breed,5,Medium,Female,Gray,1,0,6.0,7.2,4,82
+1294,Cat,Mixed Breed,47,Small,Female,Orange,1,1,10.0,3.9,38,40
+1295,Cat,Siamese,73,Small,Male,Black,0,1,10.0,6.9,138,35
+1296,Dog,Golden Retriever,1,Large,Male,Mixed,1,1,6.7,10.0,18,145
+1297,Dog,Beagle,43,Large,Female,Orange,1,1,5.8,8.3,45,101
+1298,Dog,Beagle,2,Medium,Female,Mixed,1,1,6.7,3.9,144,78
+1299,Cat,Persian,83,Small,Female,Black,1,1,6.8,5.6,71,139
+1300,Cat,Mixed Breed,73,Small,Male,White,1,1,9.2,8.7,52,97
+1301,Dog,Chihuahua,25,XLarge,Male,Black,1,1,6.7,8.1,159,76
+1302,Rabbit,Holland Lop,34,Small,Female,White,1,1,5.8,6.1,8,30
+1303,Dog,Labrador,5,Small,Male,Mixed,1,1,7.7,7.7,66,187
+1304,Dog,Poodle,12,XLarge,Male,Orange,0,0,5.3,4.8,23,85
+1305,Cat,Persian,16,Small,Male,Orange,1,1,9.1,4.6,20,106
+1306,Cat,Persian,15,Small,Female,Gray,0,1,8.4,2.5,33,72
+1307,Cat,Domestic Shorthair,6,Small,Female,Mixed,1,1,6.6,8.7,1,57
+1308,Cat,Ragdoll,15,Medium,Male,Gray,0,1,6.8,6.8,16,58
+1309,Dog,Poodle,45,Small,Female,Mixed,1,1,7.9,7.0,8,157
+1310,Cat,Siamese,56,Small,Male,White,1,0,5.8,1.5,6,116
+1311,Dog,Mixed Breed,3,XLarge,Male,Mixed,1,1,6.3,6.9,18,211
+1312,Cat,Persian,27,Small,Female,Mixed,1,1,7.2,8.0,72,102
+1313,Dog,Mixed Breed,10,Medium,Female,White,0,1,5.5,3.2,10,249
+1314,Cat,Maine Coon,1,Small,Female,Brown,1,1,6.8,7.1,34,91
+1315,Dog,Poodle,22,Large,Male,Brown,0,1,5.9,6.9,62,108
+1316,Cat,Domestic Shorthair,22,Large,Female,Mixed,1,0,9.6,6.2,12,35
+1317,Dog,Golden Retriever,98,Medium,Male,Brown,1,1,6.9,9.4,116,80
+1318,Cat,Persian,5,Small,Male,Orange,1,0,6.1,8.9,90,130
+1319,Dog,Chihuahua,82,Medium,Male,Mixed,1,1,8.5,10.0,13,138
+1320,Dog,Golden Retriever,21,Medium,Male,Black,1,1,6.6,4.8,205,52
+1321,Dog,Bulldog,5,Large,Male,White,0,1,5.8,7.8,49,156
+1322,Dog,German Shepherd,95,Small,Female,Gray,1,1,8.8,9.7,15,118
+1323,Cat,Mixed Breed,61,Small,Male,White,1,1,7.0,5.8,51,52
+1324,Dog,Mixed Breed,7,Large,Male,Mixed,1,1,8.8,10.0,49,129
+1325,Rabbit,Holland Lop,4,Small,Female,Black,0,0,7.5,7.7,41,80
+1326,Dog,Poodle,1,Large,Male,White,1,1,7.7,3.9,55,225
+1327,Dog,Bulldog,22,Small,Female,Gray,1,1,8.3,4.7,14,125
+1328,Cat,Maine Coon,6,Large,Male,Gray,1,1,6.5,6.0,173,57
+1329,Cat,Mixed Breed,1,Small,Female,Black,1,1,6.3,6.8,87,73
+1330,Dog,German Shepherd,97,XLarge,Female,Gray,1,0,9.3,9.2,61,53
+1331,Cat,Domestic Shorthair,1,Small,Female,Orange,0,1,8.4,6.8,1,68
+1332,Cat,Persian,53,Medium,Female,Gray,1,1,7.4,9.2,40,71
+1333,Dog,Bulldog,1,Medium,Female,Black,1,1,8.7,7.2,55,220
+1334,Rabbit,Mini Rex,1,Medium,Male,Black,1,1,8.3,7.0,86,89
+1335,Rabbit,Holland Lop,15,Small,Female,White,1,1,8.9,6.5,131,86
+1336,Cat,Maine Coon,39,Medium,Female,Gray,0,0,5.8,8.8,111,106
+1337,Dog,German Shepherd,45,Large,Female,Gray,1,1,7.4,7.2,23,52
+1338,Cat,Domestic Shorthair,59,Medium,Male,Mixed,1,1,9.2,5.7,102,36
+1339,Dog,Labrador,13,Large,Female,Mixed,1,1,10.0,7.6,1,130
+1340,Dog,Bulldog,117,Small,Male,Black,0,1,6.7,6.2,19,188
+1341,Dog,Mixed Breed,120,Medium,Male,Mixed,1,1,7.7,6.1,5,130
+1342,Dog,Bulldog,12,Large,Female,White,1,1,7.5,9.1,96,212
+1343,Cat,Mixed Breed,1,Small,Male,White,1,1,5.6,6.7,118,106
+1344,Cat,Persian,26,Small,Male,Orange,1,1,7.1,10.0,13,61
+1345,Cat,Siamese,56,Small,Male,Orange,1,1,5.1,8.3,20,36
+1346,Dog,Bulldog,19,Medium,Male,Black,1,1,7.2,5.6,185,173
+1347,Dog,Poodle,3,Large,Male,White,1,1,5.9,5.5,37,247
+1348,Dog,Golden Retriever,25,Large,Female,White,1,0,7.8,4.8,30,148
+1349,Rabbit,Mixed Breed,30,Medium,Male,Orange,1,1,7.0,8.1,31,88
+1350,Dog,Chihuahua,18,Medium,Male,Mixed,1,1,7.0,5.5,53,81
+1351,Cat,Persian,6,Large,Male,Orange,1,1,9.8,2.9,139,114
+1352,Cat,Maine Coon,4,Medium,Male,Black,1,1,7.6,4.0,20,41
+1353,Dog,Labrador,180,XLarge,Male,White,0,1,10.0,5.0,8,88
+1354,Cat,Siamese,1,Medium,Female,Black,1,1,8.2,7.6,9,133
+1355,Dog,German Shepherd,67,Large,Male,Orange,1,1,8.7,6.9,1,62
+1356,Cat,Domestic Shorthair,13,Small,Male,Gray,0,1,6.2,8.7,36,68
+1357,Cat,Bengal,42,Small,Male,Orange,1,1,6.5,5.4,119,92
+1358,Dog,Bulldog,8,Medium,Female,White,1,1,7.5,6.4,56,211
+1359,Dog,Chihuahua,93,XLarge,Female,Black,1,1,9.3,10.0,223,244
+1360,Cat,Siamese,11,Large,Female,Mixed,1,1,7.0,6.4,108,90
+1361,Cat,Maine Coon,49,Medium,Male,Mixed,1,1,5.4,7.4,30,141
+1362,Dog,Golden Retriever,43,XLarge,Male,White,1,0,8.1,5.8,29,153
+1363,Cat,Maine Coon,7,Large,Male,Orange,1,1,7.6,6.6,44,129
+1364,Cat,Persian,52,Medium,Male,Orange,1,0,6.7,7.9,5,67
+1365,Cat,Domestic Shorthair,130,Medium,Male,Brown,1,1,6.9,8.2,42,36
+1366,Dog,Mixed Breed,70,Medium,Male,Orange,1,0,6.2,7.2,28,52
+1367,Cat,Maine Coon,9,Small,Male,White,1,1,8.9,6.5,46,116
+1368,Cat,Bengal,15,Small,Male,Black,1,1,7.5,7.2,37,144
+1369,Dog,Chihuahua,37,Medium,Male,Black,0,1,7.9,5.7,16,246
+1370,Dog,Mixed Breed,48,Large,Male,Brown,1,1,6.6,6.6,42,98
+1371,Rabbit,Mini Rex,33,Small,Male,Mixed,0,1,9.5,7.6,20,116
+1372,Dog,Beagle,4,XLarge,Female,White,0,1,7.8,8.8,9,77
+1373,Cat,Domestic Shorthair,1,Small,Female,Orange,1,1,4.3,5.4,50,71
+1374,Dog,Mixed Breed,82,Small,Female,Gray,1,1,8.2,6.7,16,204
+1375,Dog,German Shepherd,35,XLarge,Female,Black,0,1,7.1,5.2,98,71
+1376,Cat,Persian,12,Medium,Male,White,1,0,7.3,6.2,10,113
+1377,Dog,German Shepherd,4,Medium,Female,Brown,0,1,9.0,8.8,41,150
+1378,Dog,Chihuahua,66,Large,Female,Gray,1,1,7.6,6.0,38,120
+1379,Dog,Golden Retriever,5,Medium,Female,Mixed,1,1,10.0,6.8,9,163
+1380,Cat,Mixed Breed,31,Large,Female,White,0,1,7.7,4.8,26,31
+1381,Dog,German Shepherd,1,Large,Female,Orange,0,1,6.8,6.0,50,199
+1382,Dog,Labrador,3,Medium,Male,Mixed,1,1,4.8,4.2,17,54
+1383,Rabbit,Mini Rex,14,Small,Female,Black,1,0,6.4,7.5,5,137
+1384,Dog,Bulldog,42,XLarge,Female,Orange,1,1,7.0,7.7,42,176
+1385,Cat,Siamese,6,Medium,Male,Brown,1,0,9.7,7.6,11,88
+1386,Dog,Poodle,8,XLarge,Female,Black,1,1,6.8,7.7,51,88
+1387,Cat,Persian,23,Small,Male,Gray,1,1,10.0,7.6,82,51
+1388,Dog,Chihuahua,8,XLarge,Male,Black,1,1,5.8,4.3,5,80
+1389,Rabbit,Holland Lop,37,Medium,Male,Orange,1,1,6.3,5.6,25,35
+1390,Dog,Poodle,124,Large,Male,Mixed,1,1,9.2,3.0,26,152
+1391,Dog,German Shepherd,5,Medium,Female,White,0,1,6.6,6.2,45,130
+1392,Dog,Poodle,101,XLarge,Female,White,1,1,9.1,5.4,18,176
+1393,Dog,Chihuahua,7,Large,Male,White,1,1,6.3,6.9,24,55
+1394,Dog,Labrador,30,XLarge,Female,Brown,1,1,6.4,10.0,1,154
+1395,Dog,Mixed Breed,17,Medium,Male,Brown,1,1,8.5,8.4,5,130
+1396,Cat,Persian,13,Small,Female,White,0,1,6.3,9.8,37,123
+1397,Dog,Bulldog,11,Medium,Female,Gray,1,1,7.1,8.5,10,136
+1398,Dog,Labrador,18,Large,Male,Orange,1,1,8.1,6.8,7,101
+1399,Cat,Ragdoll,44,Medium,Female,Gray,1,1,7.1,7.0,17,147
+1400,Cat,Maine Coon,18,Medium,Male,White,1,1,6.7,8.6,8,70
+1401,Dog,German Shepherd,25,Large,Male,Orange,1,1,5.7,7.4,2,235
+1402,Dog,Mixed Breed,10,XLarge,Female,Brown,1,1,9.7,6.5,15,102
+1403,Dog,German Shepherd,43,Medium,Female,Black,1,0,10.0,9.6,8,197
+1404,Cat,Bengal,54,Small,Male,Black,1,1,8.0,7.8,72,108
+1405,Cat,Bengal,34,Medium,Male,Orange,1,1,7.2,4.4,2,110
+1406,Dog,German Shepherd,32,Large,Female,Gray,1,1,7.2,6.7,61,208
+1407,Cat,Maine Coon,18,Medium,Female,Orange,1,1,8.7,7.1,21,120
+1408,Cat,Maine Coon,30,Small,Female,Gray,0,1,9.0,6.3,50,129
+1409,Cat,Bengal,34,Medium,Female,Mixed,1,1,6.7,6.3,2,107
+1410,Cat,Maine Coon,24,Small,Male,Gray,1,1,9.1,6.2,114,72
+1411,Dog,Mixed Breed,61,Large,Female,Black,1,1,8.4,3.8,65,205
+1412,Dog,Chihuahua,39,XLarge,Female,Brown,1,1,9.1,3.5,6,190
+1413,Dog,Mixed Breed,4,Large,Male,White,1,1,5.1,5.8,11,229
+1414,Dog,Chihuahua,52,Small,Female,Brown,1,1,6.9,6.3,46,123
+1415,Dog,Labrador,8,Large,Male,White,0,1,7.2,4.6,114,110
+1416,Rabbit,Mini Rex,1,Small,Male,Mixed,1,1,6.8,5.2,26,31
+1417,Dog,Labrador,61,Medium,Female,Black,0,1,10.0,6.5,29,94
+1418,Dog,German Shepherd,27,XLarge,Female,White,0,1,6.9,8.9,12,184
+1419,Dog,Golden Retriever,70,Medium,Male,Mixed,1,1,8.2,8.7,21,135
+1420,Rabbit,Lionhead,22,Medium,Male,Gray,1,1,7.7,8.8,15,124
+1421,Dog,German Shepherd,33,Medium,Female,Orange,1,1,7.1,5.2,19,85
+1422,Dog,Beagle,3,Large,Male,White,1,1,6.4,6.6,1,57
+1423,Dog,Labrador,37,Large,Male,Brown,1,0,10.0,9.2,1,61
+1424,Dog,Bulldog,51,Medium,Male,Black,1,0,7.2,3.8,51,217
+1425,Rabbit,Holland Lop,13,Medium,Male,Black,1,0,8.8,6.2,51,128
+1426,Rabbit,Mixed Breed,28,Large,Male,Mixed,0,0,7.5,7.4,18,74
+1427,Dog,Golden Retriever,1,Large,Male,Orange,1,1,6.8,3.9,97,191
+1428,Rabbit,Holland Lop,47,Medium,Male,Gray,1,1,7.7,7.8,13,98
+1429,Cat,Mixed Breed,18,XLarge,Female,Gray,0,1,8.0,9.8,22,61
+1430,Cat,Ragdoll,32,Small,Male,Black,1,0,6.8,9.2,59,82
+1431,Dog,Labrador,8,Small,Female,Gray,1,1,6.4,6.7,61,54
+1432,Dog,Bulldog,47,Small,Male,Mixed,1,1,8.2,8.5,88,244
+1433,Dog,Golden Retriever,72,Large,Female,Orange,1,1,7.7,3.9,1,50
+1434,Cat,Ragdoll,28,Medium,Male,Black,1,1,6.5,7.5,9,113
+1435,Dog,Mixed Breed,39,Large,Female,Gray,0,0,6.1,6.5,46,154
+1436,Dog,German Shepherd,60,XLarge,Female,White,1,1,8.0,6.7,18,150
+1437,Dog,German Shepherd,10,Large,Female,White,0,0,4.6,7.2,2,177
+1438,Cat,Mixed Breed,47,Small,Female,Mixed,1,1,7.1,7.7,39,132
+1439,Dog,Bulldog,1,Medium,Male,Gray,1,1,7.7,4.4,22,98
+1440,Cat,Bengal,22,Large,Male,White,1,1,10.0,5.2,20,115
+1441,Rabbit,Mini Rex,6,Small,Male,Orange,1,0,7.5,6.5,13,90
+1442,Dog,Labrador,52,Large,Male,Brown,1,1,7.0,3.8,1,84
+1443,Cat,Ragdoll,21,Small,Female,Orange,1,0,7.9,7.2,9,80
+1444,Dog,Chihuahua,21,Medium,Male,Mixed,1,1,6.4,8.5,28,62
+1445,Cat,Domestic Shorthair,13,Medium,Male,Orange,1,0,7.2,9.5,14,74
+1446,Dog,German Shepherd,1,Medium,Male,Gray,0,1,7.5,7.2,93,214
+1447,Cat,Ragdoll,1,Large,Male,Orange,1,0,8.4,10.0,6,101
+1448,Cat,Mixed Breed,9,Small,Female,Gray,1,1,6.5,6.9,93,109
+1449,Rabbit,Holland Lop,1,Medium,Male,Black,1,0,7.5,4.7,23,126
+1450,Cat,Persian,24,Medium,Male,Gray,1,1,4.8,6.9,14,104
+1451,Dog,Chihuahua,3,Large,Female,Mixed,1,1,8.3,6.6,16,226
+1452,Cat,Maine Coon,22,Large,Female,Gray,1,1,7.2,7.9,18,37
+1453,Cat,Bengal,14,Small,Male,Black,1,0,10.0,7.5,31,125
+1454,Cat,Bengal,25,Small,Female,Brown,1,1,8.0,7.4,19,114
+1455,Dog,Bulldog,58,Small,Male,Mixed,1,1,6.2,8.7,46,128
+1456,Rabbit,Lionhead,4,Medium,Male,Black,1,1,5.9,6.2,24,49
+1457,Cat,Siamese,125,Large,Male,Gray,1,1,8.5,8.0,50,94
+1458,Cat,Ragdoll,4,Small,Male,Mixed,0,1,10.0,7.5,41,50
+1459,Dog,Bulldog,12,Large,Female,White,1,1,9.7,7.2,12,108
+1460,Cat,Persian,16,Small,Female,Gray,1,1,5.7,6.9,75,118
+1461,Dog,Golden Retriever,4,Medium,Female,Black,1,1,7.8,4.7,72,184
+1462,Cat,Bengal,32,Medium,Female,Gray,0,1,9.2,6.5,202,115
+1463,Dog,Chihuahua,69,Small,Male,Black,1,0,5.5,6.7,8,138
+1464,Cat,Persian,21,Small,Female,Orange,1,1,9.1,5.7,84,146
+1465,Rabbit,Mixed Breed,20,Medium,Female,Brown,0,1,6.4,4.6,92,48
+1466,Dog,German Shepherd,7,Large,Male,Brown,1,1,7.2,6.0,46,233
+1467,Rabbit,Mini Rex,2,Small,Male,Mixed,1,1,7.9,6.1,31,99
+1468,Dog,Labrador,16,Large,Female,Black,1,1,9.1,4.6,141,85
+1469,Cat,Maine Coon,3,Medium,Male,Brown,1,1,9.8,4.6,162,98
+1470,Cat,Domestic Shorthair,54,Small,Male,White,1,1,7.0,3.2,46,74
+1471,Cat,Bengal,176,Medium,Male,Mixed,1,1,6.8,7.5,20,91
+1472,Cat,Persian,10,Small,Female,White,1,1,6.7,8.8,76,39
+1473,Cat,Ragdoll,13,Small,Female,Brown,1,1,8.7,7.0,4,94
+1474,Dog,Chihuahua,58,Large,Female,Black,1,1,9.0,6.3,15,129
+1475,Dog,Beagle,14,XLarge,Male,Mixed,0,1,8.8,4.5,190,223
+1476,Cat,Siamese,10,Small,Female,White,1,1,7.9,3.0,75,89
+1477,Cat,Ragdoll,26,Small,Male,Brown,1,1,8.1,6.9,126,47
+1478,Cat,Ragdoll,86,Small,Female,Gray,1,1,7.2,8.1,40,88
+1479,Cat,Bengal,50,Small,Male,White,0,0,7.3,5.5,23,50
+1480,Dog,Beagle,46,Large,Male,Orange,0,1,8.8,8.9,175,190
+1481,Cat,Persian,40,Small,Female,Mixed,1,1,7.9,5.8,16,41
+1482,Dog,Beagle,86,XLarge,Female,White,0,1,6.8,9.0,63,104
+1483,Dog,Golden Retriever,33,Large,Female,Mixed,1,0,9.1,5.6,36,205
+1484,Dog,Beagle,27,Large,Female,Brown,1,1,6.6,2.2,11,71
+1485,Dog,Beagle,29,Large,Male,Brown,1,1,7.7,8.1,1,133
+1486,Dog,Labrador,137,Medium,Female,Mixed,0,1,5.6,5.3,21,196
+1487,Dog,Poodle,53,Medium,Male,Brown,1,1,6.1,4.2,35,207
+1488,Cat,Siamese,9,Medium,Male,Black,1,1,7.5,7.9,9,110
+1489,Dog,Labrador,54,Small,Female,Mixed,1,1,6.5,5.4,24,139
+1490,Dog,Chihuahua,6,Large,Male,Black,1,0,7.2,4.5,42,64
+1491,Dog,Bulldog,21,Medium,Female,Mixed,1,0,9.3,9.4,56,79
+1492,Dog,Poodle,8,Medium,Female,Gray,1,1,7.3,6.6,2,78
+1493,Dog,Golden Retriever,42,Medium,Female,Gray,1,1,8.8,4.4,49,209
+1494,Dog,Poodle,75,Medium,Male,White,1,0,6.3,6.2,2,166
+1495,Cat,Maine Coon,1,Large,Female,Brown,1,1,8.3,10.0,1,97
+1496,Cat,Maine Coon,81,Small,Female,Gray,0,1,6.0,7.2,7,91
+1497,Cat,Maine Coon,36,Medium,Male,Brown,1,0,7.1,5.8,47,145
+1498,Dog,Mixed Breed,40,Large,Female,White,1,1,8.4,7.9,2,65
+1499,Dog,German Shepherd,14,XLarge,Female,Black,0,1,7.5,6.2,1,213
+1500,Cat,Ragdoll,41,Small,Male,Gray,1,1,8.9,6.1,5,100
+1501,Dog,Poodle,7,XLarge,Female,Orange,1,1,8.5,5.8,134,225
+1502,Dog,Chihuahua,24,Medium,Male,Orange,1,1,7.0,8.5,107,77
+1503,Dog,Mixed Breed,11,Large,Male,Orange,1,1,9.4,7.4,4,111
+1504,Dog,Chihuahua,47,Small,Male,Orange,0,1,8.2,9.6,16,233
+1505,Dog,Beagle,2,Medium,Male,Orange,1,1,7.1,7.6,132,105
+1506,Dog,Beagle,39,Large,Male,Orange,1,1,7.7,9.7,4,124
+1507,Cat,Mixed Breed,14,Medium,Male,Orange,1,0,7.6,8.2,4,145
+1508,Dog,Bulldog,24,Medium,Male,Gray,1,1,7.8,6.5,4,239
+1509,Cat,Siamese,3,Small,Male,Orange,1,1,7.3,6.8,168,43
+1510,Cat,Mixed Breed,27,Medium,Male,Mixed,1,1,8.1,10.0,61,38
+1511,Cat,Domestic Shorthair,62,Small,Female,Mixed,1,1,8.7,9.3,10,129
+1512,Cat,Bengal,3,Small,Female,Orange,0,1,8.1,9.8,2,52
+1513,Rabbit,Lionhead,7,Medium,Female,White,1,1,8.1,5.2,151,86
+1514,Dog,German Shepherd,22,XLarge,Male,Gray,1,1,7.3,3.6,24,117
+1515,Dog,Beagle,61,XLarge,Male,Mixed,0,1,6.2,5.5,41,237
+1516,Dog,Chihuahua,41,XLarge,Male,White,1,0,5.8,7.3,14,60
+1517,Cat,Bengal,44,Small,Female,Brown,0,1,6.4,5.8,63,93
+1518,Cat,Siamese,22,XLarge,Female,Orange,1,1,6.9,7.0,9,36
+1519,Dog,Mixed Breed,20,Medium,Female,Black,0,1,10.0,6.2,69,166
+1520,Cat,Bengal,3,Small,Male,Orange,0,0,9.4,3.8,11,93
+1521,Dog,Bulldog,11,XLarge,Male,Orange,1,1,6.6,7.8,4,237
+1522,Rabbit,Holland Lop,20,Small,Female,White,1,1,8.2,7.1,29,35
+1523,Dog,Bulldog,26,Large,Female,Brown,1,0,7.4,9.4,75,157
+1524,Dog,Labrador,9,Small,Male,White,1,1,7.9,7.3,21,211
+1525,Dog,Mixed Breed,4,Large,Female,Gray,1,1,6.7,8.4,1,210
+1526,Dog,Golden Retriever,4,Large,Female,Brown,1,1,10.0,5.5,36,187
+1527,Dog,Chihuahua,31,Medium,Male,Mixed,0,1,10.0,7.6,51,109
+1528,Dog,Beagle,47,Small,Female,Brown,1,0,7.1,8.5,60,75
+1529,Cat,Bengal,48,Small,Male,Brown,1,1,6.6,8.0,23,131
+1530,Dog,Labrador,1,Large,Male,White,1,1,8.9,6.6,4,74
+1531,Dog,Labrador,4,Medium,Male,Orange,0,1,5.7,7.6,39,51
+1532,Cat,Domestic Shorthair,29,Large,Female,Orange,1,1,8.8,8.1,17,131
+1533,Cat,Bengal,24,Small,Male,Orange,1,0,7.7,9.2,132,87
+1534,Dog,German Shepherd,21,XLarge,Male,Orange,0,1,5.3,6.0,31,52
+1535,Dog,Golden Retriever,1,Small,Male,Orange,1,1,7.3,5.0,28,81
+1536,Dog,German Shepherd,46,Medium,Female,Gray,1,1,6.5,5.5,16,50
+1537,Dog,Beagle,27,Medium,Female,Black,1,1,7.7,7.3,18,73
+1538,Cat,Bengal,15,Small,Female,Mixed,1,1,7.6,7.0,32,147
+1539,Dog,Labrador,4,Small,Male,Brown,1,1,5.5,8.1,16,220
+1540,Dog,Golden Retriever,17,Medium,Female,Black,1,0,7.0,8.5,100,93
+1541,Cat,Mixed Breed,97,Small,Female,Gray,1,1,8.4,3.6,26,75
+1542,Dog,Poodle,72,Medium,Female,Orange,1,1,8.6,6.1,15,87
+1543,Cat,Ragdoll,38,Medium,Female,Gray,0,1,7.0,7.4,7,38
+1544,Dog,Chihuahua,46,XLarge,Male,Mixed,1,0,8.2,9.0,50,101
+1545,Rabbit,Mixed Breed,15,Small,Male,Mixed,0,1,7.9,6.9,1,93
+1546,Dog,Golden Retriever,31,Large,Male,Gray,1,1,7.4,9.5,26,66
+1547,Cat,Bengal,8,Medium,Male,Black,1,1,8.2,8.0,35,88
+1548,Cat,Domestic Shorthair,22,Small,Male,Brown,1,1,6.1,7.7,18,114
+1549,Dog,Labrador,76,XLarge,Male,White,1,1,7.5,6.8,62,92
+1550,Cat,Mixed Breed,34,Large,Female,White,1,1,5.1,7.0,50,94
+1551,Rabbit,Mini Rex,37,Small,Female,Mixed,1,1,7.4,7.6,159,133
+1552,Cat,Ragdoll,26,Medium,Female,Brown,1,1,9.6,6.6,31,89
+1553,Cat,Domestic Shorthair,47,Medium,Female,Orange,1,1,7.0,9.0,34,70
+1554,Cat,Mixed Breed,19,Small,Male,Gray,1,1,9.5,8.6,12,110
+1555,Dog,Labrador,4,Medium,Male,Orange,1,1,7.0,9.2,21,179
+1556,Dog,Chihuahua,68,XLarge,Female,Mixed,1,0,5.9,5.1,1,187
+1557,Cat,Mixed Breed,83,Medium,Female,Gray,0,1,8.5,5.1,52,99
+1558,Dog,Beagle,22,Small,Male,White,1,1,8.2,7.9,16,205
+1559,Cat,Mixed Breed,27,Small,Female,Mixed,0,1,10.0,6.9,34,87
+1560,Cat,Persian,1,Large,Female,Mixed,1,1,6.0,7.5,13,142
+1561,Dog,Golden Retriever,4,Small,Female,Brown,1,1,8.0,5.0,43,156
+1562,Dog,Golden Retriever,50,Large,Male,Black,1,1,8.1,4.4,26,200
+1563,Cat,Bengal,16,Small,Male,Mixed,1,0,9.1,7.4,29,52
+1564,Dog,Chihuahua,1,Small,Male,Black,1,1,8.3,5.6,128,158
+1565,Cat,Ragdoll,1,Small,Female,Brown,0,1,7.1,8.3,55,92
+1566,Dog,Mixed Breed,180,Medium,Male,Mixed,1,1,5.9,5.9,13,112
+1567,Cat,Mixed Breed,46,Small,Female,Mixed,1,1,8.0,5.4,31,122
+1568,Dog,Beagle,40,Large,Female,White,0,1,8.1,2.9,28,86
+1569,Cat,Persian,30,Medium,Male,Gray,1,1,8.4,9.2,71,114
+1570,Dog,Beagle,46,Medium,Male,Black,0,0,7.1,8.3,80,123
+1571,Cat,Domestic Shorthair,30,Medium,Male,White,1,1,7.9,4.3,14,110
+1572,Dog,Mixed Breed,41,Large,Male,Mixed,1,1,5.2,3.4,77,130
+1573,Cat,Ragdoll,32,Small,Male,Brown,1,1,6.0,5.9,8,114
+1574,Cat,Persian,7,Small,Male,Orange,1,1,8.9,8.7,64,108
+1575,Dog,Bulldog,180,Medium,Male,White,1,1,7.8,6.1,12,129
+1576,Dog,Golden Retriever,39,XLarge,Female,White,0,0,8.2,6.6,15,133
+1577,Dog,Beagle,24,Large,Male,Orange,1,1,6.6,8.8,86,168
+1578,Cat,Mixed Breed,3,Small,Female,Mixed,1,1,6.4,5.2,24,95
+1579,Cat,Siamese,81,Medium,Male,White,1,1,6.9,5.8,209,145
+1580,Dog,Labrador,47,Medium,Female,Black,1,1,7.9,7.4,7,203
+1581,Dog,Mixed Breed,79,Small,Female,Mixed,0,1,8.5,6.5,28,98
+1582,Dog,Labrador,2,Large,Male,Black,1,0,7.1,5.4,59,200
+1583,Cat,Siamese,9,Medium,Male,Black,1,1,5.0,8.3,1,65
+1584,Dog,German Shepherd,8,Medium,Male,White,1,1,8.1,7.9,7,66
+1585,Rabbit,Lionhead,10,Medium,Female,Mixed,1,1,7.9,8.5,1,109
+1586,Dog,Beagle,37,Medium,Male,White,1,1,8.2,6.7,222,154
+1587,Cat,Siamese,9,Small,Male,White,0,1,8.8,3.8,64,98
+1588,Dog,Bulldog,22,XLarge,Female,Mixed,1,1,8.7,7.0,21,135
+1589,Dog,Golden Retriever,11,Large,Female,Mixed,1,1,9.5,4.9,7,181
+1590,Cat,Mixed Breed,44,Medium,Female,Mixed,0,1,7.5,3.4,4,32
+1591,Cat,Persian,29,Medium,Female,Mixed,1,1,6.9,6.5,34,64
+1592,Rabbit,Mixed Breed,3,Medium,Female,Brown,1,1,9.1,7.2,167,143
+1593,Dog,German Shepherd,1,Small,Female,Mixed,1,1,8.9,9.9,50,132
+1594,Dog,German Shepherd,77,Medium,Female,Orange,1,1,7.2,4.8,20,245
+1595,Cat,Maine Coon,81,Medium,Female,Mixed,1,1,9.2,8.2,31,108
+1596,Cat,Domestic Shorthair,1,Medium,Male,White,0,1,7.6,4.1,306,59
+1597,Dog,Labrador,46,Large,Male,Orange,1,0,9.4,9.3,32,116
+1598,Dog,Golden Retriever,25,Medium,Female,Gray,1,1,10.0,5.7,149,245
+1599,Dog,Golden Retriever,24,Medium,Female,Black,1,1,10.0,6.4,1,137
+1600,Cat,Ragdoll,5,Medium,Female,Brown,1,1,7.6,6.4,57,127
+1601,Dog,Mixed Breed,17,Medium,Female,Orange,1,1,9.6,8.4,44,236
+1602,Dog,Chihuahua,9,Medium,Female,Black,1,1,8.8,4.4,52,162
+1603,Dog,Bulldog,1,Small,Male,Brown,1,1,8.9,6.7,38,154
+1604,Dog,Mixed Breed,16,Medium,Female,Mixed,1,1,8.1,5.8,2,164
+1605,Dog,Mixed Breed,3,Large,Female,Black,1,1,8.9,10.0,7,112
+1606,Dog,Poodle,10,Large,Male,White,1,1,5.4,5.0,114,244
+1607,Dog,Mixed Breed,3,Small,Female,White,0,1,7.5,2.4,11,75
+1608,Cat,Persian,19,Small,Female,Mixed,0,1,6.5,10.0,222,47
+1609,Dog,Mixed Breed,7,Large,Male,Black,1,1,6.4,7.9,51,50
+1610,Dog,Bulldog,180,Medium,Female,Mixed,1,1,5.3,5.6,26,143
+1611,Cat,Persian,19,Medium,Female,Mixed,1,0,6.7,6.9,113,113
+1612,Cat,Domestic Shorthair,6,Medium,Female,Brown,1,1,7.2,5.6,71,131
+1613,Dog,Poodle,5,XLarge,Male,Black,1,1,7.8,3.5,25,195
+1614,Dog,Poodle,91,Large,Female,Gray,1,1,7.5,6.7,3,61
+1615,Dog,Bulldog,3,Medium,Female,Mixed,1,1,9.1,6.7,91,215
+1616,Cat,Maine Coon,21,Medium,Male,Brown,1,1,6.2,7.6,65,85
+1617,Rabbit,Lionhead,62,Small,Male,Brown,0,1,4.6,5.2,70,44
+1618,Cat,Siamese,62,Small,Female,Black,1,1,8.3,5.6,61,108
+1619,Cat,Maine Coon,4,Small,Female,Orange,1,0,7.4,6.3,14,107
+1620,Cat,Ragdoll,62,Small,Female,Mixed,1,0,7.4,5.2,88,91
+1621,Dog,Beagle,10,Medium,Female,Mixed,1,0,6.4,9.0,1,216
+1622,Dog,Labrador,52,Medium,Female,Black,1,1,8.9,8.5,12,148
+1623,Cat,Bengal,5,Medium,Female,Orange,1,1,6.9,6.1,2,80
+1624,Rabbit,Lionhead,48,Large,Female,Brown,1,1,6.2,8.0,5,136
+1625,Dog,German Shepherd,13,Medium,Male,White,0,1,10.0,4.8,34,193
+1626,Cat,Domestic Shorthair,14,Medium,Male,Mixed,1,1,8.5,6.2,1,129
+1627,Dog,Poodle,41,Small,Female,White,1,1,7.4,9.6,9,77
+1628,Dog,Chihuahua,79,XLarge,Male,Mixed,1,1,3.8,8.2,11,140
+1629,Dog,Bulldog,42,Medium,Female,Black,1,0,7.1,7.5,47,160
+1630,Dog,Beagle,10,XLarge,Female,Mixed,1,1,7.5,6.4,28,143
+1631,Cat,Mixed Breed,29,Small,Female,Orange,0,1,9.7,6.9,27,104
+1632,Dog,German Shepherd,3,XLarge,Female,Mixed,1,1,4.9,4.4,65,129
+1633,Cat,Mixed Breed,11,Small,Male,Black,0,1,9.8,6.4,27,83
+1634,Cat,Ragdoll,18,Small,Female,Gray,1,1,8.2,7.7,19,46
+1635,Cat,Bengal,8,Small,Female,Black,0,1,5.7,7.0,147,134
+1636,Dog,Mixed Breed,1,Medium,Female,Black,1,1,8.9,7.0,1,87
+1637,Dog,Golden Retriever,54,XLarge,Female,Black,1,1,7.1,5.8,16,233
+1638,Dog,Bulldog,16,Large,Male,Black,1,1,5.0,5.4,42,216
+1639,Rabbit,Mixed Breed,11,Small,Female,Orange,1,1,6.8,5.2,68,38
+1640,Cat,Persian,10,Large,Male,Mixed,1,1,7.9,6.5,76,85
+1641,Dog,Chihuahua,17,Large,Male,Orange,1,1,7.6,8.3,2,200
+1642,Cat,Maine Coon,18,Large,Female,Orange,0,1,8.5,5.5,55,134
+1643,Dog,Chihuahua,6,Medium,Female,Gray,1,1,9.1,7.1,57,145
+1644,Cat,Mixed Breed,22,Large,Female,Gray,1,1,5.9,7.0,10,147
+1645,Dog,Bulldog,2,Small,Male,Mixed,1,1,7.5,8.7,5,156
+1646,Cat,Ragdoll,8,Medium,Male,Mixed,0,1,6.6,7.0,62,74
+1647,Dog,German Shepherd,25,Medium,Female,Black,1,1,5.6,4.3,12,212
+1648,Cat,Maine Coon,3,Medium,Female,Orange,0,1,7.4,10.0,1,94
+1649,Cat,Ragdoll,42,Medium,Male,Gray,1,0,8.1,8.7,11,67
+1650,Cat,Siamese,7,Small,Female,White,1,1,8.2,7.9,1,35
+1651,Dog,Mixed Breed,17,XLarge,Male,Black,1,1,6.9,6.0,12,231
+1652,Dog,Poodle,128,XLarge,Male,Brown,1,1,6.0,6.4,18,136
+1653,Dog,Golden Retriever,6,XLarge,Male,Orange,1,1,6.5,4.4,14,198
+1654,Dog,Chihuahua,15,XLarge,Male,Black,1,1,4.7,6.4,113,68
+1655,Dog,Chihuahua,19,Large,Female,Mixed,1,1,5.7,7.3,11,208
+1656,Rabbit,Lionhead,25,Large,Female,Black,1,1,5.8,7.0,28,91
+1657,Cat,Persian,16,Medium,Male,Brown,1,1,8.8,10.0,142,59
+1658,Dog,Mixed Breed,8,Medium,Female,Mixed,1,0,8.8,8.2,95,161
+1659,Dog,Labrador,8,Large,Male,White,1,1,10.0,8.8,16,73
+1660,Dog,Mixed Breed,47,XLarge,Female,Gray,1,1,7.9,8.0,17,95
+1661,Cat,Ragdoll,4,Medium,Male,Gray,1,1,6.8,7.3,40,127
+1662,Dog,German Shepherd,19,Medium,Female,Brown,1,1,7.5,7.8,112,126
+1663,Cat,Bengal,17,Small,Female,Brown,1,1,7.2,3.4,1,65
+1664,Dog,Chihuahua,7,XLarge,Male,Gray,1,1,6.6,6.5,22,211
+1665,Rabbit,Mixed Breed,17,Large,Female,White,1,1,8.0,4.5,85,95
+1666,Cat,Persian,22,Small,Male,White,1,1,7.8,4.9,23,79
+1667,Dog,Mixed Breed,29,Medium,Female,Black,1,1,7.4,9.1,57,167
+1668,Rabbit,Mini Rex,18,Small,Male,Brown,0,1,7.1,5.1,52,135
+1669,Dog,Beagle,12,Large,Female,Brown,1,0,8.4,4.6,10,212
+1670,Cat,Domestic Shorthair,62,Small,Female,Brown,1,1,6.7,7.7,26,33
+1671,Dog,Chihuahua,4,Large,Male,Mixed,1,1,6.9,6.9,37,114
+1672,Cat,Persian,49,Large,Male,Gray,1,1,8.2,7.8,56,81
+1673,Cat,Mixed Breed,42,Medium,Female,Gray,1,0,9.0,10.0,77,88
+1674,Cat,Siamese,13,Small,Female,Gray,1,1,8.9,8.0,64,100
+1675,Cat,Mixed Breed,136,Large,Male,White,0,1,7.1,4.2,1,49
+1676,Dog,German Shepherd,168,Large,Male,Gray,1,1,5.6,8.7,49,75
+1677,Dog,German Shepherd,77,Small,Male,Black,0,1,7.1,6.6,30,244
+1678,Dog,Beagle,23,Large,Male,Mixed,1,1,7.6,7.3,38,203
+1679,Dog,Beagle,26,Large,Female,Gray,1,1,5.8,4.0,21,185
+1680,Cat,Ragdoll,12,Medium,Female,Mixed,1,1,7.0,7.9,56,108
+1681,Dog,Mixed Breed,22,XLarge,Female,Mixed,0,1,9.3,4.7,50,214
+1682,Rabbit,Mixed Breed,10,Small,Female,White,0,1,7.7,8.0,38,47
+1683,Cat,Siamese,46,Small,Female,Brown,1,1,6.7,5.7,88,58
+1684,Cat,Persian,25,Small,Female,Mixed,1,1,7.5,8.3,4,75
+1685,Dog,Golden Retriever,15,Large,Male,Black,1,1,7.6,4.7,16,213
+1686,Cat,Ragdoll,11,Medium,Female,White,1,1,6.9,4.2,30,65
+1687,Cat,Bengal,7,Small,Male,Orange,1,1,8.7,6.0,143,32
+1688,Dog,Beagle,40,Medium,Male,Mixed,1,1,4.8,7.5,3,133
+1689,Cat,Mixed Breed,42,Large,Male,Mixed,1,1,8.2,4.9,18,38
+1690,Cat,Mixed Breed,7,Large,Male,Brown,1,0,6.6,7.4,117,39
+1691,Dog,Chihuahua,64,Medium,Female,Gray,1,1,9.1,8.6,102,153
+1692,Dog,German Shepherd,117,Large,Male,White,0,1,5.6,4.6,90,157
+1693,Dog,Beagle,53,Large,Male,Orange,1,1,8.9,7.4,16,83
+1694,Dog,Golden Retriever,35,Medium,Female,White,1,1,6.3,8.0,84,175
+1695,Dog,Bulldog,33,Medium,Male,Gray,1,1,8.0,6.7,31,162
+1696,Dog,Bulldog,68,Medium,Male,White,0,1,6.8,6.9,43,159
+1697,Dog,Beagle,28,Medium,Female,Orange,1,0,9.2,4.5,12,223
+1698,Dog,Mixed Breed,58,Large,Male,White,1,1,7.2,7.8,55,239
+1699,Rabbit,Mini Rex,23,Small,Female,Black,0,1,6.4,7.1,17,125
+1700,Dog,Chihuahua,2,Medium,Female,Black,1,0,9.6,7.3,18,234
+1701,Rabbit,Mini Rex,76,Small,Female,Gray,1,1,7.1,10.0,45,107
+1702,Dog,German Shepherd,21,Small,Female,Orange,0,0,8.3,6.6,12,137
+1703,Dog,Mixed Breed,5,Large,Female,Orange,1,1,8.9,7.6,11,67
+1704,Dog,Chihuahua,3,Medium,Male,Orange,0,1,6.2,9.3,20,210
+1705,Dog,German Shepherd,27,Large,Female,Orange,0,1,8.1,6.9,67,184
+1706,Dog,Chihuahua,3,XLarge,Female,Orange,0,1,8.3,5.7,11,94
+1707,Cat,Domestic Shorthair,47,Small,Female,Brown,1,1,5.2,7.7,69,33
+1708,Dog,Beagle,49,Large,Female,White,0,1,8.0,5.8,53,206
+1709,Cat,Siamese,18,Small,Female,Mixed,0,0,7.0,9.2,51,117
+1710,Cat,Maine Coon,25,Medium,Male,Orange,1,1,9.9,7.9,28,123
+1711,Dog,Golden Retriever,176,XLarge,Male,Mixed,1,1,8.8,5.5,61,88
+1712,Dog,Chihuahua,43,Medium,Female,Black,1,1,8.2,4.8,1,202
+1713,Cat,Persian,29,Medium,Male,Mixed,0,1,4.4,7.3,16,57
+1714,Dog,Mixed Breed,40,Small,Female,Mixed,1,1,8.2,7.5,51,110
+1715,Dog,Poodle,43,XLarge,Female,White,1,1,6.4,4.8,196,100
+1716,Rabbit,Mini Rex,55,Small,Female,Mixed,0,1,8.8,8.4,1,104
+1717,Dog,Poodle,1,XLarge,Male,Gray,1,0,7.3,8.2,32,116
+1718,Cat,Persian,46,Small,Female,Gray,1,0,6.7,7.6,115,94
+1719,Rabbit,Holland Lop,6,Medium,Female,Orange,1,1,6.8,8.4,89,76
+1720,Dog,Chihuahua,35,XLarge,Male,Brown,1,1,6.9,5.2,1,98
+1721,Dog,Bulldog,6,XLarge,Female,Brown,1,1,5.5,5.3,33,198
+1722,Dog,Mixed Breed,30,Medium,Male,White,1,1,5.7,6.5,1,234
+1723,Dog,Bulldog,25,Large,Male,Brown,1,1,7.0,5.9,70,218
+1724,Dog,Labrador,1,Medium,Female,Mixed,1,1,9.8,7.9,16,194
+1725,Cat,Domestic Shorthair,63,Small,Male,Gray,1,1,8.6,8.4,65,63
+1726,Dog,Poodle,33,Medium,Female,Orange,1,0,8.7,5.7,130,151
+1727,Dog,Beagle,67,Medium,Male,Black,0,1,9.3,5.4,167,198
+1728,Rabbit,Mixed Breed,30,Small,Male,Mixed,1,1,7.9,8.5,101,83
+1729,Cat,Mixed Breed,37,Small,Male,Gray,1,1,6.8,5.2,10,117
+1730,Cat,Mixed Breed,24,Medium,Female,Gray,1,1,6.9,6.5,9,90
+1731,Dog,Poodle,13,Medium,Male,White,1,1,6.3,5.2,44,173
+1732,Cat,Mixed Breed,27,Small,Female,Mixed,1,1,8.7,5.9,35,149
+1733,Dog,Labrador,7,Large,Female,Brown,1,1,6.1,4.3,1,85
+1734,Dog,Bulldog,29,Small,Female,Black,1,1,10.0,9.3,22,214
+1735,Dog,Golden Retriever,13,Medium,Male,Black,1,1,6.1,8.8,106,176
+1736,Cat,Bengal,13,Small,Male,Brown,1,0,9.3,5.5,102,131
+1737,Dog,Poodle,41,Large,Female,Orange,0,1,9.3,7.8,10,99
+1738,Dog,Beagle,44,Large,Female,Brown,1,1,8.4,4.4,21,162
+1739,Dog,Poodle,16,Medium,Female,Orange,1,1,9.9,8.1,36,232
+1740,Dog,German Shepherd,2,Medium,Female,Black,1,1,7.2,5.4,86,137
+1741,Cat,Persian,18,Medium,Female,Mixed,1,1,7.7,9.2,34,146
+1742,Cat,Domestic Shorthair,2,Large,Female,White,1,1,7.8,7.9,155,32
+1743,Cat,Maine Coon,113,Small,Male,Gray,1,1,8.4,6.3,72,69
+1744,Dog,Bulldog,13,Large,Female,Mixed,1,1,4.8,6.3,137,121
+1745,Dog,Mixed Breed,41,Medium,Female,Black,1,1,7.3,7.3,59,51
+1746,Dog,Golden Retriever,73,Medium,Female,Black,1,1,8.8,5.3,94,93
+1747,Dog,Labrador,9,Medium,Female,Black,1,0,6.9,9.0,80,84
+1748,Dog,German Shepherd,138,Large,Male,Gray,0,0,10.0,7.6,13,165
+1749,Cat,Domestic Shorthair,71,Small,Male,Orange,1,1,7.7,8.7,11,53
+1750,Dog,Poodle,11,XLarge,Female,White,1,1,8.3,2.6,89,106
+1751,Dog,Labrador,19,Large,Female,Mixed,1,1,9.8,7.0,3,140
+1752,Dog,Labrador,3,Medium,Female,Mixed,1,1,7.7,7.4,23,72
+1753,Dog,Mixed Breed,4,Large,Male,White,0,1,9.8,7.0,77,81
+1754,Dog,German Shepherd,19,Small,Male,White,1,1,8.4,7.0,75,120
+1755,Rabbit,Lionhead,21,Small,Male,Orange,1,1,8.4,6.4,6,64
+1756,Cat,Ragdoll,35,Small,Female,Mixed,1,1,6.2,10.0,30,61
+1757,Rabbit,Lionhead,65,Small,Male,Brown,1,1,9.2,7.4,29,83
+1758,Dog,Beagle,4,Medium,Female,Brown,1,1,6.6,7.2,17,249
+1759,Dog,Mixed Breed,40,Small,Female,White,1,0,7.2,8.7,112,219
+1760,Dog,Bulldog,36,Medium,Female,Black,1,1,9.4,6.0,47,66
+1761,Dog,Chihuahua,58,Small,Female,Black,1,1,6.9,4.7,176,97
+1762,Cat,Bengal,8,Large,Female,Gray,1,1,8.0,8.6,3,114
+1763,Dog,Golden Retriever,72,Small,Male,Brown,1,1,7.4,6.4,22,106
+1764,Dog,Labrador,19,Medium,Male,Black,1,1,7.5,9.4,81,152
+1765,Dog,Bulldog,43,XLarge,Male,White,1,1,7.3,9.3,24,238
+1766,Dog,German Shepherd,11,Large,Female,Gray,1,1,5.9,2.8,13,93
+1767,Cat,Ragdoll,15,Small,Male,Brown,1,1,8.3,7.1,275,40
+1768,Dog,Chihuahua,6,Small,Female,Gray,1,1,8.5,8.9,92,171
+1769,Dog,Chihuahua,1,Large,Female,Black,1,1,6.6,3.8,35,102
+1770,Dog,Mixed Breed,5,Small,Female,White,0,0,6.8,7.7,37,82
+1771,Dog,Labrador,53,Large,Male,White,1,1,8.9,8.2,1,105
+1772,Cat,Siamese,36,Large,Male,White,1,0,7.1,6.9,178,121
+1773,Cat,Mixed Breed,21,Medium,Male,Black,1,1,7.6,6.9,73,58
+1774,Rabbit,Mini Rex,11,Small,Male,Orange,1,1,6.2,9.2,1,130
+1775,Cat,Domestic Shorthair,5,Medium,Female,Mixed,1,1,7.4,4.3,8,83
+1776,Dog,Golden Retriever,13,Large,Female,Mixed,1,1,6.2,8.5,77,160
+1777,Cat,Siamese,6,Medium,Female,White,1,1,6.6,7.8,4,96
+1778,Dog,Golden Retriever,67,Large,Female,Mixed,1,1,6.4,9.3,127,242
+1779,Dog,Mixed Breed,85,Large,Female,Orange,0,1,8.8,5.3,410,181
+1780,Cat,Bengal,37,Medium,Male,White,1,1,5.5,9.7,97,105
+1781,Dog,Labrador,35,XLarge,Male,Orange,1,1,7.9,4.5,60,175
+1782,Cat,Domestic Shorthair,2,Medium,Female,Brown,1,0,7.2,6.4,30,61
+1783,Dog,Golden Retriever,58,Medium,Female,Mixed,1,1,9.6,4.9,3,78
+1784,Cat,Persian,49,Medium,Female,Brown,1,1,8.7,8.3,58,129
+1785,Cat,Maine Coon,8,Small,Female,White,1,1,5.6,5.6,22,145
+1786,Cat,Siamese,28,Medium,Female,Gray,0,1,6.7,9.0,38,112
+1787,Cat,Siamese,17,Small,Male,Gray,1,1,7.5,4.0,15,85
+1788,Cat,Persian,30,Small,Female,Black,1,1,6.7,6.2,12,92
+1789,Dog,Poodle,7,Large,Male,Brown,0,1,8.9,10.0,17,201
+1790,Dog,Poodle,33,Medium,Male,Brown,1,1,7.8,5.6,75,161
+1791,Dog,Beagle,40,XLarge,Female,Gray,1,1,7.2,8.9,25,154
+1792,Cat,Ragdoll,20,Medium,Female,White,1,0,9.0,8.3,16,32
+1793,Dog,Golden Retriever,45,Medium,Male,Black,1,1,5.7,4.6,25,61
+1794,Cat,Ragdoll,31,Small,Male,Brown,1,1,7.1,7.4,1,140
+1795,Dog,Mixed Breed,106,XLarge,Male,Black,1,1,7.9,9.8,99,95
+1796,Dog,Mixed Breed,1,Medium,Female,Brown,1,1,7.3,6.3,36,63
+1797,Cat,Domestic Shorthair,1,Medium,Male,Orange,1,1,2.8,5.8,4,47
+1798,Dog,Chihuahua,6,Large,Female,Orange,0,1,8.0,7.6,15,165
+1799,Dog,Golden Retriever,42,XLarge,Male,Black,1,1,8.3,6.6,184,86
+1800,Dog,Chihuahua,37,Large,Female,Gray,1,1,6.0,4.3,40,159
+1801,Rabbit,Mini Rex,14,Small,Female,Gray,1,1,4.2,6.6,15,76
+1802,Cat,Maine Coon,1,Large,Male,Brown,1,0,6.5,6.1,25,63
+1803,Dog,Labrador,25,XLarge,Female,Mixed,0,1,7.2,6.8,13,129
+1804,Dog,German Shepherd,173,Large,Female,Orange,1,1,7.3,2.7,1,125
+1805,Dog,German Shepherd,11,Small,Male,Orange,1,1,4.5,7.7,83,63
+1806,Cat,Mixed Breed,12,Small,Female,Black,1,1,7.8,4.1,15,52
+1807,Cat,Persian,2,Medium,Male,Mixed,1,1,9.0,8.3,82,129
+1808,Dog,Poodle,37,Large,Male,Black,1,1,8.9,8.9,29,182
+1809,Dog,Chihuahua,46,Medium,Male,Gray,1,0,9.3,3.4,9,125
+1810,Dog,Labrador,36,Small,Female,Gray,0,1,5.7,9.3,72,75
+1811,Cat,Persian,30,Medium,Female,Mixed,1,1,8.8,6.8,21,109
+1812,Cat,Siamese,10,Small,Male,Mixed,1,1,6.1,8.9,55,138
+1813,Dog,Poodle,29,Medium,Female,Gray,1,1,8.7,8.7,81,102
+1814,Dog,Beagle,68,Medium,Male,White,0,1,6.4,4.4,148,112
+1815,Dog,Poodle,21,Large,Male,Orange,1,1,8.0,5.5,4,60
+1816,Rabbit,Mini Rex,5,Small,Male,Orange,1,1,9.8,9.9,1,108
+1817,Dog,Chihuahua,20,Medium,Female,Black,1,1,8.9,4.8,35,90
+1818,Cat,Mixed Breed,5,Small,Female,Orange,0,1,6.1,7.6,13,136
+1819,Cat,Domestic Shorthair,55,Small,Female,Black,1,1,5.8,5.6,28,146
+1820,Dog,Bulldog,31,Large,Male,Mixed,1,1,8.7,5.4,3,53
+1821,Dog,Poodle,116,Large,Male,Mixed,0,1,9.5,7.0,31,60
+1822,Dog,Mixed Breed,38,Medium,Female,White,1,1,8.1,10.0,6,204
+1823,Cat,Bengal,3,Small,Female,Mixed,1,1,6.7,8.4,82,31
+1824,Cat,Siamese,10,Medium,Male,Gray,0,1,7.6,5.1,64,47
+1825,Cat,Maine Coon,1,Small,Male,White,0,1,8.1,7.4,3,64
+1826,Dog,Bulldog,12,Large,Male,Gray,1,1,7.4,3.7,81,176
+1827,Dog,Beagle,49,Medium,Male,Gray,1,0,6.1,2.9,17,54
+1828,Rabbit,Mixed Breed,14,Small,Female,Black,1,1,9.1,7.3,19,119
+1829,Cat,Bengal,1,Small,Female,Gray,1,1,10.0,8.3,8,96
+1830,Dog,Golden Retriever,7,Large,Male,White,0,1,9.6,9.8,81,138
+1831,Rabbit,Mini Rex,9,Small,Male,Brown,1,1,4.2,7.7,23,125
+1832,Cat,Siamese,68,Small,Female,Mixed,0,1,9.2,7.0,2,134
+1833,Cat,Persian,30,Small,Male,Black,1,1,8.4,6.4,152,103
+1834,Cat,Persian,44,Small,Male,Mixed,1,1,6.5,8.0,13,67
+1835,Cat,Persian,4,Small,Female,Gray,1,1,4.6,4.8,123,99
+1836,Cat,Bengal,53,Small,Female,Gray,0,1,7.3,5.8,16,104
+1837,Dog,Mixed Breed,11,Medium,Female,Orange,0,1,8.0,4.9,80,131
+1838,Dog,Chihuahua,78,Large,Male,Black,1,1,5.8,6.1,49,56
+1839,Cat,Bengal,28,Medium,Male,Black,1,1,9.3,5.7,88,95
+1840,Dog,Mixed Breed,14,Medium,Female,White,1,1,9.3,5.6,168,70
+1841,Dog,Mixed Breed,31,Small,Female,Brown,0,1,8.2,5.8,92,244
+1842,Dog,Mixed Breed,3,Large,Male,White,1,1,5.4,7.4,23,145
+1843,Dog,Golden Retriever,47,Medium,Male,White,1,1,7.1,9.3,75,59
+1844,Cat,Bengal,29,Small,Male,White,1,1,8.6,7.5,55,50
+1845,Rabbit,Mixed Breed,13,Medium,Female,Brown,1,1,8.5,6.0,2,35
+1846,Dog,Bulldog,24,XLarge,Female,White,0,0,6.5,7.8,119,163
+1847,Dog,Bulldog,7,Large,Male,Mixed,1,1,6.7,7.2,28,53
+1848,Dog,Beagle,47,Small,Female,Black,1,1,6.4,7.3,6,206
+1849,Cat,Mixed Breed,13,Medium,Female,Brown,0,1,7.1,7.0,24,97
+1850,Cat,Persian,32,Small,Female,Gray,1,1,6.8,10.0,41,38
+1851,Dog,Labrador,2,XLarge,Male,Orange,1,1,6.5,7.2,38,228
+1852,Cat,Bengal,9,Small,Male,Orange,1,1,7.3,6.0,38,88
+1853,Cat,Ragdoll,25,Small,Female,Mixed,1,1,7.6,5.6,13,72
+1854,Cat,Domestic Shorthair,35,Medium,Male,Black,1,1,9.1,8.6,45,109
+1855,Cat,Maine Coon,5,Large,Female,Orange,1,1,4.8,4.9,107,95
+1856,Dog,Beagle,74,XLarge,Female,Mixed,1,1,9.3,9.4,22,75
+1857,Cat,Ragdoll,18,Small,Male,Mixed,1,1,6.4,3.6,44,77
+1858,Dog,German Shepherd,45,Large,Female,Orange,1,1,10.0,9.2,12,183
+1859,Cat,Maine Coon,37,Medium,Female,Orange,0,1,8.5,8.4,2,71
+1860,Cat,Maine Coon,2,Medium,Female,Mixed,1,1,8.3,6.2,39,65
+1861,Cat,Mixed Breed,107,Medium,Female,Mixed,1,1,7.3,5.6,2,105
+1862,Cat,Ragdoll,1,Small,Female,Gray,1,1,10.0,9.2,57,134
+1863,Dog,Mixed Breed,180,Medium,Female,Orange,1,0,7.5,10.0,49,159
+1864,Dog,Bulldog,35,XLarge,Male,White,0,1,9.8,5.9,20,224
+1865,Rabbit,Holland Lop,1,Medium,Female,Mixed,1,1,6.6,8.0,23,127
+1866,Rabbit,Mini Rex,9,Small,Male,Black,1,1,8.6,8.8,112,64
+1867,Dog,Mixed Breed,33,Medium,Male,Black,1,1,10.0,8.1,1,145
+1868,Dog,Chihuahua,1,XLarge,Male,Mixed,1,0,6.2,7.1,37,51
+1869,Dog,Golden Retriever,3,Large,Male,Black,0,1,8.2,6.3,115,86
+1870,Cat,Siamese,17,Medium,Male,Gray,1,1,6.4,7.5,110,65
+1871,Cat,Bengal,13,Small,Female,Gray,1,0,8.1,3.2,39,113
+1872,Dog,Beagle,33,XLarge,Female,Mixed,0,1,10.0,9.4,21,90
+1873,Dog,Bulldog,2,Medium,Male,Orange,1,1,6.1,3.9,4,193
+1874,Cat,Maine Coon,52,Small,Female,White,1,1,7.7,5.5,8,137
+1875,Cat,Ragdoll,10,Small,Male,Orange,1,0,6.2,6.4,51,51
+1876,Dog,Beagle,41,XLarge,Female,Black,0,1,7.3,5.2,1,234
+1877,Cat,Ragdoll,2,Medium,Male,White,0,1,8.4,5.0,96,98
+1878,Dog,Poodle,42,Large,Male,Black,1,1,7.1,9.5,39,54
+1879,Dog,Mixed Breed,77,Medium,Male,White,1,1,9.9,10.0,2,195
+1880,Cat,Maine Coon,17,Large,Female,Mixed,0,1,8.2,9.8,12,138
+1881,Cat,Bengal,18,Medium,Female,Brown,0,1,5.5,8.5,40,104
+1882,Cat,Mixed Breed,8,Medium,Male,Gray,1,1,8.0,10.0,1,136
+1883,Cat,Maine Coon,37,Large,Male,Gray,1,1,9.7,6.5,68,48
+1884,Cat,Persian,38,Small,Female,Mixed,1,0,8.3,6.3,113,132
+1885,Dog,Beagle,10,Large,Female,Black,1,0,7.9,7.0,146,196
+1886,Dog,German Shepherd,105,XLarge,Male,Black,1,1,7.1,9.6,59,208
+1887,Dog,Beagle,46,Large,Male,Brown,0,1,7.4,8.1,87,142
+1888,Dog,Chihuahua,8,Large,Male,Orange,1,1,7.5,10.0,42,158
+1889,Cat,Ragdoll,3,Small,Female,White,1,1,3.8,7.1,27,143
+1890,Rabbit,Lionhead,35,Medium,Male,Mixed,1,1,8.2,4.3,56,102
+1891,Dog,Mixed Breed,28,Large,Female,Brown,0,0,9.0,5.8,11,162
+1892,Dog,Bulldog,37,Medium,Female,Mixed,1,1,6.4,8.8,5,60
+1893,Cat,Ragdoll,31,Medium,Male,Brown,1,0,7.8,6.1,64,46
+1894,Dog,Bulldog,35,Medium,Female,Black,1,0,8.0,7.2,142,182
+1895,Cat,Domestic Shorthair,2,Small,Male,Black,1,0,8.7,7.4,38,62
+1896,Cat,Mixed Breed,14,Medium,Male,Orange,1,1,7.5,10.0,29,113
+1897,Cat,Bengal,35,Small,Female,Mixed,0,1,8.3,8.6,34,84
+1898,Dog,Bulldog,35,Small,Male,Mixed,1,1,5.8,8.2,29,241
+1899,Dog,German Shepherd,16,Medium,Female,Orange,1,1,6.0,7.3,26,84
+1900,Cat,Mixed Breed,1,Small,Female,Black,0,1,8.1,5.5,132,106
+1901,Cat,Siamese,41,Small,Male,Gray,1,1,7.2,7.4,29,69
+1902,Dog,Beagle,4,Small,Female,Orange,1,1,5.1,10.0,3,200
+1903,Cat,Mixed Breed,2,Small,Female,Brown,1,1,8.0,7.9,65,139
+1904,Dog,Bulldog,24,Medium,Male,Black,1,1,5.6,6.0,22,129
+1905,Cat,Mixed Breed,17,Medium,Female,Mixed,1,1,10.0,6.2,55,129
+1906,Dog,Beagle,6,XLarge,Male,Mixed,1,1,4.2,9.6,38,193
+1907,Rabbit,Lionhead,7,Small,Male,White,1,1,7.6,6.0,56,68
+1908,Dog,Mixed Breed,2,Large,Female,White,0,1,5.8,6.6,2,52
+1909,Dog,German Shepherd,44,Medium,Female,Gray,1,1,8.9,4.9,1,171
+1910,Dog,Beagle,9,Large,Male,Mixed,1,1,6.9,6.5,21,173
+1911,Dog,Poodle,17,Large,Female,Black,1,1,9.0,7.9,53,72
+1912,Cat,Mixed Breed,25,Small,Male,Mixed,1,1,8.7,6.5,11,81
+1913,Rabbit,Mini Rex,6,Small,Female,Mixed,1,1,5.9,7.0,25,34
+1914,Dog,Beagle,19,Medium,Male,Brown,1,1,6.4,4.9,177,228
+1915,Dog,Bulldog,5,Large,Male,Gray,0,1,7.0,6.0,10,82
+1916,Cat,Mixed Breed,18,Small,Female,Brown,1,1,7.4,10.0,84,125
+1917,Cat,Maine Coon,28,Medium,Female,White,1,1,7.2,6.8,78,130
+1918,Cat,Maine Coon,2,Small,Female,Brown,0,1,8.6,7.7,99,143
+1919,Dog,Mixed Breed,147,Small,Male,White,1,1,7.9,5.6,111,99
+1920,Dog,Bulldog,66,Large,Male,Orange,1,0,6.6,7.1,31,101
+1921,Cat,Domestic Shorthair,23,Medium,Female,White,1,1,6.1,6.5,51,110
+1922,Dog,Mixed Breed,38,Medium,Female,Mixed,1,1,6.3,9.0,43,87
+1923,Cat,Persian,5,Medium,Male,White,1,1,8.0,8.9,16,31
+1924,Dog,Poodle,29,Medium,Female,Mixed,1,0,7.2,9.1,14,138
+1925,Cat,Mixed Breed,1,Medium,Female,Gray,1,1,10.0,7.1,18,92
+1926,Dog,Golden Retriever,15,Large,Male,Mixed,0,1,7.5,10.0,11,105
+1927,Cat,Maine Coon,1,Medium,Female,Mixed,1,1,7.8,8.4,63,148
+1928,Dog,Mixed Breed,8,Small,Male,Mixed,1,1,4.8,4.4,150,94
+1929,Cat,Bengal,4,Small,Male,Gray,1,1,5.5,9.8,91,126
+1930,Dog,Labrador,1,Large,Female,Black,0,0,5.8,7.0,11,178
+1931,Cat,Maine Coon,51,Small,Female,Black,1,1,6.7,9.0,2,108
+1932,Cat,Domestic Shorthair,7,Medium,Female,White,1,1,5.3,5.1,63,122
+1933,Cat,Maine Coon,8,Medium,Male,Orange,1,1,5.8,6.9,22,119
+1934,Cat,Siamese,30,Small,Male,Black,0,1,8.5,8.3,78,30
+1935,Cat,Siamese,9,Medium,Male,White,1,1,6.2,7.4,67,46
+1936,Cat,Ragdoll,7,Small,Female,Gray,1,1,7.4,6.7,44,83
+1937,Dog,Bulldog,48,XLarge,Male,Black,0,1,8.4,2.6,13,78
+1938,Cat,Bengal,20,Medium,Male,Black,1,1,8.9,5.7,4,77
+1939,Dog,Golden Retriever,22,Large,Male,Mixed,1,1,7.9,5.2,13,178
+1940,Dog,Poodle,115,Small,Female,Mixed,1,0,8.0,3.6,32,78
+1941,Dog,Beagle,40,XLarge,Male,White,1,1,9.0,5.7,174,227
+1942,Dog,Golden Retriever,85,Large,Female,Mixed,1,1,8.1,10.0,2,86
+1943,Cat,Siamese,18,Small,Female,White,1,1,9.1,9.1,10,122
+1944,Cat,Maine Coon,115,Small,Male,Brown,1,1,4.3,5.5,44,118
+1945,Cat,Ragdoll,5,Small,Male,Brown,1,1,7.4,5.9,16,72
+1946,Dog,Bulldog,16,XLarge,Male,Orange,0,1,7.6,5.9,87,166
+1947,Dog,German Shepherd,70,XLarge,Female,Black,1,1,7.3,8.4,6,225
+1948,Dog,Beagle,9,XLarge,Female,Brown,1,1,7.7,7.7,148,232
+1949,Dog,German Shepherd,4,Large,Female,White,1,1,6.9,5.7,109,243
+1950,Dog,Labrador,14,Large,Female,Mixed,1,0,8.7,5.9,98,160
+1951,Dog,German Shepherd,8,Medium,Male,Mixed,1,1,6.7,8.9,8,112
+1952,Dog,Mixed Breed,93,Medium,Male,Black,0,1,7.2,9.7,17,71
+1953,Cat,Bengal,27,Small,Female,Brown,1,1,9.7,5.4,73,144
+1954,Cat,Maine Coon,33,Medium,Female,Orange,0,1,9.5,6.8,74,45
+1955,Rabbit,Lionhead,34,Medium,Female,Orange,0,0,7.7,7.2,54,69
+1956,Rabbit,Mini Rex,1,Large,Female,Orange,1,1,6.5,6.7,26,50
+1957,Cat,Mixed Breed,2,Small,Female,Orange,1,1,5.0,9.0,16,81
+1958,Dog,Mixed Breed,126,Large,Female,Mixed,1,1,7.3,6.7,148,222
+1959,Cat,Persian,10,Medium,Female,Mixed,1,1,8.3,10.0,6,37
+1960,Cat,Domestic Shorthair,46,Small,Female,Mixed,1,1,6.4,9.2,2,107
+1961,Dog,Beagle,26,Large,Male,White,1,0,7.5,5.8,1,245
+1962,Dog,Beagle,139,Medium,Male,Orange,1,1,7.0,7.1,67,63
+1963,Cat,Bengal,15,Large,Female,Gray,1,1,4.9,5.2,2,115
+1964,Dog,Poodle,40,Large,Male,Mixed,0,1,7.7,6.3,34,114
+1965,Cat,Bengal,17,Medium,Male,Orange,1,0,8.2,8.6,20,87
+1966,Cat,Ragdoll,52,Small,Male,Brown,1,1,7.7,7.4,7,34
+1967,Dog,Chihuahua,49,Medium,Female,Black,0,1,9.9,10.0,60,237
+1968,Dog,German Shepherd,13,Medium,Female,Mixed,1,1,7.0,4.8,2,231
+1969,Dog,Poodle,23,Large,Female,Mixed,1,1,6.9,6.9,17,166
+1970,Dog,Bulldog,12,XLarge,Male,Brown,1,1,10.0,6.1,37,179
+1971,Dog,German Shepherd,10,Medium,Female,Black,0,1,5.6,6.4,23,131
+1972,Cat,Siamese,8,Medium,Male,White,1,1,6.6,7.1,13,38
+1973,Dog,German Shepherd,12,Large,Female,Mixed,0,1,8.0,5.8,117,77
+1974,Dog,Bulldog,29,Medium,Female,Black,1,1,9.2,8.7,120,143
+1975,Dog,Chihuahua,1,Large,Male,Gray,1,0,8.9,10.0,24,116
+1976,Rabbit,Holland Lop,6,Medium,Female,Mixed,0,1,5.9,2.8,22,80
+1977,Dog,Chihuahua,76,Medium,Male,Orange,1,0,9.9,9.5,16,230
+1978,Dog,Chihuahua,32,Medium,Female,Brown,1,1,8.2,10.0,87,203
+1979,Cat,Mixed Breed,26,Small,Female,Black,1,1,6.3,7.3,37,130
+1980,Cat,Bengal,8,Small,Female,Brown,0,0,6.4,5.9,4,90
+1981,Dog,Beagle,40,XLarge,Male,Orange,1,1,7.6,6.0,86,141
+1982,Cat,Bengal,37,Medium,Female,White,1,1,10.0,6.4,34,148
+1983,Dog,Poodle,61,Small,Male,Orange,0,1,7.8,7.8,24,231
+1984,Dog,Chihuahua,4,Medium,Male,White,1,1,10.0,6.2,18,153
+1985,Dog,Labrador,38,XLarge,Male,Brown,1,1,8.8,6.9,4,65
+1986,Dog,Poodle,15,Large,Female,White,0,1,5.6,5.3,141,80
+1987,Cat,Bengal,11,Medium,Female,Mixed,1,1,9.6,6.2,60,82
+1988,Dog,Beagle,28,Small,Female,White,1,1,6.1,6.3,6,179
+1989,Dog,Bulldog,21,XLarge,Female,White,1,1,6.6,6.9,32,122
+1990,Cat,Bengal,6,Small,Female,Mixed,1,1,7.9,4.4,36,145
+1991,Cat,Siamese,34,Medium,Male,White,1,0,7.5,6.4,8,74
+1992,Dog,Mixed Breed,132,XLarge,Male,Mixed,1,1,8.8,6.6,25,103
+1993,Cat,Siamese,37,Small,Male,Mixed,1,1,8.3,7.3,46,69
+1994,Dog,Bulldog,2,Large,Male,White,1,0,7.3,9.5,15,236
+1995,Cat,Bengal,8,Small,Male,Mixed,1,1,10.0,6.8,18,121
+1996,Cat,Domestic Shorthair,5,Small,Male,Black,0,1,6.8,4.8,5,74
+1997,Rabbit,Holland Lop,3,Small,Female,White,0,1,6.0,7.2,23,67
+1998,Dog,Poodle,39,XLarge,Male,White,1,0,8.2,5.7,39,177
+1999,Dog,Bulldog,87,Medium,Male,Orange,1,1,7.5,5.7,5,233
+2000,Dog,Chihuahua,74,Large,Male,Orange,1,1,7.9,6.5,42,211
+2001,Dog,Labrador,25,XLarge,Male,Orange,1,1,8.6,6.1,22,148
+2002,Dog,Mixed Breed,20,XLarge,Female,White,0,1,7.2,5.1,51,203
+2003,Cat,Maine Coon,2,Medium,Male,Orange,1,1,10.0,6.1,17,93
+2004,Dog,Beagle,45,Large,Female,Black,1,1,7.9,7.8,37,222
+2005,Dog,German Shepherd,12,Small,Female,Brown,1,1,6.8,7.1,42,125
+2006,Cat,Bengal,43,Small,Male,Orange,1,1,8.4,5.2,52,102
+2007,Dog,German Shepherd,15,Large,Male,Mixed,0,0,7.4,5.5,63,220
+2008,Cat,Siamese,17,Small,Female,Orange,1,1,7.7,7.2,6,104
+2009,Dog,Chihuahua,42,Medium,Male,Black,1,1,5.8,5.2,151,88
+2010,Dog,Bulldog,34,Small,Male,Mixed,1,1,6.0,5.4,83,190
+2011,Dog,Bulldog,23,Large,Male,Mixed,1,0,9.1,6.0,37,219
+2012,Dog,Poodle,17,Medium,Female,Mixed,1,1,5.6,5.3,99,94
+2013,Cat,Siamese,73,Small,Male,Mixed,1,0,7.3,7.2,21,149
+2014,Dog,Poodle,1,Medium,Female,Gray,1,1,8.0,6.4,1,228
+2015,Dog,Chihuahua,52,Large,Female,Gray,1,1,9.6,9.5,58,168
+2016,Dog,German Shepherd,83,Large,Female,Mixed,1,1,6.8,4.9,129,66
+2017,Dog,Poodle,21,Large,Male,Mixed,1,1,8.6,9.1,7,133
+2018,Cat,Persian,22,Medium,Female,Mixed,1,0,7.3,7.4,46,65
+2019,Dog,Beagle,104,Small,Male,Black,1,1,4.2,9.7,75,184
+2020,Cat,Persian,7,Small,Female,Orange,1,1,7.6,9.4,105,128
+2021,Rabbit,Mixed Breed,2,Small,Male,Brown,1,1,7.4,6.2,14,127
+2022,Cat,Persian,13,Medium,Male,Mixed,1,1,8.1,4.5,6,48
+2023,Rabbit,Mini Rex,13,Medium,Female,Orange,1,1,6.5,6.7,12,66
+2024,Dog,Poodle,61,Small,Female,Black,0,1,6.7,3.4,38,144
+2025,Dog,Labrador,82,Large,Female,Black,0,1,9.3,8.2,112,233
+2026,Dog,Golden Retriever,54,Large,Male,Mixed,1,1,7.0,7.3,39,181
+2027,Cat,Siamese,58,Large,Male,White,1,1,4.6,5.9,113,87
+2028,Rabbit,Holland Lop,3,Medium,Male,Black,1,1,8.2,6.2,66,73
+2029,Dog,Chihuahua,33,Large,Female,White,1,1,8.8,5.2,41,89
+2030,Cat,Siamese,17,Medium,Male,Black,0,1,8.8,6.9,1,78
+2031,Dog,Bulldog,40,XLarge,Male,White,1,1,6.6,5.2,18,161
+2032,Cat,Mixed Breed,56,Large,Male,White,1,1,7.5,6.9,2,80
+2033,Dog,Golden Retriever,39,Large,Female,Mixed,1,1,8.3,7.6,17,99
+2034,Rabbit,Mixed Breed,31,Small,Female,Mixed,1,1,8.9,8.2,2,34
+2035,Cat,Mixed Breed,5,Small,Male,Orange,1,1,8.3,7.8,8,126
+2036,Dog,Bulldog,8,Medium,Female,White,0,1,8.7,6.5,23,87
+2037,Dog,Labrador,13,Large,Female,Gray,0,1,6.4,7.8,32,186
+2038,Dog,Chihuahua,26,Medium,Female,Black,1,1,4.1,7.2,11,238
+2039,Dog,Beagle,37,XLarge,Female,Mixed,1,1,9.1,7.2,59,198
+2040,Dog,German Shepherd,54,Large,Female,Brown,1,1,6.1,5.2,40,58
+2041,Cat,Maine Coon,14,Medium,Female,Black,0,1,7.2,4.8,52,41
+2042,Cat,Siamese,24,Small,Female,Orange,1,0,8.7,7.5,59,53
+2043,Dog,Chihuahua,12,Large,Female,Orange,1,1,7.5,7.9,58,162
+2044,Dog,Labrador,2,Medium,Female,White,1,1,8.6,5.9,123,85
+2045,Cat,Ragdoll,7,Medium,Male,Orange,1,1,10.0,9.1,12,145
+2046,Cat,Domestic Shorthair,156,Small,Male,Mixed,0,1,8.3,10.0,14,105
+2047,Dog,Golden Retriever,20,Medium,Female,Orange,1,0,6.4,10.0,4,127
+2048,Cat,Siamese,55,Medium,Female,Black,1,1,5.3,6.5,40,45
+2049,Dog,Mixed Breed,28,Small,Female,Gray,1,1,8.5,6.2,22,77
+2050,Dog,Beagle,95,Large,Female,Gray,1,1,7.6,8.4,30,241
+2051,Dog,Golden Retriever,106,Medium,Male,White,1,1,5.4,8.2,8,94
+2052,Dog,Chihuahua,2,XLarge,Female,Orange,0,0,9.3,5.0,47,154
+2053,Dog,Beagle,21,Medium,Male,Orange,1,1,8.6,6.6,43,233
+2054,Rabbit,Mini Rex,33,Medium,Male,Gray,1,1,7.5,8.2,13,124
+2055,Cat,Domestic Shorthair,27,Small,Male,White,1,0,10.0,5.4,28,72
+2056,Cat,Maine Coon,48,Small,Male,Orange,1,1,9.0,5.7,101,108
+2057,Dog,German Shepherd,40,XLarge,Male,White,1,1,6.0,5.9,66,64
+2058,Dog,Poodle,9,Medium,Male,Mixed,0,1,9.3,6.3,11,177
+2059,Cat,Persian,33,Medium,Female,Black,1,1,7.9,4.2,94,37
+2060,Dog,Labrador,43,Medium,Female,Mixed,1,1,10.0,8.2,3,202
+2061,Dog,Chihuahua,3,Medium,Male,Orange,0,1,8.9,5.7,24,112
+2062,Dog,German Shepherd,24,Large,Female,Orange,1,1,8.2,7.4,3,108
+2063,Cat,Siamese,16,Medium,Male,Orange,1,1,8.1,7.2,116,135
+2064,Dog,Labrador,46,Large,Female,Gray,1,1,5.7,5.2,1,52
+2065,Dog,German Shepherd,7,Large,Male,Gray,1,1,6.7,3.8,7,88
+2066,Cat,Maine Coon,11,Small,Male,Orange,1,1,7.8,7.2,110,110
+2067,Dog,Chihuahua,20,Medium,Female,Orange,0,1,5.4,6.2,39,150
+2068,Dog,Labrador,7,Small,Male,Black,1,1,8.2,7.8,71,176
+2069,Dog,Bulldog,20,Large,Female,Black,1,0,6.4,8.5,1,218
+2070,Dog,German Shepherd,18,XLarge,Male,White,1,1,6.9,3.3,24,69
+2071,Cat,Domestic Shorthair,36,Small,Female,White,1,1,8.6,6.6,187,121
+2072,Dog,German Shepherd,31,Medium,Female,Gray,1,1,6.7,8.9,39,190
+2073,Dog,Chihuahua,26,Small,Female,Brown,1,1,8.2,9.6,85,140
+2074,Cat,Domestic Shorthair,69,Large,Female,Black,1,1,7.7,3.7,149,60
+2075,Cat,Siamese,74,Medium,Female,White,0,1,5.9,9.1,51,139
+2076,Cat,Maine Coon,80,Small,Male,Black,1,0,8.8,5.2,17,104
+2077,Dog,Mixed Breed,29,Large,Male,Black,1,1,8.9,8.3,16,180
+2078,Dog,Bulldog,16,Medium,Female,Mixed,1,1,9.0,6.0,3,201
+2079,Rabbit,Mini Rex,37,Small,Male,Brown,1,1,10.0,8.3,25,125
+2080,Cat,Domestic Shorthair,13,Medium,Male,Black,1,1,6.9,6.3,111,110
+2081,Dog,Poodle,57,Medium,Female,Mixed,1,1,4.6,4.4,29,233
+2082,Dog,Bulldog,13,XLarge,Female,Brown,1,1,6.5,6.0,108,86
+2083,Dog,Bulldog,2,Large,Male,Mixed,1,1,8.9,8.0,76,181
+2084,Cat,Mixed Breed,15,Small,Female,Mixed,1,1,7.4,6.2,186,99
+2085,Dog,Poodle,18,Large,Female,Brown,1,1,5.4,5.1,132,221
+2086,Dog,German Shepherd,56,Large,Female,Black,0,1,5.0,4.7,55,94
+2087,Dog,Mixed Breed,11,XLarge,Male,Black,1,1,9.6,5.5,92,130
+2088,Cat,Domestic Shorthair,21,Small,Female,White,0,0,8.4,5.5,62,124
+2089,Cat,Mixed Breed,34,Small,Male,Black,0,1,6.8,8.0,54,104
+2090,Dog,German Shepherd,1,Large,Female,Black,1,1,10.0,6.3,56,224
+2091,Cat,Ragdoll,16,Medium,Male,Black,1,1,10.0,6.5,57,36
+2092,Rabbit,Lionhead,19,Small,Female,White,1,0,9.1,6.7,21,81
+2093,Dog,Bulldog,33,XLarge,Female,Brown,1,1,8.6,8.0,24,155
+2094,Dog,Beagle,26,Medium,Female,White,1,1,8.3,8.1,15,151
+2095,Dog,Bulldog,74,Medium,Male,Black,1,1,8.8,6.1,7,141
+2096,Cat,Maine Coon,19,Medium,Male,Orange,1,1,10.0,6.5,27,66
+2097,Cat,Ragdoll,11,Small,Male,Black,1,1,6.0,8.2,103,86
+2098,Cat,Bengal,38,Small,Male,White,1,1,7.0,5.7,47,130
+2099,Cat,Ragdoll,2,Medium,Female,Mixed,1,1,7.4,6.0,2,39
+2100,Dog,German Shepherd,1,Medium,Female,Mixed,1,1,8.4,8.2,75,80
+2101,Cat,Mixed Breed,1,Large,Male,White,1,1,9.8,6.0,123,110
+2102,Dog,Golden Retriever,27,Large,Male,Gray,0,1,8.1,7.4,79,50
+2103,Dog,Beagle,18,Large,Male,Mixed,1,1,8.4,4.2,58,175
+2104,Cat,Siamese,15,Small,Male,Orange,0,1,8.5,8.1,7,34
+2105,Cat,Mixed Breed,8,Small,Male,White,1,1,7.5,6.6,19,34
+2106,Dog,German Shepherd,8,Large,Male,Mixed,1,0,6.9,7.7,37,179
+2107,Cat,Siamese,9,Medium,Female,Mixed,0,1,7.6,9.0,3,131
+2108,Cat,Maine Coon,3,Medium,Male,Brown,1,1,6.5,6.4,5,140
+2109,Dog,Golden Retriever,19,Medium,Male,Black,1,1,6.5,4.2,122,119
+2110,Rabbit,Mixed Breed,14,Medium,Male,Mixed,0,0,8.1,6.3,54,34
+2111,Dog,Golden Retriever,12,Medium,Female,Mixed,1,0,6.8,9.2,14,115
+2112,Dog,Bulldog,23,Large,Male,Brown,1,0,10.0,7.3,17,51
+2113,Dog,Beagle,45,Large,Female,White,1,1,7.7,5.1,21,118
+2114,Cat,Maine Coon,22,Small,Female,White,1,1,9.5,6.7,3,126
+2115,Cat,Mixed Breed,3,Medium,Male,Brown,1,1,5.6,7.9,60,50
+2116,Dog,Golden Retriever,17,Small,Female,Brown,0,1,5.7,6.8,8,132
+2117,Dog,Mixed Breed,13,Large,Male,Gray,1,1,7.3,6.7,73,96
+2118,Cat,Ragdoll,6,Medium,Female,Black,0,0,8.9,5.7,84,80
+2119,Dog,Bulldog,1,Small,Male,Brown,1,1,6.8,5.9,45,195
+2120,Cat,Domestic Shorthair,33,Large,Male,Black,1,1,7.3,7.4,66,129
+2121,Cat,Domestic Shorthair,72,Small,Female,Mixed,1,1,9.0,7.9,8,88
+2122,Dog,Beagle,68,XLarge,Male,Orange,1,1,6.9,6.7,38,145
+2123,Rabbit,Mixed Breed,24,Small,Male,White,1,1,6.4,6.1,50,59
+2124,Dog,Bulldog,11,XLarge,Female,Brown,1,1,8.6,8.4,48,60
+2125,Rabbit,Mini Rex,1,Small,Female,Orange,1,0,5.5,6.2,5,121
+2126,Cat,Mixed Breed,20,Small,Male,White,1,0,6.9,7.5,18,110
+2127,Cat,Persian,4,Large,Female,Gray,1,1,7.7,8.0,17,137
+2128,Dog,Mixed Breed,24,Medium,Male,White,1,1,8.3,4.7,38,215
+2129,Cat,Ragdoll,31,Small,Female,Brown,1,1,8.7,7.3,65,69
+2130,Dog,Poodle,8,Large,Female,Orange,1,0,9.0,2.1,38,51
+2131,Dog,Chihuahua,5,Large,Female,Orange,0,1,7.0,6.8,63,122
+2132,Dog,Poodle,1,Large,Male,Orange,0,1,8.9,8.0,4,232
+2133,Cat,Ragdoll,1,Small,Male,White,0,0,8.3,7.6,94,39
+2134,Dog,Bulldog,43,Large,Male,Black,1,1,8.6,8.4,34,115
+2135,Cat,Ragdoll,2,Small,Male,Black,1,1,6.5,7.6,1,90
+2136,Cat,Persian,29,Large,Male,White,1,1,8.5,6.0,46,134
+2137,Dog,Golden Retriever,32,Large,Female,Brown,1,1,7.3,4.2,32,225
+2138,Cat,Bengal,4,Medium,Male,White,0,1,7.6,7.2,11,30
+2139,Dog,Mixed Breed,79,Medium,Female,Black,1,1,7.7,7.9,65,151
+2140,Cat,Mixed Breed,45,Medium,Female,White,1,1,10.0,3.8,122,127
+2141,Cat,Mixed Breed,9,Medium,Female,Orange,1,1,6.1,7.7,17,86
+2142,Dog,Bulldog,30,XLarge,Male,Brown,1,1,9.3,7.2,30,124
+2143,Cat,Domestic Shorthair,12,Small,Female,Brown,0,1,9.6,6.3,6,54
+2144,Dog,Beagle,1,Large,Male,Gray,0,1,8.7,7.8,119,165
+2145,Dog,Mixed Breed,28,Large,Male,White,1,1,6.7,6.5,17,246
+2146,Cat,Mixed Breed,4,Small,Male,Mixed,1,1,10.0,6.4,9,45
+2147,Dog,Beagle,23,Medium,Male,Mixed,1,0,7.0,4.7,29,204
+2148,Dog,Mixed Breed,1,Medium,Female,Mixed,1,1,8.5,7.7,1,92
+2149,Dog,Golden Retriever,1,Medium,Male,Orange,0,0,7.7,4.6,13,182
+2150,Cat,Bengal,11,Small,Female,Mixed,1,1,6.9,5.8,3,74
+2151,Dog,Bulldog,6,Large,Female,White,1,0,8.3,7.8,6,101
+2152,Dog,Labrador,39,Large,Male,Gray,1,1,10.0,6.7,5,70
+2153,Cat,Domestic Shorthair,38,Medium,Female,Gray,1,1,7.9,10.0,92,102
+2154,Cat,Mixed Breed,21,Small,Female,White,1,1,10.0,8.1,119,89
+2155,Dog,Mixed Breed,78,Large,Female,Mixed,1,1,7.2,8.4,28,173
+2156,Dog,Bulldog,20,XLarge,Male,White,1,1,7.6,8.5,44,241
+2157,Dog,German Shepherd,5,Medium,Female,White,1,1,5.7,6.6,53,157
+2158,Dog,Beagle,52,Medium,Male,Black,1,1,6.7,6.0,22,245
+2159,Dog,Beagle,56,Large,Male,Gray,0,1,7.2,4.8,20,248
+2160,Cat,Persian,21,Medium,Male,Brown,0,0,7.0,4.4,50,93
+2161,Cat,Maine Coon,53,Medium,Male,Mixed,1,1,6.1,9.1,21,59
+2162,Cat,Bengal,32,Medium,Female,Mixed,1,0,6.4,5.9,39,76
+2163,Dog,Chihuahua,76,Small,Female,Black,1,1,7.1,8.6,32,93
+2164,Cat,Persian,33,Medium,Female,Orange,1,1,9.3,4.4,33,62
+2165,Dog,Golden Retriever,49,Medium,Male,Brown,1,1,5.3,6.7,79,119
+2166,Rabbit,Lionhead,1,Small,Female,Brown,0,1,4.4,9.3,54,50
+2167,Cat,Persian,55,Small,Male,Brown,1,1,4.9,7.5,145,124
+2168,Dog,Labrador,4,Medium,Female,Gray,1,1,6.2,7.5,70,222
+2169,Cat,Ragdoll,12,Medium,Male,Orange,1,1,8.5,5.9,7,132
+2170,Dog,Mixed Breed,31,Large,Male,Black,1,1,7.0,5.4,60,102
+2171,Cat,Persian,25,Large,Male,Orange,1,0,6.9,6.9,49,90
+2172,Dog,Labrador,118,Medium,Male,Mixed,1,1,6.9,5.0,46,177
+2173,Dog,Bulldog,6,XLarge,Female,Black,1,1,4.7,6.8,29,68
+2174,Cat,Persian,2,Medium,Male,Gray,1,1,8.8,8.8,2,72
+2175,Dog,Golden Retriever,88,Large,Female,Mixed,1,1,9.5,4.7,136,181
+2176,Cat,Mixed Breed,30,Medium,Female,Orange,1,1,7.0,8.2,85,55
+2177,Dog,Golden Retriever,2,Large,Female,Brown,1,1,7.6,8.8,30,60
+2178,Cat,Bengal,1,Small,Male,Orange,1,1,7.7,6.5,7,137
+2179,Cat,Ragdoll,38,Medium,Male,Mixed,1,1,5.9,7.1,78,62
+2180,Dog,Poodle,2,Large,Male,Gray,1,1,6.8,6.1,25,189
+2181,Dog,Bulldog,129,Large,Female,Gray,0,1,10.0,6.4,22,175
+2182,Dog,Poodle,28,XLarge,Male,Gray,0,1,7.5,8.5,49,214
+2183,Dog,Beagle,29,Medium,Male,Black,1,1,7.8,8.3,63,105
+2184,Dog,Labrador,26,Large,Female,Orange,0,1,6.5,7.7,2,137
+2185,Cat,Ragdoll,42,Medium,Male,Brown,1,1,6.9,8.1,65,101
+2186,Rabbit,Mini Rex,3,Small,Female,Brown,1,1,8.5,7.4,59,124
+2187,Cat,Bengal,19,Small,Female,White,0,1,6.2,4.8,40,148
+2188,Cat,Domestic Shorthair,51,Medium,Female,Gray,1,1,9.9,8.9,18,51
+2189,Cat,Bengal,9,Small,Male,Mixed,0,1,5.1,5.4,8,135
+2190,Cat,Mixed Breed,6,Medium,Male,Brown,0,1,6.6,6.8,4,143
+2191,Dog,German Shepherd,33,XLarge,Female,Gray,0,1,5.3,8.5,1,101
+2192,Cat,Ragdoll,22,Small,Female,Brown,1,1,9.5,4.5,10,112
+2193,Cat,Ragdoll,21,Small,Male,Orange,1,1,7.4,8.1,23,49
+2194,Cat,Maine Coon,8,Small,Male,White,1,1,7.1,4.9,12,116
+2195,Dog,Poodle,13,Large,Female,Gray,1,1,8.1,8.1,16,112
+2196,Dog,Labrador,31,XLarge,Female,Black,0,1,9.6,9.2,22,64
+2197,Dog,Chihuahua,5,Large,Female,Black,1,1,7.8,5.7,16,217
+2198,Cat,Bengal,70,Small,Male,Brown,1,1,9.2,5.4,58,129
+2199,Dog,Labrador,28,Large,Female,Orange,1,1,7.1,7.1,30,154
+2200,Dog,Bulldog,32,Large,Male,Mixed,1,1,6.1,5.4,1,104
+2201,Rabbit,Mixed Breed,1,Small,Female,Gray,1,1,7.8,3.1,11,45
+2202,Dog,Mixed Breed,18,Large,Male,White,1,0,6.5,7.0,55,166
+2203,Dog,Chihuahua,54,Medium,Female,Orange,0,1,8.5,7.6,16,169
+2204,Dog,Poodle,102,Large,Male,Brown,1,1,6.9,6.4,113,115
+2205,Cat,Bengal,1,Small,Male,Orange,0,0,7.4,7.2,56,42
+2206,Cat,Bengal,1,Small,Male,White,1,1,4.1,8.9,15,80
+2207,Dog,Golden Retriever,19,XLarge,Male,Orange,0,1,7.3,6.4,32,121
+2208,Cat,Persian,43,Medium,Male,Gray,1,0,7.1,6.6,49,105
+2209,Dog,Beagle,4,Medium,Male,Brown,1,1,9.2,7.0,9,206
+2210,Cat,Mixed Breed,1,Large,Female,White,1,1,8.8,6.4,12,126
+2211,Cat,Siamese,20,Medium,Female,Brown,0,0,7.5,6.4,31,116
+2212,Cat,Persian,37,Small,Female,Mixed,1,1,5.1,10.0,116,88
+2213,Dog,Bulldog,10,Large,Male,Gray,1,1,6.8,7.2,18,58
+2214,Rabbit,Mini Rex,5,Medium,Male,White,1,1,9.2,6.5,23,132
+2215,Cat,Persian,11,Medium,Female,Mixed,0,1,7.2,9.5,9,78
+2216,Dog,Labrador,5,Medium,Male,Mixed,1,1,5.9,9.0,40,138
+2217,Cat,Bengal,8,Medium,Male,Mixed,1,0,9.2,8.1,60,148
+2218,Dog,German Shepherd,31,Large,Female,White,1,0,5.1,5.9,26,70
+2219,Cat,Ragdoll,106,Medium,Female,Brown,1,1,7.3,10.0,62,142
+2220,Dog,Mixed Breed,16,Medium,Female,Orange,1,1,8.3,4.2,16,101
+2221,Cat,Domestic Shorthair,10,Medium,Female,Orange,1,1,7.7,3.8,55,38
+2222,Dog,Labrador,55,Small,Female,Mixed,1,1,5.6,7.7,13,187
+2223,Dog,German Shepherd,61,Large,Female,Black,1,1,6.1,6.4,68,223
+2224,Dog,Beagle,114,XLarge,Female,Black,0,1,6.5,2.5,79,125
+2225,Dog,Bulldog,62,Medium,Male,White,0,1,8.7,6.7,71,132
+2226,Dog,Golden Retriever,29,Medium,Male,Brown,1,1,7.8,7.1,10,243
+2227,Dog,Chihuahua,7,Large,Male,White,0,1,6.9,6.7,53,128
+2228,Cat,Ragdoll,32,Medium,Male,Brown,1,1,8.1,7.5,34,129
+2229,Dog,Chihuahua,2,Medium,Female,Gray,1,1,6.4,6.2,192,111
+2230,Dog,Poodle,39,Large,Male,Black,0,0,8.6,6.8,20,121
+2231,Cat,Domestic Shorthair,10,Medium,Male,White,1,1,8.2,9.4,66,50
+2232,Dog,Poodle,25,Large,Male,Gray,1,1,7.2,8.7,20,212
+2233,Cat,Maine Coon,43,Medium,Male,Orange,1,1,7.3,6.6,22,132
+2234,Cat,Persian,1,Small,Female,Black,0,1,7.0,8.0,5,99
+2235,Cat,Ragdoll,20,Large,Male,Brown,0,0,9.0,8.6,12,140
+2236,Cat,Persian,9,Small,Female,Mixed,0,1,7.8,5.3,8,118
+2237,Cat,Maine Coon,31,Small,Female,Orange,1,1,7.2,7.6,7,31
+2238,Dog,Bulldog,57,Medium,Male,Orange,1,1,6.0,7.3,1,112
+2239,Dog,Bulldog,96,Large,Female,Gray,1,1,8.4,8.2,71,207
+2240,Dog,Beagle,52,XLarge,Male,White,1,0,8.3,5.3,28,162
+2241,Cat,Maine Coon,155,Small,Female,Mixed,1,1,6.7,6.9,73,92
+2242,Dog,Labrador,9,XLarge,Female,White,1,1,6.9,5.6,42,206
+2243,Cat,Bengal,64,Medium,Female,Gray,1,1,7.3,7.6,80,47
+2244,Rabbit,Mixed Breed,2,Small,Male,Orange,1,1,5.8,5.5,31,61
+2245,Cat,Persian,15,Medium,Male,Black,1,1,7.6,6.0,4,43
+2246,Dog,Golden Retriever,117,Medium,Male,Orange,1,0,5.0,7.2,43,212
+2247,Dog,Poodle,12,Medium,Male,Gray,1,1,5.6,5.3,50,219
+2248,Cat,Mixed Breed,8,Medium,Female,Orange,1,1,6.7,4.1,44,128
+2249,Cat,Persian,38,Small,Male,Mixed,1,0,6.6,8.9,72,81
+2250,Dog,Beagle,14,Medium,Female,Orange,1,1,8.2,5.8,59,208
+2251,Dog,Poodle,98,Large,Female,Orange,0,0,7.9,4.5,25,136
+2252,Cat,Ragdoll,1,Medium,Female,Orange,1,0,9.6,5.0,76,131
+2253,Cat,Ragdoll,5,Medium,Female,Black,1,1,7.6,6.8,52,107
+2254,Cat,Maine Coon,46,Small,Female,Brown,1,1,7.8,9.8,5,63
+2255,Cat,Domestic Shorthair,13,Small,Female,Brown,1,0,5.8,6.7,34,115
+2256,Cat,Mixed Breed,3,Medium,Female,White,0,1,5.8,8.0,58,109
+2257,Dog,Bulldog,31,Small,Female,Brown,1,1,7.6,6.3,36,221
+2258,Dog,Bulldog,32,Medium,Female,Brown,1,1,7.6,7.3,133,92
+2259,Dog,Mixed Breed,45,Large,Female,Brown,1,0,7.9,6.6,4,244
+2260,Dog,Beagle,49,Large,Female,Orange,0,1,9.4,8.0,57,137
+2261,Cat,Ragdoll,34,Small,Male,Orange,0,1,5.8,5.0,78,92
+2262,Cat,Mixed Breed,46,Small,Female,Mixed,1,1,10.0,7.1,54,45
+2263,Cat,Persian,50,Small,Male,Black,1,1,5.3,7.3,21,109
+2264,Dog,Poodle,13,Small,Male,Orange,0,0,8.1,7.7,21,89
+2265,Cat,Maine Coon,29,Small,Female,Orange,1,1,5.6,4.6,39,67
+2266,Cat,Siamese,1,Medium,Female,Brown,0,1,8.6,6.1,22,47
+2267,Cat,Siamese,1,Medium,Female,Black,1,0,5.3,8.1,96,52
+2268,Cat,Persian,70,Small,Female,Black,1,1,3.4,7.4,5,139
+2269,Dog,German Shepherd,17,Medium,Male,Brown,1,1,7.7,10.0,45,69
+2270,Dog,Mixed Breed,42,Medium,Male,Brown,1,1,7.3,6.0,6,168
+2271,Dog,Poodle,33,Medium,Female,Black,0,1,9.2,3.4,34,122
+2272,Dog,Beagle,4,Small,Male,Gray,1,1,7.6,6.2,56,220
+2273,Dog,Bulldog,25,Small,Female,Brown,0,1,6.4,2.2,8,235
+2274,Cat,Domestic Shorthair,19,Small,Female,Brown,1,1,6.7,8.3,54,51
+2275,Rabbit,Mixed Breed,2,Large,Female,Black,0,1,10.0,7.0,6,83
+2276,Cat,Persian,5,Small,Male,Gray,1,1,6.2,7.7,43,69
+2277,Cat,Bengal,15,Large,Male,Mixed,1,1,8.3,8.0,31,59
+2278,Dog,Poodle,9,Medium,Male,Gray,1,1,8.1,8.9,15,89
+2279,Cat,Maine Coon,24,Small,Female,White,1,1,8.3,2.3,5,84
+2280,Dog,Mixed Breed,60,Large,Male,Gray,1,1,8.2,3.3,59,76
+2281,Dog,Mixed Breed,9,Small,Female,Brown,0,0,7.1,5.6,21,190
+2282,Dog,Mixed Breed,8,Medium,Female,Orange,0,0,4.9,6.5,4,96
+2283,Dog,Golden Retriever,45,XLarge,Male,Black,1,1,7.7,7.4,66,249
+2284,Dog,Poodle,13,Large,Female,Mixed,1,1,7.5,7.2,11,161
+2285,Dog,German Shepherd,13,Small,Female,Brown,0,1,7.7,7.3,60,200
+2286,Dog,German Shepherd,5,Small,Female,Mixed,1,1,8.3,4.2,37,168
+2287,Rabbit,Lionhead,9,Medium,Female,Black,1,1,6.9,5.6,9,111
+2288,Dog,Poodle,20,XLarge,Male,Mixed,1,1,6.6,6.4,3,126
+2289,Dog,Golden Retriever,47,Large,Female,Gray,0,1,8.9,6.7,40,175
+2290,Dog,German Shepherd,14,Medium,Female,Black,1,1,7.0,6.1,1,56
+2291,Cat,Persian,5,Medium,Female,Brown,1,0,6.8,7.5,3,30
+2292,Dog,Poodle,12,Medium,Male,Orange,1,0,6.6,4.9,54,153
+2293,Dog,Chihuahua,23,Medium,Female,Brown,1,1,8.4,6.1,34,115
+2294,Dog,Golden Retriever,7,Large,Female,White,1,1,7.2,7.9,17,180
+2295,Dog,Golden Retriever,23,Medium,Male,Black,0,1,10.0,7.4,34,155
+2296,Dog,Bulldog,43,Large,Female,Brown,1,1,7.6,6.3,40,216
+2297,Dog,Golden Retriever,1,XLarge,Male,Gray,1,1,5.7,6.4,37,56
+2298,Dog,Labrador,1,Large,Female,Gray,1,1,6.8,6.1,46,245
+2299,Dog,German Shepherd,2,Medium,Male,Mixed,1,1,8.5,6.4,126,232
+2300,Dog,Bulldog,27,Medium,Female,Brown,1,1,6.6,6.1,22,57
+2301,Cat,Domestic Shorthair,7,Small,Male,Mixed,1,1,7.5,6.3,16,86
+2302,Cat,Persian,37,Small,Male,White,1,1,9.0,7.5,1,125
+2303,Dog,Chihuahua,99,Large,Female,Black,1,1,9.2,7.5,7,167
+2304,Dog,Chihuahua,4,Medium,Female,White,1,1,6.7,4.6,5,189
+2305,Rabbit,Lionhead,25,Small,Male,Orange,1,1,7.1,10.0,18,95
+2306,Dog,Bulldog,23,Medium,Female,Mixed,1,0,7.6,6.0,42,187
+2307,Dog,Golden Retriever,38,Medium,Female,Brown,1,0,9.5,7.8,2,140
+2308,Cat,Bengal,6,Medium,Male,Mixed,1,0,5.9,5.1,58,52
+2309,Dog,Chihuahua,23,Large,Male,White,1,0,8.0,9.6,22,197
+2310,Dog,Mixed Breed,64,Large,Female,Orange,1,1,7.6,8.0,148,170
+2311,Dog,Poodle,50,Large,Female,White,1,1,6.2,7.7,37,181
+2312,Cat,Bengal,47,Medium,Female,Orange,1,1,9.4,6.7,66,71
+2313,Dog,Beagle,4,Medium,Female,Gray,1,1,9.0,3.7,88,78
+2314,Cat,Maine Coon,25,Small,Male,Gray,1,1,9.8,10.0,98,51
+2315,Rabbit,Holland Lop,9,Small,Male,Brown,1,1,9.3,8.5,32,89
+2316,Dog,Bulldog,27,Medium,Male,White,1,1,7.5,6.4,22,249
+2317,Dog,German Shepherd,23,Small,Male,Gray,1,1,8.4,7.9,36,188
+2318,Dog,Golden Retriever,41,XLarge,Female,Mixed,1,1,8.0,4.6,23,82
+2319,Dog,Golden Retriever,70,Medium,Male,Black,1,1,6.1,3.6,12,74
+2320,Dog,Bulldog,35,Large,Male,Mixed,1,1,5.5,7.0,17,210
+2321,Cat,Persian,79,Small,Female,Gray,1,1,8.1,5.6,11,110
+2322,Cat,Persian,12,Small,Female,Gray,1,1,7.6,6.1,14,92
+2323,Cat,Ragdoll,99,Small,Male,White,1,1,7.0,6.9,4,60
+2324,Dog,Beagle,11,Large,Female,Orange,1,1,7.4,4.9,25,79
+2325,Cat,Mixed Breed,29,Small,Male,Black,1,1,10.0,6.9,12,65
+2326,Rabbit,Holland Lop,19,Small,Female,Black,1,1,4.2,5.0,26,107
+2327,Cat,Domestic Shorthair,13,Large,Female,Orange,1,1,8.5,8.8,70,64
+2328,Dog,Beagle,2,Large,Male,White,1,1,8.8,6.8,26,74
+2329,Cat,Domestic Shorthair,4,Small,Female,Gray,1,1,9.0,7.9,139,58
+2330,Dog,Beagle,94,Medium,Male,Orange,1,1,5.4,3.8,7,245
+2331,Dog,Golden Retriever,37,Large,Male,Black,1,1,7.1,8.1,85,106
+2332,Dog,Golden Retriever,17,Medium,Male,Black,1,1,7.0,9.7,12,172
+2333,Cat,Domestic Shorthair,9,Small,Female,Gray,1,1,7.9,7.2,122,45
+2334,Cat,Maine Coon,88,Small,Male,Gray,1,1,5.8,7.9,11,132
+2335,Dog,Golden Retriever,27,Small,Male,Brown,1,1,8.1,6.6,61,103
+2336,Dog,Bulldog,3,Large,Male,Mixed,1,0,6.2,7.7,2,100
+2337,Dog,Poodle,60,Large,Male,Orange,1,1,7.1,9.9,44,55
+2338,Dog,Chihuahua,72,Small,Male,Gray,1,1,9.5,10.0,11,236
+2339,Dog,Labrador,6,Medium,Male,Brown,1,1,8.8,7.6,49,103
+2340,Dog,Mixed Breed,68,Medium,Female,White,1,1,7.7,5.2,45,66
+2341,Cat,Mixed Breed,30,Medium,Male,Black,0,1,5.4,8.1,115,79
+2342,Dog,German Shepherd,28,Medium,Female,Orange,1,1,8.0,4.8,44,137
+2343,Dog,Poodle,38,Medium,Female,Mixed,1,0,8.1,5.9,23,186
+2344,Dog,Bulldog,17,XLarge,Male,White,1,1,4.4,6.1,9,51
+2345,Rabbit,Mini Rex,2,Small,Female,Orange,1,1,8.0,10.0,48,48
+2346,Cat,Domestic Shorthair,44,Large,Female,Orange,1,1,5.9,9.6,5,142
+2347,Cat,Bengal,11,Small,Male,Gray,1,1,5.3,9.2,79,114
+2348,Dog,Beagle,38,Medium,Female,Brown,1,1,5.8,8.5,12,168
+2349,Cat,Bengal,119,Small,Male,Orange,1,1,4.3,5.4,33,35
+2350,Dog,German Shepherd,6,Small,Female,Mixed,0,1,6.9,7.4,40,104
+2351,Cat,Maine Coon,91,Small,Male,White,1,1,6.0,10.0,20,43
+2352,Cat,Persian,14,Small,Female,Mixed,1,1,9.2,7.8,49,93
+2353,Cat,Bengal,46,Large,Male,Orange,1,1,7.0,8.9,12,38
+2354,Cat,Domestic Shorthair,29,Small,Male,Mixed,0,1,6.4,4.1,1,64
+2355,Cat,Siamese,2,Medium,Female,Mixed,1,1,5.1,8.3,144,31
+2356,Dog,Labrador,50,Large,Male,Brown,1,1,6.9,5.1,17,79
+2357,Cat,Mixed Breed,33,Medium,Male,Black,0,1,9.5,6.6,56,35
+2358,Dog,Beagle,32,Large,Female,Orange,1,1,9.8,9.6,31,85
+2359,Dog,Poodle,27,Medium,Male,White,1,1,7.0,7.6,49,159
+2360,Dog,Labrador,1,Small,Male,Black,1,0,7.4,8.5,5,170
+2361,Dog,Bulldog,2,Medium,Female,Mixed,0,1,8.6,6.7,32,52
+2362,Dog,Golden Retriever,12,Medium,Female,Black,1,1,6.0,3.5,22,139
+2363,Dog,Golden Retriever,77,Small,Female,Gray,1,1,8.1,5.3,27,211
+2364,Dog,Poodle,5,Small,Female,Gray,1,1,10.0,8.2,152,79
+2365,Cat,Mixed Breed,73,Large,Female,Orange,1,1,8.6,7.6,6,57
+2366,Dog,Bulldog,130,XLarge,Female,White,1,1,8.6,10.0,63,219
+2367,Dog,Labrador,56,Small,Male,Gray,1,1,9.5,7.2,18,198
+2368,Cat,Persian,78,Small,Female,Mixed,1,1,8.9,5.4,15,130
+2369,Dog,Chihuahua,86,Small,Female,Brown,1,1,7.1,7.0,14,137
+2370,Cat,Mixed Breed,13,Small,Female,Brown,1,1,5.7,8.8,19,53
+2371,Cat,Mixed Breed,47,Small,Male,Mixed,1,1,7.3,3.8,19,91
+2372,Cat,Maine Coon,17,Large,Male,Black,1,1,6.0,7.6,14,128
+2373,Cat,Ragdoll,11,Small,Male,Mixed,1,1,7.1,4.7,49,100
+2374,Dog,Beagle,19,Medium,Female,Black,1,1,6.2,7.3,2,73
+2375,Cat,Bengal,48,Small,Male,Black,1,1,6.9,8.3,18,122
+2376,Dog,Golden Retriever,16,XLarge,Male,Brown,1,1,5.3,8.0,14,165
+2377,Dog,Chihuahua,25,XLarge,Male,Gray,1,1,6.5,9.4,62,76
+2378,Cat,Domestic Shorthair,46,Medium,Male,Mixed,1,1,8.1,7.5,7,148
+2379,Dog,Poodle,125,Medium,Female,Gray,1,1,8.5,7.9,127,160
+2380,Cat,Mixed Breed,58,Small,Female,Orange,1,0,8.2,8.0,8,123
+2381,Cat,Siamese,1,Small,Female,White,1,1,6.9,5.3,20,81
+2382,Cat,Persian,13,Small,Female,Brown,0,1,7.7,6.8,10,139
+2383,Cat,Bengal,40,Medium,Female,Black,1,1,10.0,2.6,15,125
+2384,Dog,Beagle,83,Medium,Female,White,1,1,6.4,7.7,64,129
+2385,Dog,Chihuahua,68,Medium,Male,Black,1,1,9.9,2.0,29,144
+2386,Cat,Mixed Breed,10,Medium,Female,White,1,1,5.3,8.5,7,92
+2387,Dog,Bulldog,4,Medium,Female,White,1,0,4.9,10.0,2,195
+2388,Cat,Siamese,25,Medium,Female,Gray,1,1,7.3,7.9,11,77
+2389,Cat,Mixed Breed,53,Small,Female,Orange,0,1,7.4,8.2,131,142
+2390,Cat,Bengal,80,Small,Female,Orange,1,1,5.8,9.2,83,130
+2391,Dog,Labrador,68,Medium,Male,Black,1,1,7.0,6.2,26,195
+2392,Dog,German Shepherd,12,XLarge,Male,Brown,1,1,8.1,4.7,29,114
+2393,Dog,Mixed Breed,6,Medium,Male,Orange,1,1,6.0,6.8,103,208
+2394,Dog,Golden Retriever,17,Medium,Male,Brown,0,1,9.0,5.6,40,69
+2395,Cat,Domestic Shorthair,14,Small,Male,Black,1,1,9.2,7.1,95,103
+2396,Dog,German Shepherd,5,Large,Female,Brown,1,1,9.4,7.5,30,94
+2397,Dog,Labrador,40,XLarge,Male,White,1,1,6.1,6.1,10,50
+2398,Dog,Labrador,25,Medium,Male,White,1,1,6.3,5.7,58,196
+2399,Cat,Siamese,32,Small,Female,Black,1,1,7.2,3.1,33,37
+2400,Cat,Siamese,17,Large,Male,Brown,1,1,7.1,6.7,49,35
+2401,Dog,Labrador,14,Large,Male,Brown,1,0,7.0,6.2,7,204
+2402,Dog,Mixed Breed,23,Large,Female,Black,0,1,8.6,6.3,46,105
+2403,Dog,Chihuahua,75,Medium,Female,Orange,1,1,8.4,8.3,21,193
+2404,Dog,Beagle,1,Medium,Female,Gray,1,1,6.2,10.0,18,56
+2405,Cat,Siamese,33,Medium,Male,Orange,0,1,5.8,6.4,50,140
+2406,Cat,Mixed Breed,11,Medium,Male,Mixed,1,1,5.6,7.7,40,61
+2407,Dog,Poodle,69,Large,Male,Gray,1,1,6.2,7.5,47,133
+2408,Dog,Bulldog,58,Small,Female,Brown,0,0,8.8,9.0,151,128
+2409,Rabbit,Holland Lop,32,Small,Male,Gray,0,1,7.7,5.4,54,86
+2410,Dog,Labrador,42,XLarge,Male,Gray,1,0,8.9,5.3,46,159
+2411,Cat,Maine Coon,70,Large,Male,Brown,0,1,4.9,5.5,42,133
+2412,Dog,Beagle,81,Small,Male,White,0,1,7.9,2.9,22,194
+2413,Dog,Bulldog,18,Large,Female,Gray,1,1,7.9,6.9,82,129
+2414,Dog,German Shepherd,21,Large,Female,Black,0,1,9.3,5.1,21,76
+2415,Dog,Bulldog,44,XLarge,Female,Orange,1,1,6.9,7.5,54,168
+2416,Rabbit,Holland Lop,11,Medium,Female,Brown,0,1,6.8,2.7,15,142
+2417,Dog,Bulldog,9,XLarge,Male,Brown,1,1,9.8,6.9,7,73
+2418,Dog,Poodle,38,XLarge,Female,Gray,1,1,7.2,6.5,6,239
+2419,Dog,Golden Retriever,17,Medium,Male,White,0,1,7.8,6.0,45,101
+2420,Dog,German Shepherd,16,Large,Female,White,1,1,8.2,8.8,17,100
+2421,Dog,Bulldog,42,Large,Female,Orange,0,0,5.0,5.6,14,243
+2422,Dog,Labrador,17,Medium,Male,Orange,1,1,7.6,7.5,40,106
+2423,Cat,Bengal,11,Small,Male,White,1,1,5.6,5.9,1,104
+2424,Dog,Golden Retriever,65,Small,Female,Mixed,0,1,7.4,10.0,12,102
+2425,Dog,German Shepherd,3,Large,Male,White,1,1,7.1,6.8,18,138
+2426,Cat,Domestic Shorthair,1,Small,Female,White,1,1,6.7,8.2,55,128
+2427,Dog,Beagle,10,XLarge,Male,Gray,1,1,8.4,8.1,35,158
+2428,Rabbit,Lionhead,4,Medium,Female,Black,1,1,7.6,9.1,87,89
+2429,Dog,Chihuahua,6,Large,Female,Orange,1,1,5.9,7.3,18,78
+2430,Cat,Ragdoll,20,Small,Female,Mixed,1,1,5.9,4.6,15,61
+2431,Cat,Persian,1,Small,Female,Mixed,1,0,8.8,7.8,1,65
+2432,Cat,Maine Coon,29,Small,Male,Brown,1,1,7.4,7.5,136,53
+2433,Rabbit,Mini Rex,25,Small,Male,White,1,1,5.4,1.5,31,72
+2434,Dog,Bulldog,83,XLarge,Female,White,1,1,6.9,4.0,31,123
+2435,Rabbit,Lionhead,5,Medium,Female,Black,1,1,7.3,8.3,115,100
+2436,Dog,Poodle,80,Small,Female,White,1,1,5.6,9.6,15,55
+2437,Dog,Poodle,9,XLarge,Male,Orange,0,0,6.5,6.9,18,225
+2438,Dog,Chihuahua,48,Small,Female,Mixed,0,1,8.9,8.5,48,197
+2439,Dog,Golden Retriever,13,Medium,Male,White,1,1,10.0,7.2,69,125
+2440,Dog,Labrador,70,Large,Male,Black,1,1,8.0,7.1,54,116
+2441,Cat,Siamese,1,Small,Female,Gray,1,1,5.5,6.7,69,81
+2442,Dog,Bulldog,18,Large,Male,Orange,1,1,7.2,7.1,38,67
+2443,Cat,Maine Coon,36,Medium,Female,Gray,1,1,7.7,7.7,89,147
+2444,Cat,Ragdoll,9,Medium,Female,Brown,1,0,8.7,6.3,35,79
+2445,Dog,Chihuahua,34,Medium,Male,Black,1,0,8.7,9.2,11,214
+2446,Dog,Poodle,1,Medium,Male,Brown,1,1,9.5,5.2,35,68
+2447,Dog,Mixed Breed,1,Medium,Female,Brown,1,1,7.5,10.0,56,105
+2448,Dog,Poodle,59,XLarge,Male,Mixed,1,1,7.5,6.6,47,239
+2449,Dog,Poodle,10,Small,Male,Brown,1,1,4.7,6.9,12,67
+2450,Dog,Mixed Breed,36,Medium,Male,Brown,1,1,6.0,5.9,1,207
+2451,Dog,Bulldog,21,XLarge,Female,Black,1,1,5.5,7.7,13,233
+2452,Rabbit,Holland Lop,5,Medium,Female,Gray,1,1,6.2,6.3,186,88
+2453,Cat,Domestic Shorthair,6,Medium,Male,White,1,1,5.8,6.1,9,102
+2454,Dog,Mixed Breed,180,XLarge,Female,Brown,0,1,5.9,8.1,28,102
+2455,Cat,Mixed Breed,44,Small,Female,Mixed,1,0,9.1,9.1,45,103
+2456,Dog,German Shepherd,71,Medium,Male,White,1,1,4.6,5.1,95,99
+2457,Dog,Chihuahua,11,Small,Male,Mixed,1,1,7.2,8.5,64,176
+2458,Cat,Bengal,149,Small,Male,White,0,1,8.8,9.2,107,100
+2459,Dog,Labrador,25,Large,Female,Brown,1,1,7.0,3.8,41,112
+2460,Dog,Bulldog,1,Medium,Female,Orange,1,1,9.5,5.5,90,244
+2461,Rabbit,Mini Rex,4,Medium,Male,White,0,0,6.6,9.2,13,136
+2462,Cat,Mixed Breed,19,Small,Female,Orange,1,1,10.0,7.7,25,55
+2463,Cat,Mixed Breed,3,Small,Female,Gray,1,1,5.1,10.0,83,73
+2464,Cat,Persian,13,Medium,Female,White,1,1,9.5,6.7,17,105
+2465,Cat,Siamese,1,Small,Male,Black,0,1,6.2,6.1,92,42
+2466,Dog,Bulldog,5,Large,Female,Mixed,1,1,9.7,9.5,20,226
+2467,Dog,Bulldog,21,XLarge,Female,Gray,1,1,6.8,5.5,20,62
+2468,Dog,Golden Retriever,63,Large,Male,Gray,1,1,9.2,6.6,16,154
+2469,Dog,Bulldog,12,Medium,Female,Orange,1,1,9.4,8.0,35,82
+2470,Dog,German Shepherd,22,XLarge,Female,Brown,1,1,6.6,8.2,6,224
+2471,Dog,German Shepherd,11,Small,Male,Mixed,0,1,9.0,5.6,1,113
+2472,Rabbit,Holland Lop,8,Medium,Female,Black,0,0,7.5,7.5,102,30
+2473,Cat,Bengal,12,Small,Male,Black,1,1,5.3,6.5,118,35
+2474,Cat,Bengal,6,Small,Female,Orange,1,1,8.3,4.0,3,84
+2475,Dog,Beagle,29,XLarge,Female,Orange,0,1,6.0,6.2,35,83
+2476,Cat,Domestic Shorthair,73,Small,Male,Gray,1,1,6.5,4.1,34,147
+2477,Dog,Mixed Breed,22,XLarge,Male,Orange,1,1,6.2,5.8,20,88
+2478,Cat,Siamese,39,Small,Male,Brown,1,1,8.1,4.8,37,120
+2479,Dog,German Shepherd,12,XLarge,Female,Gray,1,1,6.0,8.4,27,178
+2480,Cat,Bengal,28,Large,Female,Gray,1,1,5.7,7.5,30,135
+2481,Dog,German Shepherd,36,Medium,Male,Gray,0,1,5.9,9.8,63,89
+2482,Cat,Ragdoll,18,Medium,Male,Black,1,1,6.4,5.3,33,82
+2483,Rabbit,Mini Rex,26,Medium,Male,Mixed,0,1,8.2,7.2,17,62
+2484,Dog,Golden Retriever,17,XLarge,Female,Mixed,1,1,8.9,5.0,39,212
+2485,Dog,Bulldog,9,Medium,Female,Black,1,1,8.8,5.9,46,194
+2486,Rabbit,Mixed Breed,12,Medium,Male,Gray,1,0,7.4,6.3,48,33
+2487,Dog,Chihuahua,26,Medium,Female,Brown,1,0,7.4,10.0,43,148
+2488,Cat,Mixed Breed,139,Small,Female,White,1,0,7.2,7.7,49,37
+2489,Cat,Persian,6,Small,Female,Gray,0,1,8.2,6.8,16,115
+2490,Dog,Beagle,129,Large,Male,Orange,1,1,9.2,8.9,26,181
+2491,Dog,German Shepherd,9,XLarge,Female,Mixed,1,1,7.3,8.2,49,186
+2492,Dog,Mixed Breed,58,Medium,Male,White,1,1,8.3,6.9,63,94
+2493,Cat,Mixed Breed,22,Medium,Male,Black,1,1,5.6,8.2,25,57
+2494,Dog,Beagle,91,Large,Male,Black,1,1,8.8,6.4,20,118
+2495,Dog,Golden Retriever,74,Medium,Male,White,1,1,7.8,10.0,56,63
+2496,Dog,Labrador,30,XLarge,Male,Mixed,1,0,6.0,9.2,11,228
+2497,Cat,Siamese,71,Small,Male,Mixed,1,1,9.1,6.3,1,115
+2498,Cat,Domestic Shorthair,1,Small,Female,Orange,0,1,5.6,8.4,28,55
+2499,Rabbit,Mini Rex,34,Small,Male,Black,0,1,4.1,8.0,8,63
+2500,Dog,Beagle,22,XLarge,Female,Black,1,0,8.8,7.5,21,138
+2501,Cat,Maine Coon,43,Large,Female,Gray,0,1,8.1,7.9,15,123
+2502,Cat,Mixed Breed,16,Small,Female,Brown,1,0,5.7,5.5,67,78
+2503,Cat,Mixed Breed,1,Small,Female,Orange,1,1,8.0,6.2,18,118
+2504,Rabbit,Lionhead,1,Small,Male,Gray,1,1,9.3,10.0,46,78
+2505,Dog,Mixed Breed,11,Large,Female,Brown,1,1,7.9,7.4,50,243
+2506,Dog,Labrador,1,Large,Male,Black,1,1,10.0,5.7,27,219
+2507,Cat,Mixed Breed,31,Large,Male,Brown,1,1,6.2,6.7,3,94
+2508,Dog,Beagle,23,XLarge,Female,Black,1,0,4.1,6.0,54,106
+2509,Cat,Maine Coon,12,Medium,Male,Mixed,1,1,5.4,8.6,3,101
+2510,Cat,Bengal,20,Medium,Female,Gray,0,0,4.1,6.0,4,78
+2511,Dog,Beagle,1,Medium,Male,Black,1,1,10.0,7.1,9,223
+2512,Cat,Domestic Shorthair,100,Medium,Male,Brown,1,1,7.5,5.8,14,61
+2513,Dog,Poodle,13,Medium,Male,Gray,1,0,10.0,10.0,84,138
+2514,Dog,Golden Retriever,65,Medium,Female,Brown,1,1,7.0,8.1,50,153
+2515,Cat,Ragdoll,10,Small,Female,Brown,1,1,6.1,8.1,22,129
+2516,Cat,Bengal,9,Medium,Male,White,1,1,4.9,8.3,173,79
+2517,Dog,German Shepherd,123,Large,Male,Black,1,1,6.9,6.3,12,206
+2518,Dog,Bulldog,13,Large,Female,Black,1,0,8.8,9.7,42,214
+2519,Cat,Bengal,20,Small,Male,Brown,1,1,7.2,6.9,84,132
+2520,Cat,Ragdoll,15,Medium,Female,Mixed,1,0,5.1,10.0,72,119
+2521,Cat,Maine Coon,7,Small,Female,Black,1,1,8.5,6.4,4,96
+2522,Dog,Golden Retriever,13,Large,Female,Orange,1,1,8.8,8.3,53,54
+2523,Dog,German Shepherd,23,Medium,Female,Mixed,0,1,6.7,7.3,13,167
+2524,Dog,Poodle,39,XLarge,Male,Mixed,1,1,6.5,7.5,19,221
+2525,Cat,Bengal,33,Medium,Female,Mixed,1,1,4.9,4.0,30,100
+2526,Dog,Poodle,125,Large,Female,Black,1,0,8.4,5.2,70,116
+2527,Dog,German Shepherd,46,Large,Female,Mixed,1,1,6.8,9.7,8,50
+2528,Rabbit,Mixed Breed,1,Small,Female,Mixed,1,1,3.5,4.7,5,66
+2529,Dog,Golden Retriever,3,Small,Male,Gray,1,1,5.3,8.6,7,158
+2530,Rabbit,Holland Lop,1,Medium,Female,Black,0,0,8.3,10.0,11,38
+2531,Cat,Siamese,29,Small,Male,Mixed,0,0,7.0,8.0,2,64
+2532,Cat,Domestic Shorthair,8,Small,Female,Orange,0,1,5.8,10.0,117,141
+2533,Dog,Bulldog,13,Medium,Female,Mixed,1,1,7.6,8.2,17,69
+2534,Dog,Poodle,14,XLarge,Male,Brown,1,1,6.2,7.5,8,235
+2535,Cat,Bengal,74,Small,Female,Black,1,1,6.5,7.7,45,54
+2536,Cat,Siamese,95,Small,Male,Gray,0,0,7.1,6.7,69,38
+2537,Cat,Persian,1,Large,Female,Orange,1,1,10.0,6.6,62,90
+2538,Dog,Bulldog,53,XLarge,Male,White,1,0,10.0,6.1,57,239
+2539,Cat,Persian,34,Small,Male,Brown,1,1,4.5,7.8,2,126
+2540,Cat,Siamese,30,Large,Male,Brown,1,1,7.4,10.0,68,46
+2541,Cat,Maine Coon,1,Small,Male,Brown,1,1,5.3,9.6,31,105
+2542,Cat,Domestic Shorthair,59,Medium,Male,Orange,0,1,5.9,7.4,47,38
+2543,Cat,Siamese,4,Medium,Female,Black,1,1,4.7,8.1,140,83
+2544,Cat,Ragdoll,54,Medium,Male,Black,0,1,6.2,6.8,74,34
+2545,Dog,Chihuahua,23,Large,Male,Mixed,1,1,5.7,9.6,78,50
+2546,Dog,Golden Retriever,6,Medium,Female,Mixed,0,1,9.0,4.1,9,117
+2547,Dog,German Shepherd,50,Medium,Male,Black,1,1,6.2,10.0,29,153
+2548,Dog,Bulldog,87,Large,Female,Mixed,0,1,4.6,6.0,134,127
+2549,Dog,Mixed Breed,29,Medium,Female,Black,1,1,7.5,6.3,39,223
+2550,Dog,Golden Retriever,26,XLarge,Male,Brown,1,1,7.2,4.8,4,100
+2551,Dog,German Shepherd,51,Large,Male,White,1,1,7.1,7.3,59,81
+2552,Dog,Labrador,1,Small,Male,Brown,1,0,8.4,5.8,1,149
+2553,Cat,Bengal,29,Medium,Male,Mixed,1,1,9.3,9.1,61,100
+2554,Rabbit,Holland Lop,7,Small,Male,White,1,1,7.1,8.2,95,102
+2555,Dog,Beagle,149,Small,Male,White,1,1,7.9,5.8,24,191
+2556,Rabbit,Lionhead,4,Small,Female,Black,1,1,7.1,5.4,24,135
+2557,Dog,Poodle,53,XLarge,Female,Gray,1,1,8.3,5.8,16,91
+2558,Dog,Chihuahua,38,Medium,Female,Orange,1,0,5.3,5.3,94,63
+2559,Dog,Mixed Breed,22,Medium,Female,Gray,1,1,8.4,6.5,35,165
+2560,Dog,Golden Retriever,30,Medium,Male,White,1,1,7.9,5.5,38,188
+2561,Cat,Bengal,13,Small,Male,Gray,1,1,6.1,9.1,48,117
+2562,Cat,Maine Coon,2,Small,Female,Mixed,1,1,10.0,6.1,16,101
+2563,Dog,Chihuahua,35,XLarge,Male,White,1,1,5.5,8.0,25,153
+2564,Dog,Bulldog,79,XLarge,Male,Brown,1,1,8.0,8.1,60,73
+2565,Dog,Poodle,25,Medium,Female,Mixed,0,1,6.1,3.7,190,199
+2566,Dog,Mixed Breed,2,Large,Female,Brown,1,1,8.4,8.3,1,226
+2567,Dog,Labrador,13,XLarge,Female,Mixed,1,1,10.0,3.9,1,232
+2568,Dog,Labrador,38,Medium,Female,Black,1,1,8.7,5.5,25,104
+2569,Cat,Siamese,19,Small,Male,Mixed,1,1,7.3,8.2,48,110
+2570,Cat,Ragdoll,20,Large,Female,Orange,1,1,8.9,7.2,21,82
+2571,Dog,Golden Retriever,61,Large,Male,Brown,1,1,6.6,6.4,356,122
+2572,Cat,Ragdoll,23,Small,Female,Mixed,1,1,8.2,3.8,9,39
+2573,Dog,Mixed Breed,25,Medium,Female,Orange,1,1,7.6,8.7,1,93
+2574,Dog,Beagle,13,Small,Female,Black,1,1,5.7,7.8,9,213
+2575,Dog,German Shepherd,47,Medium,Male,Mixed,0,0,10.0,5.5,98,138
+2576,Cat,Ragdoll,4,Medium,Male,Orange,0,1,9.4,5.3,7,100
+2577,Rabbit,Mixed Breed,21,Small,Male,Mixed,1,0,6.2,8.8,29,95
+2578,Cat,Persian,49,Medium,Male,Brown,1,1,9.0,7.5,24,40
+2579,Dog,German Shepherd,71,Medium,Female,Brown,1,1,5.7,4.6,49,111
+2580,Cat,Persian,15,Small,Female,Gray,1,1,8.2,5.7,2,143
+2581,Dog,Mixed Breed,20,Small,Female,Gray,0,1,7.6,10.0,48,227
+2582,Cat,Siamese,1,Medium,Female,Mixed,1,1,10.0,8.8,19,75
+2583,Dog,Mixed Breed,35,Large,Male,Gray,1,1,8.0,7.0,117,154
+2584,Dog,Mixed Breed,5,Medium,Female,Mixed,1,1,5.2,7.0,85,208
+2585,Cat,Ragdoll,17,Small,Female,Mixed,0,0,9.0,3.1,22,116
+2586,Cat,Persian,62,Medium,Female,Orange,1,1,6.8,9.4,222,46
+2587,Dog,Mixed Breed,84,Large,Male,Brown,1,0,6.8,6.2,2,185
+2588,Cat,Persian,1,Small,Male,Black,0,1,7.5,5.5,69,147
+2589,Dog,Poodle,15,Medium,Male,White,0,1,6.6,8.3,25,218
+2590,Cat,Siamese,19,Small,Female,Brown,1,1,10.0,5.9,25,132
+2591,Cat,Maine Coon,16,Medium,Male,Gray,1,0,8.7,3.7,8,61
+2592,Cat,Ragdoll,59,Medium,Male,Mixed,1,1,5.8,7.7,32,128
+2593,Cat,Bengal,23,Medium,Female,Gray,1,1,6.4,4.3,3,128
+2594,Dog,Poodle,38,XLarge,Male,Orange,1,1,5.5,6.9,43,186
+2595,Dog,Golden Retriever,21,XLarge,Female,Gray,1,0,9.0,7.6,12,156
+2596,Cat,Maine Coon,17,Small,Female,Orange,1,1,7.4,6.5,58,45
+2597,Dog,Mixed Breed,14,Medium,Male,Black,1,1,6.0,6.5,42,50
+2598,Dog,Golden Retriever,143,Large,Female,Mixed,1,1,9.9,9.8,61,217
+2599,Dog,Beagle,5,Small,Female,Gray,1,1,8.3,9.8,62,231
+2600,Dog,Beagle,13,Large,Female,Orange,1,1,7.8,5.3,9,175
+2601,Cat,Persian,66,Medium,Female,Gray,1,1,7.7,5.9,1,100
+2602,Dog,Poodle,23,Large,Male,Orange,1,0,5.5,6.0,20,175
+2603,Cat,Bengal,4,Small,Female,Mixed,0,1,8.3,6.9,113,74
+2604,Dog,German Shepherd,6,Small,Male,Mixed,1,1,6.9,6.9,38,162
+2605,Dog,Bulldog,5,Medium,Female,Brown,1,1,8.8,10.0,58,227
+2606,Dog,Mixed Breed,10,XLarge,Female,Orange,0,1,8.5,6.7,95,236
+2607,Dog,Bulldog,88,Medium,Female,White,0,1,7.4,5.1,106,239
+2608,Dog,Poodle,4,Small,Female,Black,1,1,7.3,5.9,33,60
+2609,Cat,Ragdoll,22,Small,Female,Brown,1,1,10.0,7.7,35,83
+2610,Dog,Poodle,51,XLarge,Female,Black,1,1,5.5,6.5,85,168
+2611,Cat,Ragdoll,2,Medium,Female,Brown,1,1,6.6,7.6,74,134
+2612,Dog,Chihuahua,78,XLarge,Male,Gray,0,1,9.2,6.6,54,112
+2613,Dog,Mixed Breed,10,Large,Male,Orange,0,1,9.7,8.3,41,223
+2614,Cat,Ragdoll,127,Medium,Male,Gray,1,1,7.3,6.8,43,116
+2615,Dog,Poodle,22,Small,Female,Black,1,1,6.5,4.8,20,139
+2616,Dog,Chihuahua,11,Medium,Male,Mixed,1,1,6.5,6.4,82,183
+2617,Dog,Labrador,47,Large,Female,Black,1,0,5.3,10.0,43,100
+2618,Dog,Bulldog,36,XLarge,Male,Brown,1,0,10.0,9.2,11,92
+2619,Cat,Mixed Breed,7,Small,Male,Black,1,1,7.3,4.9,12,34
+2620,Dog,Beagle,3,Small,Female,Orange,1,1,8.2,10.0,88,190
+2621,Cat,Ragdoll,16,Medium,Female,Black,1,1,8.2,7.2,44,69
+2622,Cat,Domestic Shorthair,98,Small,Female,Gray,1,1,9.7,6.1,22,119
+2623,Dog,Mixed Breed,24,Large,Female,Mixed,0,1,6.9,6.5,9,63
+2624,Cat,Bengal,31,Small,Female,Orange,1,1,7.0,7.1,42,111
+2625,Dog,Mixed Breed,51,Medium,Male,Black,1,1,8.7,9.0,9,154
+2626,Rabbit,Mini Rex,42,Small,Female,White,1,1,4.8,7.3,28,88
+2627,Dog,German Shepherd,103,Large,Female,White,1,1,9.7,7.6,50,217
+2628,Cat,Domestic Shorthair,57,Medium,Female,Mixed,1,1,10.0,9.2,37,49
+2629,Dog,Golden Retriever,74,Medium,Male,Gray,1,1,7.9,6.3,114,202
+2630,Dog,Chihuahua,2,XLarge,Female,Brown,1,1,6.1,7.5,1,97
+2631,Cat,Domestic Shorthair,66,Small,Male,Brown,0,1,8.8,7.8,14,115
+2632,Cat,Ragdoll,112,Small,Male,Mixed,1,1,7.2,7.2,2,101
+2633,Dog,Bulldog,3,Large,Male,Black,1,1,7.7,7.9,9,210
+2634,Dog,Labrador,4,Small,Male,Orange,1,1,7.8,5.8,5,76
+2635,Cat,Siamese,5,Medium,Female,Mixed,1,1,6.5,8.8,59,139
+2636,Cat,Persian,36,Large,Female,Brown,1,1,8.0,6.0,20,122
+2637,Rabbit,Mixed Breed,21,Medium,Female,White,1,1,5.3,7.8,116,100
+2638,Cat,Mixed Breed,9,Medium,Female,Brown,0,1,4.2,7.4,1,99
+2639,Rabbit,Mixed Breed,2,Small,Male,White,1,1,8.0,5.8,47,99
+2640,Cat,Domestic Shorthair,62,Small,Male,Brown,0,1,9.1,9.9,158,105
+2641,Dog,Labrador,123,Medium,Female,Gray,0,0,6.7,10.0,8,217
+2642,Dog,German Shepherd,10,Medium,Female,Mixed,1,1,6.6,5.3,26,235
+2643,Cat,Maine Coon,19,Large,Female,Orange,1,1,8.5,8.4,54,76
+2644,Cat,Domestic Shorthair,33,Small,Male,Mixed,0,1,7.5,6.8,45,119
+2645,Dog,Labrador,30,Large,Male,Black,0,1,6.7,5.8,37,192
+2646,Dog,Bulldog,15,XLarge,Male,White,1,1,8.0,7.7,17,146
+2647,Rabbit,Mini Rex,34,Medium,Female,Brown,0,1,7.5,8.5,58,129
+2648,Dog,Golden Retriever,2,XLarge,Male,Black,1,1,5.6,7.3,47,161
+2649,Dog,Chihuahua,52,Large,Male,White,1,1,7.3,6.3,7,202
+2650,Dog,Golden Retriever,12,Medium,Male,Mixed,1,0,7.8,9.4,149,216
+2651,Dog,Labrador,78,XLarge,Female,White,0,1,6.7,9.5,36,82
+2652,Dog,Bulldog,16,Medium,Male,Gray,1,1,8.9,5.8,33,78
+2653,Dog,Labrador,5,Medium,Female,Brown,1,1,8.2,7.2,84,235
+2654,Dog,Mixed Breed,42,Large,Female,Mixed,1,1,7.1,4.2,46,249
+2655,Cat,Persian,16,Medium,Female,Black,1,0,7.7,8.5,3,114
+2656,Dog,Golden Retriever,50,XLarge,Male,Brown,0,1,6.9,9.4,31,190
+2657,Cat,Bengal,13,Large,Female,Mixed,0,1,7.2,7.7,68,138
+2658,Cat,Ragdoll,9,Medium,Male,Brown,1,1,7.2,5.1,54,133
+2659,Dog,Poodle,1,Small,Male,Orange,1,1,4.8,9.9,158,52
+2660,Cat,Domestic Shorthair,12,Medium,Female,White,1,1,7.5,10.0,1,101
+2661,Dog,German Shepherd,42,Large,Female,White,0,1,8.0,6.2,13,210
+2662,Cat,Mixed Breed,21,Large,Female,Orange,1,1,10.0,7.8,35,71
+2663,Dog,Beagle,2,Medium,Male,Orange,1,1,8.2,8.5,43,71
+2664,Cat,Persian,41,Small,Female,Brown,1,1,6.5,8.4,14,32
+2665,Cat,Mixed Breed,3,Medium,Male,White,1,1,5.0,7.1,78,66
+2666,Dog,Bulldog,6,Medium,Female,Black,1,1,5.9,10.0,8,196
+2667,Dog,German Shepherd,14,Large,Male,Gray,1,1,6.8,4.2,1,58
+2668,Cat,Persian,11,Small,Female,Mixed,1,1,6.8,4.2,137,144
+2669,Cat,Maine Coon,78,Small,Female,Orange,1,1,7.1,7.0,22,71
+2670,Dog,Mixed Breed,95,Large,Male,Black,1,1,6.9,10.0,142,216
+2671,Cat,Domestic Shorthair,76,Small,Female,Black,1,1,7.2,9.1,14,86
+2672,Dog,Bulldog,18,Large,Female,Brown,1,1,6.9,4.3,2,176
+2673,Cat,Persian,8,Small,Female,Orange,1,1,7.5,10.0,66,36
+2674,Dog,Chihuahua,144,Medium,Female,Black,1,1,6.1,8.0,81,227
+2675,Cat,Persian,6,Small,Male,Gray,0,0,5.6,4.9,30,118
+2676,Dog,Chihuahua,93,Large,Male,Black,0,1,7.1,6.8,3,230
+2677,Dog,Mixed Breed,55,Medium,Male,Gray,0,1,8.2,8.7,47,198
+2678,Dog,Labrador,14,Large,Male,Gray,1,1,5.8,9.3,9,87
+2679,Dog,Chihuahua,61,Large,Male,Gray,0,1,6.6,6.9,85,167
+2680,Dog,Chihuahua,18,Large,Female,Orange,0,1,7.3,7.9,14,108
+2681,Dog,Bulldog,14,Large,Male,Gray,1,1,7.2,6.8,84,146
+2682,Cat,Maine Coon,2,Small,Female,Orange,0,1,8.6,6.9,25,85
+2683,Dog,Labrador,2,Medium,Male,Black,1,1,8.9,8.3,40,66
+2684,Dog,Bulldog,1,Large,Female,Gray,0,1,7.8,9.6,70,118
+2685,Dog,Golden Retriever,21,Small,Male,White,1,0,9.3,5.0,1,221
+2686,Dog,Labrador,21,XLarge,Female,Black,1,1,6.9,6.6,77,240
+2687,Dog,German Shepherd,81,XLarge,Male,Mixed,1,1,8.8,5.9,6,72
+2688,Dog,Chihuahua,4,Medium,Female,White,0,1,6.6,5.2,19,152
+2689,Dog,Poodle,4,Large,Female,White,0,1,7.9,5.1,28,245
+2690,Dog,German Shepherd,5,XLarge,Female,Brown,1,1,8.5,7.0,101,203
+2691,Dog,Chihuahua,1,Medium,Female,Orange,1,1,7.6,5.1,1,143
+2692,Cat,Mixed Breed,1,Medium,Female,Brown,1,1,6.1,5.0,36,43
+2693,Dog,Chihuahua,38,Small,Male,Orange,1,0,5.0,6.7,46,224
+2694,Dog,Chihuahua,20,Large,Female,Brown,1,1,8.3,5.2,17,95
+2695,Rabbit,Mixed Breed,2,Medium,Female,Black,1,1,7.1,7.9,15,132
+2696,Dog,Mixed Breed,176,Large,Female,White,1,1,7.2,6.1,30,83
+2697,Cat,Mixed Breed,26,Medium,Male,Black,1,1,9.8,4.8,9,36
+2698,Dog,Beagle,1,XLarge,Female,Orange,1,1,6.1,10.0,28,69
+2699,Cat,Ragdoll,18,Medium,Female,White,0,1,8.6,3.2,65,124
+2700,Cat,Ragdoll,41,Medium,Male,White,1,1,6.4,8.5,84,59
+2701,Dog,Labrador,26,Large,Male,Orange,1,0,7.2,7.6,21,190
+2702,Rabbit,Mixed Breed,29,Medium,Female,Black,0,1,5.9,6.1,43,86
+2703,Dog,Golden Retriever,69,XLarge,Female,White,1,1,6.4,5.4,1,187
+2704,Dog,German Shepherd,94,XLarge,Male,Mixed,1,1,8.1,10.0,35,94
+2705,Cat,Bengal,93,Medium,Female,Black,1,1,9.4,10.0,166,149
+2706,Cat,Siamese,33,Medium,Female,Black,0,1,8.1,6.5,16,114
+2707,Dog,German Shepherd,15,Small,Female,Black,1,1,8.0,6.2,40,131
+2708,Dog,German Shepherd,117,XLarge,Male,White,1,1,10.0,9.0,64,168
+2709,Dog,Mixed Breed,28,Large,Female,Gray,1,1,8.3,6.6,42,141
+2710,Dog,Beagle,2,Large,Female,Brown,1,1,6.1,8.1,24,185
+2711,Cat,Siamese,13,Small,Male,Orange,1,1,5.0,8.0,7,36
+2712,Dog,Mixed Breed,31,XLarge,Male,Black,1,0,8.1,7.1,28,69
+2713,Dog,Mixed Breed,81,Small,Male,White,1,1,5.4,7.3,15,170
+2714,Dog,Bulldog,38,Medium,Female,Orange,1,0,6.0,7.7,53,221
+2715,Dog,Mixed Breed,15,Large,Female,Gray,1,0,8.0,5.0,26,107
+2716,Dog,Beagle,121,Large,Male,Mixed,1,1,9.1,5.8,85,197
+2717,Cat,Siamese,40,Small,Female,Gray,1,1,7.1,7.4,9,131
+2718,Rabbit,Lionhead,18,Medium,Male,White,0,1,5.7,6.2,24,37
+2719,Cat,Domestic Shorthair,9,Small,Female,Black,1,1,7.3,10.0,36,50
+2720,Dog,Mixed Breed,16,Small,Female,Gray,1,0,7.1,7.2,6,164
+2721,Cat,Persian,2,Small,Female,Gray,1,1,7.7,3.9,39,79
+2722,Cat,Persian,37,Medium,Female,Gray,1,0,5.7,1.9,15,116
+2723,Cat,Persian,1,Small,Female,Mixed,1,1,6.2,8.5,11,35
+2724,Dog,Mixed Breed,45,Small,Female,White,1,1,9.0,7.3,6,53
+2725,Dog,Beagle,23,Large,Male,Orange,1,1,8.6,9.6,19,59
+2726,Dog,German Shepherd,18,Medium,Female,Brown,0,1,9.2,5.8,119,228
+2727,Dog,Golden Retriever,5,Large,Male,White,1,1,4.7,6.8,1,97
+2728,Dog,Golden Retriever,20,XLarge,Female,Black,1,1,6.2,7.5,86,69
+2729,Dog,Golden Retriever,53,XLarge,Male,White,1,1,9.0,6.7,22,81
+2730,Dog,Beagle,11,Medium,Male,White,1,1,8.4,6.6,37,243
+2731,Cat,Maine Coon,14,Medium,Female,Mixed,1,0,8.1,8.3,32,33
+2732,Dog,Chihuahua,39,Large,Female,Brown,1,0,7.0,5.5,117,60
+2733,Dog,Labrador,129,Medium,Female,Brown,1,1,6.6,8.0,66,69
+2734,Rabbit,Holland Lop,2,Small,Male,Brown,1,1,7.5,10.0,188,39
+2735,Rabbit,Lionhead,10,Small,Female,Orange,1,1,6.8,10.0,71,83
+2736,Cat,Persian,46,Small,Female,White,1,1,8.3,3.7,15,58
+2737,Rabbit,Lionhead,20,Large,Female,Mixed,1,1,7.6,6.1,148,41
+2738,Dog,Golden Retriever,9,Large,Female,Black,0,0,6.0,7.5,184,194
+2739,Rabbit,Lionhead,20,Small,Male,Brown,1,1,8.5,9.3,5,69
+2740,Dog,Chihuahua,18,Medium,Female,Brown,1,1,9.4,7.4,104,87
+2741,Dog,Golden Retriever,8,XLarge,Male,White,1,0,9.5,9.3,49,132
+2742,Dog,Poodle,60,Medium,Male,Black,0,1,8.5,5.8,114,81
+2743,Dog,German Shepherd,48,Large,Female,Mixed,1,1,8.5,7.6,111,103
+2744,Dog,Bulldog,39,Medium,Female,Brown,1,1,5.8,7.6,99,106
+2745,Cat,Bengal,10,Medium,Male,White,1,1,6.5,9.4,97,67
+2746,Cat,Maine Coon,24,Medium,Female,Gray,1,1,7.2,8.6,5,59
+2747,Cat,Maine Coon,10,Small,Male,Mixed,0,0,8.4,8.2,6,76
+2748,Dog,Bulldog,29,Medium,Male,Orange,1,1,6.6,8.5,5,94
+2749,Cat,Persian,13,Medium,Female,Mixed,1,1,7.0,4.8,4,143
+2750,Cat,Domestic Shorthair,12,Large,Female,White,1,1,8.3,6.7,19,103
+2751,Dog,Poodle,3,Small,Female,Brown,1,0,7.7,5.2,51,87
+2752,Cat,Maine Coon,4,Medium,Male,Mixed,1,1,8.0,5.8,19,71
+2753,Dog,Poodle,55,Medium,Male,Black,1,1,6.3,6.7,57,85
+2754,Dog,Bulldog,91,XLarge,Female,Gray,1,1,7.0,2.9,77,137
+2755,Cat,Ragdoll,45,Medium,Female,Black,1,1,6.8,6.8,49,122
+2756,Dog,Golden Retriever,116,Medium,Male,Black,1,1,7.5,5.6,28,216
+2757,Dog,Labrador,5,Medium,Male,Black,1,1,6.9,5.1,15,216
+2758,Cat,Ragdoll,40,Small,Female,White,1,1,6.6,7.2,5,132
+2759,Cat,Siamese,103,Medium,Male,White,0,1,7.7,6.3,30,80
+2760,Dog,Poodle,15,Medium,Female,Mixed,1,1,10.0,7.6,57,211
+2761,Dog,German Shepherd,19,Medium,Male,Orange,1,1,8.4,5.8,35,173
+2762,Dog,Mixed Breed,4,XLarge,Female,Gray,0,1,4.8,6.7,57,64
+2763,Cat,Persian,62,Small,Female,Mixed,0,1,8.0,10.0,18,95
+2764,Dog,Chihuahua,34,Large,Male,Black,1,1,6.7,8.1,3,161
+2765,Dog,Chihuahua,40,Medium,Male,Mixed,1,1,6.1,5.5,66,108
+2766,Rabbit,Mini Rex,8,Small,Female,Brown,1,1,8.6,9.2,11,76
+2767,Dog,Beagle,29,Medium,Female,Mixed,1,1,7.6,9.8,43,101
+2768,Dog,Golden Retriever,37,Large,Female,Mixed,1,1,10.0,8.1,73,118
+2769,Dog,Mixed Breed,1,Large,Female,Black,1,0,7.3,5.6,6,152
+2770,Cat,Maine Coon,43,Medium,Male,Mixed,1,1,7.2,8.9,41,81
+2771,Dog,Golden Retriever,150,Medium,Female,Gray,1,1,9.3,6.0,52,92
+2772,Dog,Golden Retriever,2,Medium,Male,Black,1,0,7.5,9.4,61,57
+2773,Cat,Maine Coon,29,Large,Male,White,1,1,5.9,6.6,7,55
+2774,Dog,Chihuahua,6,Medium,Female,White,0,1,6.2,6.5,78,142
+2775,Dog,Poodle,45,Medium,Male,Mixed,1,0,7.0,7.9,4,112
+2776,Dog,Bulldog,44,Small,Male,Mixed,0,1,8.5,9.5,32,245
+2777,Dog,Beagle,9,Large,Female,Gray,1,1,9.4,10.0,26,212
+2778,Dog,Golden Retriever,11,XLarge,Female,Orange,1,0,8.7,7.0,11,248
+2779,Dog,Chihuahua,38,Small,Female,Black,1,1,8.4,6.3,16,81
+2780,Dog,Bulldog,17,Medium,Female,Gray,1,1,9.1,5.5,8,146
+2781,Dog,Mixed Breed,7,Large,Female,Mixed,1,1,8.4,4.3,24,167
+2782,Cat,Bengal,12,Large,Male,Mixed,1,0,6.1,5.2,1,59
+2783,Rabbit,Mini Rex,19,Small,Female,Mixed,0,0,7.2,7.4,98,66
+2784,Cat,Ragdoll,12,Medium,Female,Mixed,1,1,6.7,8.9,8,110
+2785,Cat,Siamese,12,Small,Male,Brown,1,1,9.4,5.4,97,32
+2786,Dog,Chihuahua,4,Medium,Female,Mixed,1,1,6.1,8.4,89,242
+2787,Rabbit,Holland Lop,15,Small,Female,Mixed,1,1,6.1,5.4,27,37
+2788,Dog,Labrador,26,Medium,Female,Brown,1,1,7.8,5.7,30,161
+2789,Rabbit,Holland Lop,27,Small,Male,Orange,0,1,10.0,5.1,16,149
+2790,Rabbit,Holland Lop,14,Medium,Female,White,1,1,8.6,9.4,259,46
+2791,Cat,Mixed Breed,4,Small,Female,Mixed,1,1,9.1,9.9,49,53
+2792,Rabbit,Lionhead,4,Small,Female,Mixed,1,1,5.8,5.7,136,101
+2793,Cat,Persian,30,Small,Female,Gray,0,1,8.5,5.5,24,146
+2794,Dog,Chihuahua,16,Large,Female,Black,1,1,5.8,8.1,96,246
+2795,Dog,Mixed Breed,10,XLarge,Male,Gray,1,1,8.6,10.0,26,207
+2796,Cat,Persian,47,Small,Female,Mixed,1,1,5.1,9.9,90,109
+2797,Dog,Poodle,41,Medium,Female,Orange,0,1,7.0,6.3,6,131
+2798,Cat,Bengal,57,Small,Female,Gray,0,1,4.4,6.7,45,142
+2799,Rabbit,Mixed Breed,19,Small,Female,Orange,1,1,6.2,4.8,51,117
+2800,Dog,Golden Retriever,66,Small,Female,Orange,1,1,5.4,6.3,48,219
+2801,Cat,Ragdoll,12,Medium,Male,Mixed,1,1,8.5,7.2,26,145
+2802,Cat,Persian,1,Medium,Male,Orange,1,1,7.6,4.6,51,76
+2803,Rabbit,Mini Rex,37,Small,Female,Gray,1,0,6.8,6.0,12,56
+2804,Rabbit,Lionhead,37,Small,Female,Brown,1,1,7.7,7.4,40,121
+2805,Dog,Mixed Breed,1,Medium,Male,Black,0,0,6.3,4.3,36,151
+2806,Rabbit,Holland Lop,19,Medium,Male,Orange,1,1,8.0,7.8,17,127
+2807,Cat,Ragdoll,8,Medium,Male,Mixed,0,1,7.4,8.8,67,120
+2808,Dog,Labrador,3,Small,Female,White,0,0,10.0,8.0,3,126
+2809,Dog,Mixed Breed,7,XLarge,Male,Orange,0,1,10.0,6.1,8,131
+2810,Cat,Bengal,19,Small,Female,Gray,1,1,8.9,9.1,28,48
+2811,Dog,Poodle,29,Medium,Female,Orange,1,1,7.9,9.5,100,238
+2812,Cat,Ragdoll,56,Small,Male,White,1,1,8.1,7.6,38,59
+2813,Cat,Maine Coon,12,Large,Female,Brown,0,1,9.4,7.3,83,121
+2814,Dog,German Shepherd,4,Medium,Female,Gray,1,1,7.9,5.9,32,217
+2815,Cat,Persian,16,Large,Male,Gray,0,1,8.0,6.3,69,44
+2816,Cat,Bengal,29,Small,Female,Mixed,0,1,6.6,8.9,17,138
+2817,Dog,Chihuahua,12,Medium,Male,Gray,1,1,6.5,10.0,75,243
+2818,Dog,Poodle,35,Large,Male,White,1,1,7.3,6.3,23,92
+2819,Dog,German Shepherd,5,Small,Male,Gray,1,1,3.6,6.7,36,171
+2820,Dog,Mixed Breed,22,Medium,Female,Brown,1,1,7.5,5.8,8,173
+2821,Cat,Siamese,31,Small,Male,Black,0,1,7.1,6.2,113,44
+2822,Dog,Chihuahua,31,XLarge,Male,Black,1,1,8.8,4.7,54,212
+2823,Cat,Maine Coon,51,Medium,Female,Orange,1,0,9.3,7.8,88,129
+2824,Dog,Poodle,24,Medium,Male,Black,0,1,10.0,4.7,10,123
+2825,Dog,Golden Retriever,14,Medium,Female,White,1,1,8.4,6.0,3,121
+2826,Cat,Persian,5,Medium,Female,Black,1,1,7.7,6.9,18,36
+2827,Cat,Domestic Shorthair,60,Small,Male,White,1,1,6.7,4.6,32,38
+2828,Dog,Beagle,20,Medium,Male,White,1,1,5.9,5.6,72,128
+2829,Dog,Beagle,15,Medium,Female,Orange,1,0,8.9,5.0,22,219
+2830,Dog,Labrador,26,Large,Male,Black,1,1,7.5,9.0,14,195
+2831,Dog,Mixed Breed,13,Medium,Female,Orange,1,1,8.1,9.6,20,64
+2832,Cat,Ragdoll,6,Medium,Male,Gray,1,1,7.5,5.6,54,39
+2833,Dog,German Shepherd,71,Large,Female,Brown,0,0,7.6,10.0,18,115
+2834,Dog,Chihuahua,12,XLarge,Male,Black,1,1,7.8,5.3,174,190
+2835,Dog,Chihuahua,7,Large,Male,Gray,0,1,8.1,6.2,8,158
+2836,Cat,Ragdoll,30,Small,Female,Mixed,1,1,8.9,7.9,62,122
+2837,Rabbit,Holland Lop,6,Medium,Male,Gray,0,1,5.7,8.1,40,85
+2838,Dog,Labrador,21,XLarge,Male,Orange,1,1,8.4,6.4,11,170
+2839,Cat,Bengal,19,Small,Female,Orange,0,1,5.6,9.0,63,67
+2840,Dog,Bulldog,38,Medium,Female,Brown,0,1,8.6,9.2,26,115
+2841,Dog,Beagle,5,Small,Female,Brown,0,0,8.0,7.0,51,193
+2842,Cat,Mixed Breed,10,Medium,Male,Brown,1,1,7.4,6.7,48,105
+2843,Cat,Ragdoll,12,Small,Male,Brown,1,1,7.4,5.9,5,104
+2844,Rabbit,Mixed Breed,2,Small,Female,Orange,1,1,7.7,5.1,82,128
+2845,Cat,Domestic Shorthair,56,Medium,Female,White,1,1,9.1,5.6,51,81
+2846,Dog,Bulldog,78,XLarge,Male,Orange,1,1,9.0,8.0,68,50
+2847,Cat,Domestic Shorthair,10,Small,Female,White,1,1,8.8,7.0,26,100
+2848,Dog,German Shepherd,8,Large,Female,Orange,1,1,5.5,6.6,9,203
+2849,Cat,Domestic Shorthair,180,Medium,Female,Mixed,0,0,8.4,6.0,17,148
+2850,Dog,German Shepherd,20,Large,Male,Orange,0,1,3.9,6.0,104,182
+2851,Cat,Siamese,138,Medium,Male,Brown,1,1,4.3,6.9,125,46
+2852,Dog,Labrador,66,Large,Female,White,1,0,9.2,6.8,29,84
+2853,Dog,Golden Retriever,26,XLarge,Male,Gray,0,1,5.3,7.0,15,153
+2854,Cat,Persian,14,Medium,Male,Mixed,1,1,7.2,6.2,58,98
+2855,Dog,Labrador,1,XLarge,Female,Gray,0,1,9.6,5.8,65,173
+2856,Dog,Beagle,1,Medium,Male,Mixed,1,1,8.4,7.0,76,227
+2857,Dog,Golden Retriever,87,Medium,Female,Gray,1,1,8.1,8.2,1,157
+2858,Dog,Golden Retriever,53,Small,Male,Brown,1,1,7.4,6.1,1,93
+2859,Dog,Beagle,21,Large,Female,Gray,1,0,7.7,2.7,19,134
+2860,Dog,Poodle,50,XLarge,Female,Orange,1,1,6.6,4.5,7,53
+2861,Cat,Mixed Breed,5,Small,Female,Brown,0,1,6.8,8.9,73,126
+2862,Dog,German Shepherd,53,Small,Male,Gray,1,1,7.6,8.8,34,91
+2863,Rabbit,Mixed Breed,17,Small,Female,Brown,1,1,7.8,8.2,78,148
+2864,Cat,Persian,28,Small,Male,Orange,1,0,7.3,7.9,8,64
+2865,Dog,Mixed Breed,6,Medium,Female,Brown,1,1,4.1,8.8,44,73
+2866,Cat,Ragdoll,1,Small,Male,Gray,0,1,9.8,6.4,39,114
+2867,Dog,Poodle,7,XLarge,Female,Brown,1,1,8.9,7.3,18,234
+2868,Cat,Domestic Shorthair,27,Small,Female,Mixed,1,1,7.2,5.6,32,90
+2869,Dog,Chihuahua,22,Large,Male,Black,0,1,9.0,6.7,40,60
+2870,Dog,Poodle,40,Large,Female,Gray,1,1,7.0,10.0,99,222
+2871,Cat,Siamese,11,Medium,Female,Orange,1,1,8.0,5.5,2,72
+2872,Rabbit,Mixed Breed,1,Small,Male,White,1,1,4.6,4.9,78,78
+2873,Cat,Domestic Shorthair,9,Large,Male,Brown,1,1,7.9,6.7,176,40
+2874,Dog,Bulldog,148,Large,Female,Mixed,1,1,7.1,6.3,59,215
+2875,Cat,Ragdoll,26,Small,Female,Brown,1,1,7.8,7.5,60,80
+2876,Dog,Chihuahua,13,Small,Male,Gray,1,0,10.0,8.4,11,135
+2877,Dog,Beagle,180,Small,Female,Mixed,1,1,7.5,6.3,33,181
+2878,Dog,Poodle,67,Large,Female,Gray,0,1,6.8,10.0,55,244
+2879,Cat,Mixed Breed,1,Medium,Male,Black,1,0,6.8,9.2,41,72
+2880,Dog,Labrador,1,Medium,Female,Orange,1,1,5.4,5.6,21,68
+2881,Dog,Bulldog,83,Medium,Female,Mixed,1,1,8.1,6.9,126,131
+2882,Cat,Domestic Shorthair,35,Medium,Male,Mixed,0,1,8.3,8.0,32,99
+2883,Dog,Beagle,73,XLarge,Female,Brown,1,1,7.6,5.5,157,144
+2884,Dog,Labrador,64,Large,Female,Brown,1,1,8.9,3.3,37,66
+2885,Dog,Bulldog,64,Large,Female,White,1,1,8.9,10.0,70,73
+2886,Rabbit,Mini Rex,6,Medium,Female,Mixed,1,1,7.6,5.0,60,60
+2887,Dog,Poodle,12,Large,Female,Brown,1,1,8.4,8.5,48,54
+2888,Dog,German Shepherd,14,Medium,Male,Brown,1,1,10.0,8.3,1,209
+2889,Cat,Domestic Shorthair,55,Small,Female,Black,1,1,6.3,5.5,3,136
+2890,Cat,Siamese,34,Medium,Female,White,0,0,8.7,10.0,39,79
+2891,Dog,Beagle,31,Medium,Male,Brown,1,1,7.6,7.1,109,234
+2892,Cat,Persian,18,Small,Female,Brown,1,1,9.1,7.2,41,121
+2893,Cat,Bengal,72,Medium,Female,Orange,0,1,6.3,4.2,12,48
+2894,Cat,Persian,11,Medium,Female,Mixed,1,1,7.8,3.2,17,96
+2895,Dog,Labrador,28,XLarge,Male,Brown,0,1,6.5,6.6,43,216
+2896,Cat,Mixed Breed,95,Small,Female,Black,1,1,4.8,9.3,40,129
+2897,Dog,Poodle,3,XLarge,Male,Brown,1,1,9.6,3.6,140,129
+2898,Dog,Labrador,2,Medium,Male,Mixed,1,1,6.8,7.3,33,54
+2899,Dog,Labrador,46,Large,Female,Brown,1,0,6.2,7.1,19,67
+2900,Dog,German Shepherd,3,Medium,Male,Gray,0,0,6.6,9.2,33,181
+2901,Dog,Poodle,45,Small,Male,Brown,1,0,10.0,8.8,69,158
+2902,Cat,Domestic Shorthair,27,Small,Male,White,1,0,9.5,7.3,34,109
+2903,Dog,German Shepherd,75,Large,Male,Mixed,1,1,7.2,6.8,17,119
+2904,Dog,Chihuahua,60,Medium,Female,Mixed,1,1,8.8,5.7,18,188
+2905,Dog,Bulldog,113,Large,Female,Gray,1,1,5.9,4.9,63,224
+2906,Dog,Chihuahua,77,Medium,Female,White,1,1,8.3,5.9,3,130
+2907,Rabbit,Lionhead,52,Small,Female,White,1,1,6.9,5.0,14,147
+2908,Dog,German Shepherd,70,Large,Male,Mixed,1,1,8.2,6.8,7,62
+2909,Dog,German Shepherd,42,XLarge,Female,Black,1,1,5.4,6.9,130,72
+2910,Dog,Labrador,6,Medium,Female,Brown,1,1,6.6,6.5,4,114
+2911,Dog,Beagle,11,Large,Male,White,0,1,7.8,7.2,63,245
+2912,Dog,Beagle,8,XLarge,Female,Brown,1,1,7.8,6.2,44,79
+2913,Cat,Mixed Breed,21,Medium,Male,Brown,0,1,5.3,8.5,45,58
+2914,Rabbit,Holland Lop,27,Medium,Female,Black,1,1,6.0,7.4,64,58
+2915,Dog,German Shepherd,72,Medium,Female,Black,1,1,8.1,6.1,23,193
+2916,Cat,Mixed Breed,27,Small,Female,White,0,1,8.0,4.9,23,107
+2917,Cat,Domestic Shorthair,46,Small,Male,White,1,1,8.5,6.9,15,101
+2918,Cat,Persian,7,Small,Female,Mixed,0,1,7.8,9.1,40,31
+2919,Dog,Mixed Breed,128,XLarge,Female,Gray,0,0,5.9,8.1,119,188
+2920,Dog,Mixed Breed,11,Large,Male,Brown,1,1,7.0,8.4,115,65
+2921,Dog,German Shepherd,56,Small,Female,Mixed,1,1,8.3,8.3,54,206
+2922,Cat,Siamese,43,Large,Female,Brown,1,1,6.0,9.2,106,47
+2923,Cat,Mixed Breed,38,Medium,Male,Black,1,1,5.8,8.6,148,98
+2924,Dog,Labrador,10,XLarge,Male,Black,1,1,7.0,7.3,71,158
+2925,Dog,Bulldog,77,Large,Female,Mixed,0,1,7.9,6.3,23,107
+2926,Cat,Siamese,2,Small,Male,White,1,0,4.7,8.6,29,52
+2927,Cat,Maine Coon,8,Medium,Male,Gray,1,1,7.1,2.6,120,48
+2928,Rabbit,Mixed Breed,34,Small,Male,Gray,0,1,8.3,9.3,49,48
+2929,Cat,Maine Coon,5,Small,Female,Black,0,1,8.6,8.2,77,87
+2930,Dog,Beagle,117,Large,Female,Black,1,1,6.0,9.9,5,130
+2931,Cat,Domestic Shorthair,45,Small,Male,Gray,1,1,8.1,5.0,9,112
+2932,Cat,Bengal,12,Medium,Male,Gray,1,1,9.0,9.1,18,78
+2933,Dog,Mixed Breed,14,Medium,Female,White,1,1,8.4,8.2,9,57
+2934,Dog,Bulldog,28,Large,Male,Gray,1,1,6.9,5.9,106,193
+2935,Cat,Bengal,59,Small,Male,Brown,0,1,3.9,6.8,11,57
+2936,Dog,Chihuahua,55,Medium,Female,Gray,1,1,7.8,6.6,36,68
+2937,Cat,Domestic Shorthair,85,Small,Female,Orange,1,1,9.9,6.3,4,79
+2938,Cat,Ragdoll,27,Small,Female,Gray,1,1,8.7,4.6,7,40
+2939,Rabbit,Holland Lop,107,Small,Male,Black,1,1,8.6,9.1,12,84
+2940,Dog,German Shepherd,115,Medium,Male,Black,0,0,7.8,5.3,183,170
+2941,Dog,Bulldog,96,Medium,Male,Orange,1,1,8.8,5.1,71,108
+2942,Cat,Domestic Shorthair,52,Large,Female,Brown,1,1,8.0,9.2,50,127
+2943,Dog,Chihuahua,46,Large,Male,Gray,1,1,4.9,4.5,111,245
+2944,Cat,Bengal,17,Medium,Female,Gray,1,1,8.8,6.5,140,142
+2945,Cat,Persian,37,Large,Female,Orange,1,0,6.2,5.2,27,50
+2946,Dog,Labrador,20,XLarge,Male,White,1,1,7.6,9.9,17,194
+2947,Dog,Bulldog,11,XLarge,Female,White,1,1,8.6,9.1,17,78
+2948,Dog,Beagle,17,Small,Male,Brown,1,1,6.4,5.5,1,213
+2949,Dog,Mixed Breed,65,Large,Male,Gray,1,1,6.0,5.2,14,153
+2950,Rabbit,Holland Lop,62,Medium,Female,Gray,1,1,8.2,8.4,19,38
+2951,Cat,Maine Coon,10,Medium,Male,Gray,1,1,5.8,7.8,1,96
+2952,Cat,Bengal,47,Medium,Female,Black,1,1,7.2,6.4,96,107
+2953,Cat,Siamese,12,Small,Female,Mixed,0,1,9.2,6.2,84,47
+2954,Dog,Mixed Breed,7,XLarge,Female,White,0,1,9.9,6.6,13,60
+2955,Cat,Siamese,96,Small,Male,Mixed,1,1,4.8,8.6,73,116
+2956,Cat,Ragdoll,26,Small,Male,Orange,0,1,7.2,9.8,71,107
+2957,Cat,Ragdoll,51,Small,Male,Mixed,1,0,9.4,10.0,18,45
+2958,Cat,Maine Coon,52,Small,Female,Black,1,1,6.9,5.7,53,66
+2959,Dog,German Shepherd,53,Medium,Female,Black,0,1,8.7,7.1,15,179
+2960,Cat,Ragdoll,5,Small,Male,White,1,1,8.8,9.4,3,49
+2961,Dog,German Shepherd,49,XLarge,Female,Gray,1,1,6.6,5.4,31,233
+2962,Dog,Beagle,117,Medium,Male,Brown,1,1,8.1,5.8,25,56
+2963,Dog,Mixed Breed,22,Large,Male,Mixed,1,1,8.2,8.4,6,220
+2964,Rabbit,Holland Lop,2,Medium,Male,Orange,1,1,8.9,6.2,30,46
+2965,Cat,Persian,20,Medium,Male,White,0,1,5.1,4.3,134,41
+2966,Cat,Bengal,7,Small,Female,Brown,1,1,9.4,5.5,59,138
+2967,Cat,Mixed Breed,14,Medium,Male,White,1,1,8.5,8.8,60,71
+2968,Cat,Domestic Shorthair,23,Small,Female,White,1,1,5.8,7.4,63,68
+2969,Rabbit,Mini Rex,21,Small,Female,White,1,1,7.3,4.2,61,85
+2970,Dog,Beagle,69,Large,Male,White,1,1,8.8,5.9,1,242
+2971,Dog,Poodle,27,XLarge,Male,Gray,1,1,5.9,10.0,116,209
+2972,Dog,Poodle,10,Large,Female,Black,1,1,6.1,6.9,79,225
+2973,Cat,Ragdoll,14,Small,Male,Mixed,1,1,7.5,6.6,14,117
+2974,Cat,Ragdoll,37,Small,Female,White,1,1,6.8,7.0,36,76
+2975,Dog,German Shepherd,9,Small,Female,Brown,1,1,7.9,7.4,42,130
+2976,Dog,Beagle,30,Large,Female,Mixed,1,0,8.7,6.3,6,174
+2977,Cat,Maine Coon,12,Small,Female,Brown,1,1,7.9,9.4,13,79
+2978,Dog,Chihuahua,1,XLarge,Male,Brown,1,0,7.5,6.2,1,119
+2979,Cat,Ragdoll,6,Small,Male,Black,1,1,8.7,8.8,89,62
+2980,Rabbit,Mixed Breed,6,Small,Male,Black,1,1,7.3,10.0,1,103
+2981,Dog,Beagle,12,Large,Female,Brown,1,1,6.4,7.7,17,173
+2982,Dog,German Shepherd,17,Medium,Male,Gray,1,1,9.2,5.1,3,141
+2983,Cat,Maine Coon,22,Medium,Female,Black,1,1,3.9,7.3,68,58
+2984,Cat,Domestic Shorthair,23,Large,Female,Black,1,1,7.6,6.0,116,32
+2985,Dog,Bulldog,11,Small,Female,Gray,1,1,7.0,8.6,37,208
+2986,Rabbit,Lionhead,50,Small,Male,White,0,1,6.1,7.4,6,33
+2987,Dog,German Shepherd,3,XLarge,Male,Black,1,1,7.9,6.8,36,204
+2988,Dog,Golden Retriever,108,Large,Female,Mixed,1,1,8.2,5.2,66,243
+2989,Cat,Maine Coon,18,Large,Male,Brown,1,1,6.3,3.7,57,35
+2990,Cat,Bengal,6,Small,Female,Brown,1,1,5.4,5.5,60,121
+2991,Dog,Mixed Breed,12,Medium,Male,Gray,1,1,5.5,8.2,14,106
+2992,Cat,Bengal,9,Small,Male,Brown,1,1,10.0,9.1,3,41
+2993,Cat,Ragdoll,17,Small,Male,Orange,1,1,10.0,6.4,7,139
+2994,Dog,Mixed Breed,97,Large,Female,Brown,0,1,7.5,5.3,140,158
+2995,Dog,Beagle,24,Medium,Male,Gray,1,1,5.4,7.3,42,192
+2996,Cat,Mixed Breed,10,Medium,Male,Gray,1,1,7.3,8.2,58,32
+2997,Dog,German Shepherd,47,Medium,Female,Gray,1,1,4.2,8.4,103,153
+2998,Dog,Poodle,16,XLarge,Male,Mixed,1,1,8.0,7.4,86,180
+2999,Dog,Beagle,45,Small,Female,Orange,1,1,6.0,10.0,11,178
+3000,Cat,Bengal,1,Small,Male,Black,1,1,5.7,9.3,2,53

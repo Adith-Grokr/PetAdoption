@@ -1,0 +1,247 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Pet Adoption Analytics</title>
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet"/>
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.1/font/bootstrap-icons.css" rel="stylesheet"/>
+  <style>
+    :root {
+      --sidebar-w: 240px;
+      --accent:    #4f46e5;
+      --accent-lt: #eef2ff;
+    }
+
+    body { background: #f8f9fb; font-family: 'Segoe UI', system-ui, sans-serif; }
+
+    /* ── sidebar ── */
+    #sidebar {
+      position: fixed; top: 0; left: 0; bottom: 0;
+      width: var(--sidebar-w);
+      background: #1e1e2e;
+      padding: 0;
+      z-index: 100;
+      overflow-y: auto;
+    }
+    .sidebar-brand {
+      padding: 24px 20px 16px;
+      border-bottom: 1px solid rgba(255,255,255,.08);
+    }
+    .sidebar-brand h5 { color: #fff; font-weight: 700; margin: 0; font-size: .95rem; }
+    .sidebar-brand small { color: #a0a0c0; font-size: .72rem; }
+
+    .nav-section { padding: 18px 16px 4px; font-size: .68rem;
+                   letter-spacing: .08em; color: #6b7280; text-transform: uppercase; }
+
+    .sidebar .nav-link {
+      color: #c4c4d8; padding: 9px 20px; border-radius: 8px;
+      margin: 1px 8px; font-size: .85rem; display: flex; align-items: center; gap: 10px;
+      transition: background .15s, color .15s;
+    }
+    .sidebar .nav-link:hover { background: rgba(255,255,255,.06); color: #fff; }
+    .sidebar .nav-link.active { background: var(--accent); color: #fff; font-weight: 600; }
+    .sidebar .nav-link i { font-size: 1rem; width: 18px; text-align: center; }
+
+    /* ── main ── */
+    #main { margin-left: var(--sidebar-w); min-height: 100vh; }
+
+    .topbar {
+      background: #fff; border-bottom: 1px solid #e5e7eb;
+      padding: 14px 32px; position: sticky; top: 0; z-index: 50;
+    }
+    .topbar h4 { margin: 0; font-weight: 700; font-size: 1.05rem; color: #1e1e2e; }
+    .topbar small { color: #6b7280; font-size: .78rem; }
+
+    .content { padding: 28px 32px; }
+
+    /* ── cards ── */
+    .card { border: 1px solid #e5e7eb; border-radius: 12px; box-shadow: 0 1px 4px rgba(0,0,0,.05); }
+    .card-header { background: #fff; border-bottom: 1px solid #f0f0f0;
+                   font-weight: 700; font-size: .85rem; letter-spacing: .02em;
+                   border-radius: 12px 12px 0 0 !important; padding: 14px 20px; }
+
+    /* ── KPI card ── */
+    .kpi-card {
+      background: #fff; border: 1px solid #e5e7eb;
+      border-radius: 12px; padding: 20px 24px;
+      display: flex; align-items: center; gap: 16px;
+      box-shadow: 0 1px 4px rgba(0,0,0,.04);
+      transition: transform .15s, box-shadow .15s;
+    }
+    .kpi-card:hover { transform: translateY(-2px); box-shadow: 0 4px 12px rgba(0,0,0,.08); }
+    .kpi-icon {
+      width: 48px; height: 48px; border-radius: 12px;
+      display: flex; align-items: center; justify-content: center;
+      font-size: 1.4rem; flex-shrink: 0;
+    }
+    .kpi-value { font-size: 1.55rem; font-weight: 800; color: #1e1e2e; line-height: 1; }
+    .kpi-label { font-size: .75rem; color: #6b7280; margin-top: 4px; }
+
+    /* ── stat table ── */
+    .stat-row { display: flex; justify-content: space-between;
+                align-items: center; padding: 10px 0;
+                border-bottom: 1px solid #f3f4f6; font-size: .85rem; }
+    .stat-row:last-child { border-bottom: none; }
+    .stat-label { color: #6b7280; }
+    .stat-value { font-weight: 700; color: #1e1e2e; }
+
+    /* ── badge pills ── */
+    .pill-green  { background: #dcfce7; color: #166534; border-radius: 20px;
+                   padding: 2px 10px; font-size: .75rem; font-weight: 700; }
+    .pill-blue   { background: #dbeafe; color: #1e40af; border-radius: 20px;
+                   padding: 2px 10px; font-size: .75rem; font-weight: 700; }
+    .pill-purple { background: #ede9fe; color: #5b21b6; border-radius: 20px;
+                   padding: 2px 10px; font-size: .75rem; font-weight: 700; }
+    .pill-red    { background: #fee2e2; color: #991b1b; border-radius: 20px;
+                   padding: 2px 10px; font-size: .75rem; font-weight: 700; }
+
+    /* ── chart images ── */
+    .chart-img {
+      width: 100%; border-radius: 8px;
+      border: 1px solid #f0f0f0;
+      transition: transform .2s;
+      cursor: zoom-in;
+    }
+    .chart-img:hover { transform: scale(1.01); }
+
+    /* ── section title ── */
+    .section-title {
+      font-size: .7rem; font-weight: 700; letter-spacing: .1em;
+      text-transform: uppercase; color: #9ca3af; margin-bottom: 12px;
+    }
+
+    /* ── metric comparison ── */
+    .metric-bar-wrap { margin-bottom: 16px; }
+    .metric-bar-label { font-size: .8rem; color: #4b5563; margin-bottom: 4px;
+                        display: flex; justify-content: space-between; }
+    .metric-bar { height: 8px; border-radius: 4px; background: #e5e7eb; overflow: hidden; }
+    .metric-bar-fill { height: 100%; border-radius: 4px; transition: width .6s ease; }
+
+    /* ── model metric card ── */
+    .model-metric { text-align: center; padding: 12px; background: #f9fafb;
+                    border-radius: 10px; }
+    .model-metric .val { font-size: 1.3rem; font-weight: 800; }
+    .model-metric .lbl { font-size: .7rem; color: #6b7280; margin-top: 2px; }
+
+    /* ── A/B comparison ── */
+    .ab-metric-card {
+      background: #fff; border: 1px solid #e5e7eb; border-radius: 12px;
+      padding: 20px; position: relative; overflow: hidden;
+    }
+    .ab-layout-col { flex: 1; }
+    .ab-vs { font-weight: 800; color: #9ca3af; font-size: 1rem;
+             padding: 0 16px; align-self: center; }
+    .ab-rate { font-size: 2rem; font-weight: 800; }
+    .ab-label { font-size: .72rem; color: #6b7280; margin-top: 2px; }
+    .ab-winner { position: absolute; top: 12px; right: 12px; }
+
+    /* ── insight box ── */
+    .insight-box {
+      background: var(--accent-lt); border-left: 3px solid var(--accent);
+      border-radius: 0 8px 8px 0; padding: 12px 16px; font-size: .83rem;
+      color: #3730a3; margin-top: 12px;
+    }
+
+    /* ── lightbox ── */
+    #lb-overlay {
+      display: none; position: fixed; inset: 0;
+      background: rgba(0,0,0,.75); z-index: 9999;
+      align-items: center; justify-content: center;
+    }
+    #lb-overlay.open { display: flex; }
+    #lb-overlay img { max-width: 90vw; max-height: 90vh; border-radius: 8px;
+                      box-shadow: 0 20px 60px rgba(0,0,0,.5); }
+    #lb-close { position: absolute; top: 20px; right: 24px; color: #fff;
+                font-size: 2rem; cursor: pointer; line-height: 1; }
+  </style>
+</head>
+<body>
+
+<!-- lightbox -->
+<div id="lb-overlay">
+  <span id="lb-close">&times;</span>
+  <img id="lb-img" src="" alt=""/>
+</div>
+
+<!-- sidebar -->
+<nav id="sidebar">
+  <div class="sidebar-brand">
+    <h5>🐾 PetAdopt</h5>
+    <small>Analytics Dashboard</small>
+  </div>
+
+  <div class="nav-section">Navigation</div>
+  <ul class="nav flex-column">
+    <li class="nav-item">
+      <a class="nav-link {% if active=='home' %}active{% endif %}" href="/">
+        <i class="bi bi-house-door"></i> Overview
+      </a>
+    </li>
+    <li class="nav-item">
+      <a class="nav-link {% if active=='eda' %}active{% endif %}" href="/eda">
+        <i class="bi bi-bar-chart"></i> EDA
+      </a>
+    </li>
+    <li class="nav-item">
+      <a class="nav-link {% if active=='models' %}active{% endif %}" href="/models">
+        <i class="bi bi-cpu"></i> ML Models
+      </a>
+    </li>
+    <li class="nav-item">
+      <a class="nav-link {% if active=='ab' %}active{% endif %}" href="/ab-testing">
+        <i class="bi bi-shuffle"></i> A/B Testing
+      </a>
+    </li>
+    <li class="nav-item">
+      <a class="nav-link {% if active=='dashboard' %}active{% endif %}" href="/dashboard">
+        <i class="bi bi-grid-1x2"></i> BI Dashboard
+      </a>
+    </li>
+  </ul>
+
+  <div class="nav-section" style="margin-top:16px;">Project</div>
+  <ul class="nav flex-column">
+    <li class="nav-item">
+      <a class="nav-link" href="#" style="opacity:.5;cursor:default;">
+        <i class="bi bi-calendar3"></i> Jun – Aug 2025
+      </a>
+    </li>
+    <li class="nav-item">
+      <a class="nav-link" href="#" style="opacity:.5;cursor:default;">
+        <i class="bi bi-database"></i> 52,000 Records
+      </a>
+    </li>
+  </ul>
+</nav>
+
+<!-- main -->
+<div id="main">
+  <div class="topbar d-flex justify-content-between align-items-center">
+    <div>
+      <h4>{% block page_title %}Dashboard{% endblock %}</h4>
+      <small>{% block page_subtitle %}Pet Adoption Matchmaking & Conversion Analysis{% endblock %}</small>
+    </div>
+    <span class="pill-green">Live</span>
+  </div>
+  <div class="content">
+    {% block content %}{% endblock %}
+  </div>
+</div>
+
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
+<script>
+  // lightbox
+  const overlay = document.getElementById('lb-overlay');
+  const lbImg   = document.getElementById('lb-img');
+  document.querySelectorAll('.chart-img').forEach(img => {
+    img.addEventListener('click', () => {
+      lbImg.src = img.src;
+      overlay.classList.add('open');
+    });
+  });
+  document.getElementById('lb-close').addEventListener('click', () => overlay.classList.remove('open'));
+  overlay.addEventListener('click', e => { if (e.target === overlay) overlay.classList.remove('open'); });
+</script>
+</body>
+</html>

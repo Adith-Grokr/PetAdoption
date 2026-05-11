@@ -1,0 +1,42 @@
+============================================================
+  PET ADOPTION MATCHMAKING — MODEL REPORT
+============================================================
+
+────────────────────────────────────────
+  Random Forest
+────────────────────────────────────────
+  Accuracy  : 0.6164
+  Precision : 0.6914
+  Recall    : 0.6450
+  F1 Score  : 0.6674
+  ROC-AUC   : 0.6536
+  CV F1 (5-fold): 0.6686 ± 0.0019
+
+              precision    recall  f1-score   support
+
+ Not Adopted       0.52      0.57      0.55      4195
+     Adopted       0.69      0.64      0.67      6205
+
+    accuracy                           0.62     10400
+   macro avg       0.61      0.61      0.61     10400
+weighted avg       0.62      0.62      0.62     10400
+
+
+────────────────────────────────────────
+  Logistic Regression
+────────────────────────────────────────
+  Accuracy  : 0.6173
+  Precision : 0.7053
+  Recall    : 0.6160
+  F1 Score  : 0.6576
+  ROC-AUC   : 0.6571
+  CV F1 (5-fold): 0.6520 ± 0.0037
+
+              precision    recall  f1-score   support
+
+ Not Adopted       0.52      0.62      0.57      4195
+     Adopted       0.71      0.62      0.66      6205
+
+    accuracy                           0.62     10400
+   macro avg       0.61      0.62      0.61     10400
+weighted avg       0.63      0.62      0.62     10400

@@ -1,0 +1,43 @@
+=================================================================
+  A/B TEST REPORT — Pet Adoption Recommendation UI
+=================================================================
+
+  Sample sizes:  Layout A = 25,995   Layout B = 26,005
+  Significance level (α): 0.05
+
+─────────────────────────────────────────────────────────────────
+  METRIC 1: Adoption Rate
+─────────────────────────────────────────────────────────────────
+  Layout A: 0.5533 (55.33%)
+  Layout B: 0.6400 (64.00%)
+  Relative lift: +15.66%
+  Z-statistic: 20.1404   p-value: 0.0000
+  Cohen's h (effect size): 0.1769
+  Result: ✔ SIGNIFICANT
+
+─────────────────────────────────────────────────────────────────
+  METRIC 2: Time on Page (seconds)
+─────────────────────────────────────────────────────────────────
+  Layout A: mean = 144.11s   std = 53.93s
+  Layout B: mean = 179.62s   std = 59.96s
+  Difference: +35.51s
+  Welch t-stat: -71.0075   p-value: 0.0000
+  Cohen's d (effect size): 0.6228
+  Result: ✔ SIGNIFICANT
+
+─────────────────────────────────────────────────────────────────
+  METRIC 3: Click-Through Rate on Match Score Badge
+─────────────────────────────────────────────────────────────────
+  Layout A CTR: 0.4474 (44.74%)
+  Layout B CTR: 0.6496 (64.96%)
+  Relative lift: +45.22%
+  Chi-square p-value: 0.000000
+  Cohen's h (effect size): 0.4094
+  Result: ✔ SIGNIFICANT
+
+=================================================================
+  CONCLUSION
+=================================================================
+  Layout B outperforms Layout A on all three metrics.
+  Recommend rolling out Layout B to 100% of users.
+=================================================================

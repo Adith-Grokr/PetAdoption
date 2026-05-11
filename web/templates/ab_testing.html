@@ -1,0 +1,146 @@
+{% extends "base.html" %}
+{% block page_title %}A/B Testing{% endblock %}
+{% block page_subtitle %}Statistical significance testing on recommendation UI layouts{% endblock %}
+
+{% block content %}
+
+<!-- hypothesis -->
+<div class="card mb-4">
+  <div class="card-body p-4">
+    <div class="row g-4">
+      <div class="col-12 col-md-6">
+        <div class="section-title">Hypothesis</div>
+        <p style="font-size:.88rem;color:#374151;">Adding a visible <strong>match-score badge</strong> and larger pet photos to the recommendation UI (Layout B) will increase user engagement and ultimately drive more successful adoptions compared to the basic list view (Layout A).</p>
+        <div class="d-flex gap-2 flex-wrap">
+          <span class="pill-blue">α = 0.05</span>
+          <span class="pill-blue">Two-tailed tests</span>
+          <span class="pill-blue">n ≈ 26,000 per group</span>
+        </div>
+      </div>
+      <div class="col-12 col-md-6">
+        <div class="section-title">Tests Used</div>
+        <div class="row g-2">
+          {% for metric, test, why in [
+            ("Adoption Rate",  "Two-Proportion Z-Test", "Comparing two large-sample proportions"),
+            ("Time on Page",   "Welch's t-Test",        "Comparing two means (unequal variances)"),
+            ("Badge CTR",      "Chi-Square Test",        "Comparing frequencies in a 2×2 table"),
+          ] %}
+          <div class="col-12">
+            <div class="d-flex align-items-center gap-3 p-2 rounded-2" style="background:#f9fafb;">
+              <div style="width:28px;height:28px;background:#dbeafe;border-radius:6px;display:flex;align-items:center;justify-content:center;flex-shrink:0;">
+                <i class="bi bi-calculator" style="color:#1d4ed8;font-size:.75rem;"></i>
+              </div>
+              <div>
+                <div style="font-size:.78rem;font-weight:700;color:#1e1e2e;">{{ metric }}: <span style="color:#7c3aed;">{{ test }}</span></div>
+                <div style="font-size:.7rem;color:#9ca3af;">{{ why }}</div>
+              </div>
+            </div>
+          </div>
+          {% endfor %}
+        </div>
+      </div>
+    </div>
+  </div>
+</div>
+
+<!-- results summary -->
+<div class="section-title">Results at a Glance</div>
+<div class="row g-3 mb-4">
+  {% for metric, a, b, lift, pill_color, sig in [
+    ("Adoption Rate",         "55.3%", "64.0%", "+15.7% lift", "pill-green", True),
+    ("Time on Page",          "144s",  "180s",  "+35s (+24%)", "pill-green", True),
+    ("Match Score Badge CTR", "44.7%", "65.0%", "+45.2% lift", "pill-green", True),
+  ] %}
+  <div class="col-12 col-md-4">
+    <div class="ab-metric-card">
+      <div class="ab-winner">
+        {% if sig %}<span class="pill-green">p &lt; 0.0001</span>{% endif %}
+      </div>
+      <div style="font-size:.72rem;font-weight:700;color:#6b7280;text-transform:uppercase;letter-spacing:.06em;margin-bottom:12px;">{{ metric }}</div>
+      <div class="d-flex align-items-end gap-4 mb-2">
+        <div>
+          <div style="font-size:1.5rem;font-weight:800;color:#94a3b8;">{{ a }}</div>
+          <div style="font-size:.7rem;color:#9ca3af;">Layout A</div>
+        </div>
+        <div>
+          <div style="font-size:1.8rem;font-weight:800;color:#16a34a;">{{ b }}</div>
+          <div style="font-size:.7rem;color:#9ca3af;">Layout B</div>
+        </div>
+      </div>
+      <span class="{{ pill_color }}">{{ lift }}</span>
+    </div>
+  </div>
+  {% endfor %}
+</div>
+
+<!-- charts -->
+<div class="row g-4 mb-4">
+  <div class="col-12 col-xl-4">
+    <div class="card">
+      <div class="card-header">Adoption Rate: A vs B</div>
+      <div class="card-body p-3">
+        <img src="/outputs/ab_adoption_rate.png" class="chart-img" alt="Adoption Rate A/B" />
+        <div class="insight-box">Layout B increased adoption rate by 8.67 percentage points (absolute). Two-proportion Z-test: z = 20.14, p &lt; 0.0001. Cohen's h = 0.18 (small-to-medium practical effect).</div>
+      </div>
+    </div>
+  </div>
+  <div class="col-12 col-xl-4">
+    <div class="card">
+      <div class="card-header">Time on Page Distribution</div>
+      <div class="card-body p-3">
+        <img src="/outputs/ab_time_on_page.png" class="chart-img" alt="Time on Page A/B" />
+        <div class="insight-box">Layout B users spent 35 more seconds on average exploring pet profiles. Welch's t-test: p &lt; 0.0001. Cohen's d = 0.62 — a medium effect size, very meaningful in a product context.</div>
+      </div>
+    </div>
+  </div>
+  <div class="col-12 col-xl-4">
+    <div class="card">
+      <div class="card-header">Match Score Badge CTR</div>
+      <div class="card-body p-3">
+        <img src="/outputs/ab_click_through.png" class="chart-img" alt="CTR A/B" />
+        <div class="insight-box">65% of Layout B users clicked to explore the match score vs 45% in Layout A. Chi-square test p &lt; 0.0001. Cohen's h = 0.41 — a medium-to-large effect, confirming the feature drives engagement.</div>
+      </div>
+    </div>
+  </div>
+</div>
+
+<!-- statistical concepts explainer -->
+<div class="card mb-4">
+  <div class="card-header d-flex align-items-center gap-2">
+    <i class="bi bi-book" style="color:#7c3aed;"></i> Statistical Concepts Explained
+  </div>
+  <div class="card-body p-4">
+    <div class="row g-4">
+      {% for term, plain in [
+        ("p-value",              "Probability the result occurred by random chance. p < 0.05 means less than 5% chance it's noise — we call it statistically significant."),
+        ("Statistical Significance", "Tells you the effect is REAL (not just luck). Does NOT tell you how large or important it is."),
+        ("Effect Size (Cohen's d/h)", "Tells you HOW BIG the difference is, independent of sample size. d=0.2 small, d=0.5 medium, d=0.8+ large."),
+        ("Two-tailed test",      "Tests whether B is different from A in either direction (higher OR lower). More conservative than a one-tailed test."),
+        ("Welch's t-test",       "A t-test that does not assume equal variances between groups. More robust than Student's t-test for real-world data."),
+        ("Chi-square test",      "Tests if two categorical distributions are independent. Used here to compare click rates (clicked / not-clicked) between layouts."),
+      ] %}
+      <div class="col-12 col-md-6 col-xl-4">
+        <div style="background:#f9fafb;border-radius:10px;padding:16px;">
+          <div style="font-weight:700;font-size:.83rem;color:#1e1e2e;margin-bottom:6px;">{{ term }}</div>
+          <div style="font-size:.78rem;color:#6b7280;line-height:1.5;">{{ plain }}</div>
+        </div>
+      </div>
+      {% endfor %}
+    </div>
+  </div>
+</div>
+
+<!-- conclusion -->
+<div class="card" style="border-color:#16a34a;">
+  <div class="card-body p-4">
+    <div class="d-flex align-items-center gap-3 mb-3">
+      <div style="width:44px;height:44px;background:#dcfce7;border-radius:12px;display:flex;align-items:center;justify-content:center;font-size:1.4rem;">✓</div>
+      <h5 class="mb-0 fw-bold" style="color:#16a34a;">Conclusion: Roll out Layout B</h5>
+    </div>
+    <p style="font-size:.88rem;color:#374151;margin-bottom:0;">
+      Layout B outperforms Layout A on all three primary metrics with high statistical significance (all p &lt; 0.0001). The effect sizes are practically meaningful — a 15.7% relative lift in adoption rate at 52,000 users translates to thousands more animals finding homes. <strong>Recommendation: deploy Layout B to 100% of traffic.</strong>
+    </p>
+  </div>
+</div>
+
+{% endblock %}

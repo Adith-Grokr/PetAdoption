@@ -1,0 +1,140 @@
+{% extends "base.html" %}
+{% block page_title %}ML Models{% endblock %}
+{% block page_subtitle %}Random Forest vs Logistic Regression — training, evaluation, and feature importance{% endblock %}
+
+{% block content %}
+
+<!-- model cards -->
+<div class="row g-3 mb-4">
+  {% for name, color, bg, icon, why in [
+    ("Random Forest",       "#7c3aed", "#ede9fe", "bi-trees",      "Handles non-linear relationships and feature interactions. No need to scale features. Provides feature importance. Best overall performance."),
+    ("Logistic Regression", "#1d4ed8", "#dbeafe", "bi-bar-chart-line", "Fast, interpretable, and provides clear coefficient weights. Acts as a strong baseline and is explainable to non-technical stakeholders."),
+  ] %}
+  <div class="col-12 col-md-6">
+    <div class="card h-100">
+      <div class="card-body p-4">
+        <div class="d-flex align-items-center gap-3 mb-3">
+          <div style="width:44px;height:44px;background:{{ bg }};border-radius:10px;display:flex;align-items:center;justify-content:center;font-size:1.3rem;">
+            <i class="bi {{ icon }}" style="color:{{ color }};"></i>
+          </div>
+          <h5 class="mb-0 fw-bold">{{ name }}</h5>
+        </div>
+        {% if name in model_data %}
+        {% set m = model_data[name] %}
+        <div class="row g-2 mb-3">
+          {% for label, val, c in [
+            ("Accuracy",  m.accuracy,  "#374151"),
+            ("Precision", m.precision, "#374151"),
+            ("Recall",    m.recall,    "#374151"),
+            ("F1 Score",  m.f1,        color),
+            ("ROC-AUC",   m.auc,       color),
+          ] %}
+          <div class="col-4">
+            <div class="model-metric">
+              <div class="val" style="color:{{ c }};">{{ val }}</div>
+              <div class="lbl">{{ label }}</div>
+            </div>
+          </div>
+          {% endfor %}
+          <div class="col-12">
+            <div class="model-metric" style="background:#f0fdf4;">
+              <div style="font-size:.8rem;color:#374151;">5-Fold Cross-Validation F1</div>
+              <div style="font-weight:800;color:#16a34a;font-size:1rem;margin-top:4px;">{{ m.cv }}</div>
+            </div>
+          </div>
+        </div>
+        {% endif %}
+        <div class="insight-box">{{ why }}</div>
+      </div>
+    </div>
+  </div>
+  {% endfor %}
+</div>
+
+<!-- charts row 1 -->
+<div class="row g-4 mb-4">
+  <div class="col-12 col-xl-6">
+    <div class="card">
+      <div class="card-header">Model Performance Comparison</div>
+      <div class="card-body p-3">
+        <img src="/outputs/model_comparison.png" class="chart-img" alt="Model Comparison" />
+        <div class="insight-box">Random Forest leads on F1 Score while Logistic Regression has a marginally higher AUC — both models perform comparably, validating the feature engineering pipeline.</div>
+      </div>
+    </div>
+  </div>
+  <div class="col-12 col-xl-6">
+    <div class="card">
+      <div class="card-header">ROC Curves</div>
+      <div class="card-body p-3">
+        <img src="/outputs/roc_curves.png" class="chart-img" alt="ROC Curves" />
+        <div class="insight-box">AUC measures how well the model ranks good matches above bad ones. An AUC of 0.65 means the model correctly ranks a random adopted case above a random non-adopted case 65% of the time — well above the 0.5 random baseline.</div>
+      </div>
+    </div>
+  </div>
+</div>
+
+<!-- charts row 2 -->
+<div class="row g-4 mb-4">
+  <div class="col-12 col-xl-7">
+    <div class="card">
+      <div class="card-header">Feature Importances — Random Forest (Top 20)</div>
+      <div class="card-body p-3">
+        <img src="/outputs/feature_importance.png" class="chart-img" alt="Feature Importance" />
+        <div class="insight-box">The compatibility score — an engineered feature combining 5 sub-signals — is the single most important predictor, validating the domain-knowledge approach to feature engineering.</div>
+      </div>
+    </div>
+  </div>
+  <div class="col-12 col-xl-5">
+    <div class="card h-100">
+      <div class="card-header">Confusion Matrices</div>
+      <div class="card-body p-3">
+        <img src="/outputs/confusion_matrices.png" class="chart-img" alt="Confusion Matrices" />
+        <div class="insight-box">Each cell shows the count of predictions. True Positives (bottom-right) are correctly predicted adoptions. False Negatives (bottom-left) are missed adoptions — minimising these is the priority in a shelter context.</div>
+      </div>
+    </div>
+  </div>
+</div>
+
+<!-- methodology -->
+<div class="card">
+  <div class="card-header d-flex align-items-center gap-2">
+    <i class="bi bi-journal-text" style="color:#7c3aed;"></i> Methodology Notes
+  </div>
+  <div class="card-body p-4">
+    <div class="row g-4">
+      {% for title, items in [
+        ("Data Split", [
+          "80/20 stratified train/test split",
+          "Stratification preserves class ratio in both sets",
+          "Random state fixed at 42 for reproducibility",
+        ]),
+        ("Class Imbalance", [
+          "~40% adopted / 60% not-adopted imbalance",
+          "Handled with class_weight='balanced' in both models",
+          "Avoids models that always predict 'not adopted'",
+        ]),
+        ("Hyperparameters (RF)", [
+          "n_estimators=200 (number of trees)",
+          "max_depth=12 (limits overfitting)",
+          "min_samples_leaf=10 (smoothing)",
+        ]),
+        ("Validation", [
+          "5-fold stratified cross-validation on training set",
+          "Low CV variance confirms generalisation",
+          "LR uses L2 regularisation (C=0.5)",
+        ]),
+      ] %}
+      <div class="col-12 col-md-6 col-xl-3">
+        <div class="section-title">{{ title }}</div>
+        {% for item in items %}
+        <div style="font-size:.8rem;color:#4b5563;padding:6px 0;border-bottom:1px solid #f3f4f6;display:flex;align-items:flex-start;gap:8px;">
+          <i class="bi bi-check2" style="color:#16a34a;flex-shrink:0;margin-top:2px;"></i> {{ item }}
+        </div>
+        {% endfor %}
+      </div>
+      {% endfor %}
+    </div>
+  </div>
+</div>
+
+{% endblock %}
